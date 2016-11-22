@@ -316,19 +316,11 @@ Notice how the testcase and test method read together like "Test A User can writ
 
 ## Inspired by...
 
-- [PEP 20 (The Zen of Python)][PEP 20]
-- [PEP 8 (Style Guide for Python)][PEP 8]
-- [The Hitchiker's Guide to Python][python-guide]
-- [Khan Academy Development Docs][]
-- [Python Best Practice Patterns][]
-- [Pythonic Sensibilities][]
-- [The Pragmatic Programmer][]
-
-[Pythonic Sensibilities]: http://www.nilunder.com/blog/2013/08/03/pythonic-sensibilities/
-[Python Best Practice Patterns]: http://youtu.be/GZNUfkVIHAY
-[python-guide]: http://docs.python-guide.org/en/latest/
-[PEP 20]: http://www.python.org/dev/peps/pep-0020/
-[PEP 257]: http://www.python.org/dev/peps/pep-0257/
-[PEP 8]: http://www.python.org/dev/peps/pep-0008/
-[Khan Academy Development Docs]: https://sites.google.com/a/khanacademy.org/forge/for-developers
-[The Pragmatic Programmer]: http://www.amazon.com/The-Pragmatic-Programmer-Journeyman-Master/dp/020161622X/ref=sr_1_1?ie=UTF8&qid=1381886835&sr=8-1&keywords=pragmatic+programmer
+- [PEP 8 (Style Guide for Python)](http://www.python.org/dev/peps/pep-0008/)
+- [PEP 20 (The Zen of Python)](http://www.python.org/dev/peps/pep-0020/)
+- [PEP 256] (http://www.python.org/dev/peps/pep-0257/)
+- [The Hitchiker's Guide to Python](http://docs.python-guide.org/en/latest/)
+- [Khan Academy Python Guidelines](https://github.com/Khan/style-guides/blob/master/style/python.md)
+- [Python Best Practice Patterns](http://youtu.be/GZNUfkVIHAY)
+- [Pythonic Sensibilities](http://www.nilunder.com/blog/2013/08/03/pythonic-sensibilities/)
+- [The Pragmatic Programmer](http://www.amazon.com/The-Pragmatic-Programmer-Journeyman-Master/dp/020161622X/ref=sr_1_1?ie=UTF8&qid=1381886835&sr=8-1&keywords=pragmatic+programmer)
