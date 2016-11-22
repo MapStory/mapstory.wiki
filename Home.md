@@ -1,6 +1,6 @@
 Welcome to the MapStory wiki!
 
-## Style Guides
+## Styleguides
 
-[[Python Styleguide]]
-[[CSS Styleguide]]
+* [[Python Styleguide]]
+* [[CSS Styleguide]]
