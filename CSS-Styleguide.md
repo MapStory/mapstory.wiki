@@ -11,7 +11,7 @@ Many style guides focus around preventing classitis by depending on HTML element
 Therefore, use of HTML elements or id's in a selector is strongly discouraged, as they create unnecessary
 specificity. 
 
-*Scenario #1*
+#### Scenario #1
 
 Use `.blog-article {}` instead of `article {}`.
 
@@ -24,7 +24,7 @@ Yes, sometimes it's "uglier" to use `blog-article` as a class, but it's much mor
 
 **The only time it is acceptable to style heading elements is when defining their base styles.**
 
-*Scenario #2*
+#### Scenario #2
 
 `.login-form` instead of `#login-form`
 
