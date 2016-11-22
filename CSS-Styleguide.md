@@ -4,7 +4,7 @@ Most of this styleguide was lifted from [Rackspace's open source framework, Enco
 
 ## Basic Rules:
 
-1. **Use class names for your selectors**
+### Use class names for your selectors
 
 Many style guides focus around preventing classitis by depending on HTML elements for selectors. While using only "semantic" HTML is a neat idea, [it doesn't scale well](http://www.stubbornella.org/content/2011/04/28/our-best-practices-are-killing-us/).
 
@@ -32,14 +32,14 @@ Here, instead of using an ID, we use a class name. While there may only ever be 
 
 For a great example on how using IDs in selectors can cause major re-usability problems, take a look at the 'twitter widget' example in the post ["When using IDs can be a pain in the class..."](http://csswizardry.com/2011/09/when-using-ids-can-be-a-pain-in-the-class/)
 
-2. **[Keep CSS selectors short](http://csswizardry.com/2012/05/keep-your-css-selectors-short/)**
+### [Keep CSS selectors short](http://csswizardry.com/2012/05/keep-your-css-selectors-short/)
 
 CSS selectors should have no more than 3 qualifiers.
 
 Since we use LESS, it's easy to create long selectors without realizing it (through too much nesting of CSS).
 As a general rule, [**don't nest selectors more than 2 deep**](http://www.youtube.com/watch?v=GhX8iPcDSsI).
 
-3. Avoid `!important` AT ALL COSTS
+### Avoid `!important` AT ALL COSTS
 
 Nothing reduces the re-usability and flexibility of your CSS like using `!important`. Chances are, if you're
 finding yourself needing to use it, the CSS you're overriding is too specific and needs to be refactored using
@@ -48,7 +48,7 @@ the previous rules.
 If you simply can't avoid using `!important`, you **MUST** include a comment adjacent to its use explaining why
 it's necessary. This comment should explain what selectors !important is overriding and why those selectors can't be changed to be less specific.
 
-4. Use CSS Lint
+### Use CSS Lint
 
 If the previous three rules seem too complicated or annoying to have to remember, just run your code through
 [CSS Lint](http://csslint.net/#warnings=display-property-grouping,duplicate-properties,empty-rules,known-properties,text-indent,vendor-prefix,fallback-colors,star-property-hack,underscore-property-hack,bulletproof-font-face,font-faces,duplicate-background-images,regex-selectors,universal-selector,unqualified-attributes,zero-units,overqualified-elements,shorthand,floats,font-sizes,ids,important,outline-none,qualified-headings,unique-headings) when committing.
