@@ -1,6 +1,10 @@
 Welcome to the MapStory wiki!
 
-## Styleguides
+## Contributor Guides
 
-* [[Python Styleguide]]
+* [[Developer Setup]]
+* [[HTML Styleguide]]
 * [[CSS Styleguide]]
+* [[Javascript Styleguide]]
+* [[Python Styleguide]]
+* [[Testing]]
