@@ -1,3 +1,5 @@
+Please report bugs to the #rapidfeedbackteam channel in the MapStory Slack.
+
 When reporting a bug, please provide:
 * steps to reproduce the bug (if a developer cannot reproduce it, it becomes much more difficult to fix)
 * URL where the bug occurred
