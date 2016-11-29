@@ -4,6 +4,7 @@ When reporting a bug, please provide:
 * what user you're logged in as (what username, is it an admin?)
 * screenshots of the bug
 * operating environment (browser with version, OS, etc)
+* Time stamp (when this occurred)
 
 An example of a helpful bug report:
 ```
