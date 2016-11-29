@@ -2,7 +2,7 @@ Welcome to the MapStory wiki!
 
 ## User Guides
 
-* [[How to Report a Bug]]
+* [[How to report a bug]]
 
 ## Contributor Guides
 
