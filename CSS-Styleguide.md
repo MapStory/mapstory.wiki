@@ -60,7 +60,7 @@ If the previous three rules seem too complicated or annoying to have to remember
 This code format ensures that code is easy to read, easy to clearly comment, minimizes the chance of accidentally introducing errors, and results in useful diffs and blames.
 
 * Line length should be no more than 120 characters.
-* 2 spaces for one level of indentation. No tabs.
+* 4 spaces for one level of indentation. No tabs.
 * Use one discrete selector per line in multi-selector rulesets.
 * Include a single space before the opening brace of a ruleset.
 * Include one declaration per line in a declaration block.
