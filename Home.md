@@ -6,6 +6,7 @@ Welcome to the MapStory wiki!
 
 ## Contributor Guides
 
+* [[How to Contribute]]
 * [[Developer Setup]]
 * [[HTML Styleguide]]
 * [[CSS Styleguide]]
