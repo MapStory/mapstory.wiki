@@ -2,6 +2,10 @@
 
 We follow the [PEP8 style guide for Python](http://www.python.org/dev/peps/pep-0008/).  Docstrings follow [PEP257](http://www.python.org/dev/peps/pep-0257/). The rest of the document describes additions and clarifications to the PEP documents that we follow at MapStory.  This document was compiled from many sources, primarily from the [Khan Academy Python Guidelines](https://github.com/Khan/style-guides/blob/master/style/python.md).  A complete list of sources will be listed at the bottom of this document.
 
+# Django
+
+We also follow the guidelines set out by Django itself.  You can review these at https://docs.djangoproject.com/en/1.8/internals/contributing/writing-code/coding-style/.
+
 ## Modular Code
 
 Write your code in highly modular, pluggable django applications.  These will go in the mapstory-geonode/mapstory/apps directory to keep all of the code clean and easy to read.  Each app should have it's own admin, models, tests, urls, views, migrations and templates.  You should be able to move the functionality of the app into any other django project and know that it's going to work.
