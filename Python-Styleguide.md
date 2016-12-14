@@ -30,6 +30,8 @@ Using `__init__.py` to bring variables from sub-modules into the main module spa
 
 For more discussion, see http://stackoverflow.com/questions/1944569/how-do-i-write-good-correct-init-py-files.
 
+TODO: Ask Tyler why handlers are stored in init.py for importer project.
+
 ## Top of the file
 
 Start your file with a module docstring. Do not put a shebang line (`#!/usr/bin/python`) or copyright notice, or anything else.  Follow the docstring with your imports; don't put an `__author__` line.
