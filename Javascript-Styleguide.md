@@ -7,6 +7,7 @@ Browsers officially supported by MapStory:
 
 ### Idiomatic Style
   - Never mix spaces and tabs.
+  - Whitespace can ruin diffs and make changesets impossible to read. Consider incorporating a pre-commit hook that removes end-of-line whitespace and blanks spaces on empty lines automatically.
   - When beginning a project, before you write any code, choose between soft indents (spaces) or real tabs, consider this law.
   - For readability, set your editor's indent size to two characters — this means two spaces or two spaces representing a real tab.
   - `if/else/for/while/try` statements always have spaces, braces and span multiple lines.
@@ -106,3 +107,4 @@ function FooBar( options ) {
   this.options = options;
 }
 ```
+  -  Never mix single and double quotes in the same project. Pick one style and stick with it.
