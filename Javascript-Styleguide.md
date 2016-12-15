@@ -8,7 +8,7 @@ Browsers officially supported by MapStory:
 ### Idiomatic Style
   - Never mix spaces and tabs.
   - When beginning a project, before you write any code, choose between soft indents (spaces) or real tabs, consider this law.
-  - For readability, I always recommend setting your editor's indent size to two characters — this means two spaces or two spaces representing a real tab.
+  - For readability, set your editor's indent size to two characters — this means two spaces or two spaces representing a real tab.
   - `if/else/for/while/try` statements always have spaces, braces and span multiple lines.
 
    ```
@@ -31,6 +31,31 @@ var i,
 
 for ( i = 0; i < length; i++ ) {
   // statements
+}
+```
+    - Exceptions
+      ```
+// Functions with callbacks
+foo(function() {
+  // Note there is no extra space between the first paren
+  // of the executing function call and the word "function"
+});
+
+// Function accepting an array, no space
+foo([ "alpha", "beta" ]);
+
+// Function accepting an object, no space
+foo({
+  a: "alpha",
+  b: "beta"
+});
+
+// Single argument string literal, no space
+foo("bar");
+
+// Expression parens, no space
+if ( !("foo" in obj) ) {
+  obj = (obj.bar || defaults).baz;
 }
 ```
   - Use only one `var` per scope (function) or one `var` for each variable. Don't mix the two.
@@ -75,3 +100,9 @@ function foo() {
   // all statements after the variables declarations.
 }
   ```
+  - Use UpperCamelCase for constructor declaration
+  ```
+function FooBar( options ) {
+  this.options = options;
+}
+```
