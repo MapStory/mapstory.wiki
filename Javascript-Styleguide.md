@@ -108,3 +108,40 @@ function FooBar( options ) {
 }
 ```
   -  Never mix single and double quotes in the same project. Pick one style and stick with it.
+  - Type Checking (Courtesy jQuery Core Style Guidelines)
+
+    - Actual Types
+      - String: `typeof variable === "string"`
+      - Number: `typeof variable === "number"`
+      - Boolean: `typeof variable === "boolean"`
+      - Object: `typeof variable === "object"`
+      - Array: `Array.isArray( arrayLikeObject )`
+  - Naming conventions:
+    ```
+// Naming strings
+
+`dog` is a string
+
+// Naming arrays
+
+`dogs` is an array of `dog` strings
+
+// Naming functions, objects, instances, etc
+
+camelCase; function and var declarations
+
+// Naming constructors, prototypes, etc.
+
+PascalCase; constructor function
+
+// Naming regular expressions
+
+rDesc = //;
+
+functionNamesLikeThis;
+variableNamesLikeThis;
+ConstructorNamesLikeThis;
+EnumNamesLikeThis;
+methodNamesLikeThis;
+SYMBOLIC_CONSTANTS_LIKE_THIS;
+    ```
