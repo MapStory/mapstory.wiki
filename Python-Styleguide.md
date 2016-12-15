@@ -211,14 +211,6 @@ If you want to assign a value to a variable that will not be used again, name th
 
 Avoid one-letter variables (esp. `l`, `O`, `I`). 
 
-*Exception*: In very short blocks, when the meaning is clearly visible from the immediate context
-
-**Fine**
-```python
-for e in elements:
-    e.mutate()
-```
-
 Avoid redundant labeling.
 
 **Yes**
