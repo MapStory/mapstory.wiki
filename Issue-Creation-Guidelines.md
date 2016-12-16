@@ -10,6 +10,10 @@ A Story is a feature that we know all of the details about, and is small enough 
 
 A spike is an effort to research a specific feature before implementing it.
 
+### Bug
+
+A problem which impairs or prevents the features of the product.
+
 ### Improvement
 
 An improvement is an issue which affects an existing feature and has no effect on how the user experiences the application.
