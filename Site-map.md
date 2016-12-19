@@ -5,18 +5,22 @@ The following site map represents visually the organization of MapStory.org. It 
 | Page # | Page Title | Templates | JS Assets  |
 | --- | --- | --- | --- |
 | 1 | Home | | |
+| 2.0 | Explore (shared) | | |
 | 2.1 | Explore > Search for Content | | |
 | 2.2 | Explore > Search for StoryTellers | | |
 | 3 | Get Started | | |
+| 4.0 | Journal (shared) | | |
 | 4.1 | Journal > Home | | |
 | 4.2 | Journal > Write/Edit/Draft Journal Entry | | |
 | 4.3 | Journal > Reply to Journal Entry | | |
+| 5.0 | Create | | |
 | 5.1 | Create > Import StoryLayer | | |
 | 5.2 | Create > Create StoryLayer | | |
 | 5.3 | Create > Upload Icons | | |
 | 5.4 | Create > Composer > Welcome Modal | | |
 | 5.5 | Create > Composer > Compose Story | | |
 | 5.6 | Create > Composer > Take a Tour | | |
+| 6.0 | User Menu | | |
 | 6.1 | User Menu > Edit Profile | | |
 | 6.2 | User Menu > Change Password | | |
 | 6.3 | User Menu > Notification Settings | | |
@@ -33,8 +37,16 @@ The following site map represents visually the organization of MapStory.org. It 
 | 6.5.3 | Admin Menu > Invite User | | |
 | 6.5.4 | Admin Menu > Remote Services | | |
 | 6.5.5 | Admin Menu > GeoServer | | |
+| 7.0 | Log In | | |
 | 7.1 | Log In > Log In | | |
 | 7.1.1 | Log In > Forgot Password | | |
 | 7.2 | Log In > Sign Up | | |
 | 7.2.1 | Log In > Sign Up > Get Involved | | |
 | 7.2.2 | Log In > Sign Up > Terms of Service | | |
+
+### Partial Templates
+| Page Title | Templates | JS Assets  |
+| --- | --- | --- |
+| Header | | |
+| Footer | | |
+| Result Content Card | | |
