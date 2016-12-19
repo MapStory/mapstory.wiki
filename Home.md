@@ -7,6 +7,7 @@ Welcome to the MapStory wiki!
 ## Contributor Guides
 
 * [[How to Contribute]]
+* [[Issue Creation Guidelines]]
 * [[Developer Setup]]
 * [[HTML Styleguide]]
 * [[CSS Styleguide]]
