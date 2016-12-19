@@ -2,6 +2,7 @@ The following site map represents visually the organization of MapStory.org. It 
 
 [<img src="https://cloud.githubusercontent.com/assets/1529366/21276373/ba0812d4-c396-11e6-9b29-1f00d47b1ef6.png">](https://cloud.githubusercontent.com/assets/1529366/21276373/ba0812d4-c396-11e6-9b29-1f00d47b1ef6.png)
 
+### Full Pages
 | Page # | Page Title | Templates | JS Assets  |
 | --- | --- | --- | --- |
 | 1 | Home | | |
@@ -44,7 +45,7 @@ The following site map represents visually the organization of MapStory.org. It 
 | 7.2.1 | Log In > Sign Up > Get Involved | | |
 | 7.2.2 | Log In > Sign Up > Terms of Service | | |
 
-### Partial Templates
+### Partials
 | Page Title | Templates | JS Assets  |
 | --- | --- | --- |
 | Header | | |
