@@ -4,7 +4,7 @@ Welcome to the MapStory wiki!
 
 To facilitate efficient communication and assist the team in understanding and addressing issues quickly, please use the following guides to create issues. If you're uncertain how to categorize a particular issue, try writing it up first and then seeing which type it fits best with, or tag someone from the team for help in labeling/classifying.
 
-Labels for each issue type exist and should be applied accordingly, which will help the team prioritize work.
+Labels for each issue type exist and should be applied accordingly, which will help the team prioritize work. Please file issues in the MapStory/mapstory repo here: https://github.com/MapStory/mapstory/issues. 
 
 Any issues created that don't follow these guides risk being closed by the team until they've been sufficiently revised. Closing issues that don't conform to these standards helps the team focus on tasks that are understandable and achievable. However, don't be discouraged! If your issue is closed, take that as a signal that more information is needed before the team can properly prioritize and begin work, and try again. Closing issues without enough information prevents a cluttered backlog (which can get pretty gnarly over time).
 
