@@ -15,7 +15,7 @@ To request a feature, include the following information:
     * [User Stories Acceptance Definition and Criteria in Agile Methodologies](http://www.yodiz.com/blog/user-stories-acceptance-definition-and-criteria-in-agile-methodologies/)
     * [What Characteristics Make Good Agile Acceptance Criteria?](http://www.seguetech.com/what-characteristics-make-good-agile-acceptance-criteria/)
 
-1. **Mock-up or design collateral** - If the feature involves a change to the UI that's visible to the user, design should be consulted or involved. *Read more about [[how to request a design story]].
+1. **Mock-up or design collateral** - If the feature involves a change to the UI that's visible to the user, design should be consulted or involved. *Read more about [[how to request a design story]]*.
 
 1. **Be sure to apply the label "feature" to your issue** when you submit it:
 
