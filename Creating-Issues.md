@@ -6,7 +6,7 @@ Any issues created that don't follow these guides risk being closed by the team 
 
 * **Feature** - Features provide value to the end user, allowing them to do or accomplish something that wasn't previously possible. This includes improvements to and expansions of existing features, and isn't necessarily limited to the UI. ***Read more about [[how to request a feature]].***
 
-* **Spike** - A spike is an effort to research a specific feature before implementing it. The outcome of a spike usually isn't something visible to the end user, but rather helps the team reach a decision about how to implement something (what technology to use, what steps to take, etc.), and may result in the creation of feature issues. These issues are likely created by team members. ***Read more about [[how to create a spike]].***
+* **Spike** - A spike is an effort to research a specific feature before implementing it. The outcome of a spike usually isn't something visible to the end user, but rather helps the team reach a decision about how to implement something (what technology to use, what steps to take, gathering research, etc.), and may result in the creation of feature issues. Spikes are usually created by team members, to be completed in advance of another task. ***Read more about [[how to create a spike]].***
 
 * **Bug** - A bug is a problem which impairs or prevents users from accessing or utilizing features in a way that is unexpected or unintentional. ***Read more about [[how to report a bug]].***
 
