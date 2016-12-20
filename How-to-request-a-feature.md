@@ -1,6 +1,6 @@
 Features provide value to the end user, allowing them to do or accomplish something that wasn't previously possible. This includes improvements to and expansions of existing features, and isn't necessarily limited to the UI.
 
-To request a feature, include the following information and add the label "feature" to your issue:
+To request a feature, include the following information:
 
 1. **User story** - A user story is a short description of and end user's need. User stories help guide conversation that leads to extracting business and technical requirements and eliminating hidden assumptions.  Use this simple template:  
 
