@@ -10,6 +10,9 @@ When reporting a bug, please provide:
 1. screenshots of the bug
 1. operating environment (browser with version, OS, etc)
 1. time stamp (when this occurred)
+1. Be sure to apply the label "bug" to your issue when you submit it:
+
+    ![screen shot 2016-12-20 at 11 11 27 am](https://cloud.githubusercontent.com/assets/1529366/21360352/2a0da696-c6a5-11e6-9126-f0cce28660da.png)
 
 An example of a helpful bug report:
 ```
@@ -22,7 +25,3 @@ When I visit https://demo.mapstory.org/maps/edit?layer=geonode:roadtrip&mode=edi
 
 When I saw this bug, I was using Chrome Version 54.0.2840.98 (64-bit), and Mac OS X 10.11.6.
 ```
-
-Be sure to apply the label "bug" to your issue when you submit it:
-
-![screen shot 2016-12-20 at 11 11 27 am](https://cloud.githubusercontent.com/assets/1529366/21360352/2a0da696-c6a5-11e6-9126-f0cce28660da.png)
