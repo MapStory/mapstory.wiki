@@ -3,6 +3,7 @@ Testing happens on the [MapStory.org production site](http://mapstory.org).
 Prior to reporting a bug, talk to someone else in the #RapidFeedbackTeam channel or on the team to confirm that they are also able to see the bug using your reproduction steps. This is especially helpful, since it eliminates the possibility that the bug you saw is related to clearing your cache, etc., and something that definitely needs developer attention.
 
 When reporting a bug, please provide:
+
 1. steps to reproduce the bug (if a developer cannot reproduce it, it becomes much more difficult to fix)
 1. URL where the bug occurred
 1. what user you're logged in as (what username, is it an admin?)
