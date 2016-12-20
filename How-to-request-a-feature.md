@@ -17,20 +17,20 @@ To request a feature, include the following information:
 
 1. **Mock-up or design collateral** - If the feature involves a change to the UI that's visible to the user, design should be consulted or involved. *Read more about [[how to request a design story]].
 
-An example of a helpful feature request:
+   An example of a helpful feature request:
+   ```
+   As a user composing a story
+   I want to see the edges of my StoryFrame when I set it
+   In order to understand what viewers see when they play my MapStory
+
+   Acceptance Criteria
+   - The StoryFrame maintains the same aspect ratio, even when resized
+   - The user can access and use zoom buttons while setting the StoryFrame
+   - The edges of the StoryFrame are always visible, and cannot be resized exceed the user's browser width or height
+
+   [mock-up from design]
 ```
-As a user composing a story
-I want to see the edges of my StoryFrame when I set it
-In order to understand what viewers see when they play my MapStory
 
-Acceptance Criteria
-- The StoryFrame maintains the same aspect ratio, even when resized
-- The user can access and use zoom buttons while setting the StoryFrame
-- The edges of the StoryFrame are always visible, and cannot be resized exceed the user's browser width or height
-
-[mock-up from design]
-```
-
-1. Be sure to apply the label "feature" to your issue when you submit it:
+1. **Be sure to apply the label "feature" to your issue** when you submit it:
 
     ![screen shot 2016-12-20 at 11 48 33 am](https://cloud.githubusercontent.com/assets/1529366/21361594/458cd4e6-c6aa-11e6-9398-c7cb3cefbf7c.png)
