@@ -31,6 +31,6 @@ Acceptance Criteria
 [mock-up from design]
 ```
 
-Be sure to apply the label "feature" to your issue when you submit it:
+1. Be sure to apply the label "feature" to your issue when you submit it:
 
-![screen shot 2016-12-20 at 11 48 33 am](https://cloud.githubusercontent.com/assets/1529366/21361594/458cd4e6-c6aa-11e6-9398-c7cb3cefbf7c.png)
+    ![screen shot 2016-12-20 at 11 48 33 am](https://cloud.githubusercontent.com/assets/1529366/21361594/458cd4e6-c6aa-11e6-9398-c7cb3cefbf7c.png)
