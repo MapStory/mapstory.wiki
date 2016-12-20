@@ -1,6 +1,6 @@
 Testing happens on MapStory.org production site.
 
-Please report bugs to MapStory Github page (https://github.com/MapStory/mapstory). Prior to reporting a bug, talk to someone else in the #RapidFeedbackChannel or on the team to confirm that they are also able to see the bug using your reproduction steps. This is especially helpful, since it eliminates the possibility that the bug you saw is related to clearing your cache, etc., and something that definitely needs developer attention.
+Please report bugs to MapStory Github page (https://github.com/MapStory/mapstory). Prior to reporting a bug, talk to someone else in the #RapidFeedbackTeam channel or on the team to confirm that they are also able to see the bug using your reproduction steps. This is especially helpful, since it eliminates the possibility that the bug you saw is related to clearing your cache, etc., and something that definitely needs developer attention.
 
 When reporting a bug, please provide:
 * steps to reproduce the bug (if a developer cannot reproduce it, it becomes much more difficult to fix)
@@ -21,3 +21,7 @@ When I visit https://demo.mapstory.org/maps/edit?layer=geonode:roadtrip&mode=edi
 
 When I saw this bug, I was using Chrome Version 54.0.2840.98 (64-bit), and Mac OS X 10.11.6.
 ```
+
+Be sure to apply the label "bug" to your issue when you submit it:
+
+![screen shot 2016-12-20 at 11 11 27 am](https://cloud.githubusercontent.com/assets/1529366/21360352/2a0da696-c6a5-11e6-9126-f0cce28660da.png)
