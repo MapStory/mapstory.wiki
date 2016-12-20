@@ -1,6 +1,8 @@
 Welcome to the MapStory wiki!
 
 ## Creating Issues
+Are you a MapStory user? Part of the team? Someone from the open source community? Whatever the answer, these guidelines will help you help the team deliver quality work efficiently! Please take a peek before you submit an issue, or follow these guidelines before re-opening an issue the team has closed for lack of detail.
+
 * [[Creating Issues]] (overview)
 * [[How to request a feature]]
 * [[How to create a spike]]
@@ -9,6 +11,7 @@ Welcome to the MapStory wiki!
 * [[How to create a milestone]]
 
 ## Contributor Guides
+Just joined the team or planning to develop on the project? Here are some styleguides and contribution guidelines that will help you get up to speed:
 
 * [[How to Contribute]]
 * [[Developer Setup]]
