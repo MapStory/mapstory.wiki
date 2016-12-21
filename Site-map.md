@@ -1,53 +1,95 @@
-The following site map represents visually the organization of MapStory.org. It may be useful in discussing user paths or where certain templates and assets are located.
+# Site Map
+The following site map represents visually the organization of MapStory.org. It may be useful in discussing user paths or where certain templates and assets are located. Note that this site map is in progress and doesn't yet represent all the pages on MapStory.org (see legend for more detail). 
+
+Contact [@glynnis](http://github.com/glynnis) if you see specific areas that need revision or you have questions.
 
 [<img src="https://cloud.githubusercontent.com/assets/1529366/21276373/ba0812d4-c396-11e6-9b29-1f00d47b1ef6.png">](https://cloud.githubusercontent.com/assets/1529366/21276373/ba0812d4-c396-11e6-9b29-1f00d47b1ef6.png)
 
-### Full Pages
-| Page # | Page Title | Templates | JS Assets  |
-| --- | --- | --- | --- |
-| 1 | Home | | |
-| 2.0 | Explore (shared) | | |
-| 2.1 | Explore > Search for Content | | |
-| 2.2 | Explore > Search for StoryTellers | | |
-| 3 | Get Started | | |
-| 4.0 | Journal (shared) | | |
-| 4.1 | Journal > Home | | |
-| 4.2 | Journal > Write/Edit/Draft Journal Entry | | |
-| 4.3 | Journal > Reply to Journal Entry | | |
-| 5.0 | Create | | |
-| 5.1 | Create > Import StoryLayer | | |
-| 5.2 | Create > Create StoryLayer | | |
-| 5.3 | Create > Upload Icons | | |
-| 5.4 | Create > Composer > Welcome Modal | | |
-| 5.5 | Create > Composer > Compose Story | | |
-| 5.6 | Create > Composer > Take a Tour | | |
-| 6.0 | User Menu | | |
-| 6.1 | User Menu > Edit Profile | | |
-| 6.2 | User Menu > Change Password | | |
-| 6.3 | User Menu > Notification Settings | | |
-| 6.4.1 | User Menu > Profile > Stories | | |
-| 6.4.2 | User Menu > Profile > Layers | | |
-| 6.4.3 | User Menu > Profile > Uploads | | |
-| 6.4.4 | User Menu > Profile > Messages | | |
-| 6.4.5 | User Menu > Profile > Activity Feed | | |
-| 6.4.6 | User Menu > Profile > Journal Entries | | |
-| 6.4.7 | User Menu > Profile > Favorites | | |
-| 6.4.8 | User Menu > Profile > Icons | | |
-| 6.5.1 | Admin Menu > Admin Panel | | |
-| 6.5.2 | Admin Menu > Announcements | | |
-| 6.5.3 | Admin Menu > Invite User | | |
-| 6.5.4 | Admin Menu > Remote Services | | |
-| 6.5.5 | Admin Menu > GeoServer | | |
-| 7.0 | Log In | | |
-| 7.1 | Log In > Log In | | |
-| 7.1.1 | Log In > Forgot Password | | |
-| 7.2 | Log In > Sign Up | | |
-| 7.2.1 | Log In > Sign Up > Get Involved | | |
-| 7.2.2 | Log In > Sign Up > Terms of Service | | |
+# Template Locations
+In addition to MapStory's scaffolding being in state of flux as refactoring and a move from MapLoom to Story Tools takes place, MapStory relies on several other projects for key interfaces and feature sets. For this reason, those new to the project may struggle to understand where to find specific templates and files to make changes to the UI.
 
-### Partials
-| Page Title | Templates | JS Assets  |
-| --- | --- | --- |
-| Header | | |
-| Footer | | |
-| Result Content Card | | |
+Though the team is working to improve name spacing and project structure so that finding files and templates is more intuitive, in the mean time our hope is that this documentation will help provide some orientation. 
+
+Where possible, numbers that correspond to the site map above have been used.
+
+## Common templates
+Most pages on MapStory draw from these common templates.
+
+* **Site Base - [mapstory/mapstory/templates/site_base.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/site_base.html)**
+    Contains:
+    * the site's `<head>` tag, which includes minified stylesheets and vendor scripts
+    * the `<body>` tag
+    * plenty of `%include` statements to pull in the header, body, sidebar, `%middle`, footer, `_site_scripts.html`, etc.
+* **Header - [mapstory/mapstory/templates/_header.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/_header.html)** - Contains code for the site navigation for authenticated users and users who have not logged in.
+
+    Both **[mapstory/mapstory/templates/_login_register.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/_login_register.html)** and **[mapstory/mapstory/templates/_site_scripts.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/_site_scripts.html)** are included in `_header.html`.
+* **Site Scripts - [mapstory/mapstory/templates/_site_scripts.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/_site_scripts.html)** - Contains `<script>` tags that bring in vendor JS, including autocomplete and [OS Geo Importer](https://github.com/GeoNode/django-osgeo-importer).
+* **Login/Register Modal - [mapstory/mapstory/templates/_login_register.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/_login_register.html)** - Contains code for the login modal—both the login form and the sign up form.
+* **Footer - [mapstory/mapstory/templates/_footer.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/_footer.html)** - Contains code for the footer.
+
+## Home
+* **[mapstory/mapstory/templates/index.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/index.html)** - Contains code for the home page. Note that `THEME == orange` is the proper [MapStory.org](http://mapstory.org) site. Other themes in the code apply variations in the UI for customers who run a white labeled version of MapStory.
+* **[mapstory/mapstory/templates/mapstory/_extended_index.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/mapstory/_extended_index.html)** - Contains the Community Initiatives and Sponsors areas of the homepage (which don't appear on white labeled versions of MapStory).
+
+## Explore
+* **[mapstory/mapstory/templates/search/searchn.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/search/searchn.html)** - Extends `site_base.html` and contains code for both the "Search for StoryTellers" and the "Search for Content" tabs of the Explore page.
+* **Sidebars**
+  * **[mapstory/mapstory/templates/search/_sidebar_bestof.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/search/_sidebar_bestof.html)** - The Category list and Trending Tags on the Content page.
+  * **[mapstory/mapstory/templates/search/_refine_profiles.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/search/_refine_profiles.html)** - The "Refine Search" sidebar on the StoryTellers page.
+* **Sorting**
+  * **[mapstory/mapstory/templates/search/_sort_filters_content.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/search/_sort_filters_content.html)** - The sorting filters below the search bar on the Content page. 
+  * **[mapstory/mapstory/templates/search/_sort_filters_users.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/search/_sort_filters_users.html)** - The sorting filters below the search bar on the StoryTellers page. 
+* **Results**
+  * **[mapstory/mapstory/templates/search/_result_content.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/search/_result_content.html)** - The results list of cards for Content.
+  * **[mapstory/mapstory/templates/search/_result_users.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/search/_result_users.html)** - The results list of cards for StoryTellers.
+
+## Get Started
+* **[mapstory/mapstory/templates/mapstory/getpage.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/mapstory/getpage.html)** - Extends `site_base.html`.
+
+## Journal
+* **Home** - **[mapstory/mapstory/journal/templates/journal/journal.html](https://github.com/MapStory/mapstory/blob/master/mapstory/journal/templates/journal/journal.html)** - Extends `site_base.html`.
+* **Write/Edit/Draft Journal Entry** - **[mapstory/mapstory/journal/templates/journal/journal_edit.html](https://github.com/MapStory/mapstory/blob/master/mapstory/journal/templates/journal/journal_edit.html)**
+* **Journal Detail Page (+ replies)** - **[mapstory/mapstory/journal/templates/journal/journal_detail.html](https://github.com/MapStory/mapstory/blob/master/mapstory/journal/templates/journal/journal_detail.html)**
+
+## Comments
+* Both the Journal and Layer Detail pages use these templates. Templates are rendered along with logic that comes from an external library, [Django Threaded Comments](https://github.com/HonzaKral/django-threadedcomments)
+* **[mapstory/mapstory/templates/comments/base.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/comments/base.html)**
+* **[mapstory/mapstory/templates/comments/comment.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/comments/comment.html)**
+* **[mapstory/mapstory/templates/comments/form.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/comments/form.html)**
+
+## Create
+* **Import StoryLayer Modal** - **[mapstory/mapstory/static/mapstory/partials/uploadWizard.html](https://github.com/MapStory/mapstory/blob/master/mapstory/static/mapstory/partials/uploadWizard.html)** - Comes from [OS Geo Importer](https://github.com/GeoNode/django-osgeo-importer)
+* **Create StoryLayer** - **[mapstory/mapstory/static/mapstory/partials/createLayerModal.html](https://github.com/MapStory/mapstory/blob/master/mapstory/static/mapstory/partials/createLayerModal.html)** - Comes from [OS Geo Importer](https://github.com/GeoNode/django-osgeo-importer)
+* **Upload Icons** - **[mapstory/mapstory/templates/icons/icon_upload.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/icons/icon_upload.html)** - Extends `site_base.html`.
+* **Composer**
+  * **[mapstory/mapstory/templates/composer/maploom.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/composer/maploom.html)** - New Story.
+  * **[mapstory/mapstory/templates/composer/maploom.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/composer/maploom.html)** - Return to draft (same template as new story).
+  * **Compose Story**
+    * **[maploom/src/common/map/partial/mapproperties.tpl.html](https://github.com/MapStory/MapLoom/blob/feature/composer-wip/src/common/map/partial/mapproperties.tpl.html)** - Story properties modal. This is also where modals about publishing and saving a story live.
+    * **[maploom/src/common/sidebar/partials](https://github.com/MapStory/MapLoom/tree/feature/composer-wip/src/common/sidebar/partials)** - Composer sidebars.
+    * **[maploom/src/common/tour/partial/tour.tpl.html](https://github.com/MapStory/MapLoom/blob/feature/composer-wip/src/common/tour/partial/tour.tpl.html)** - Take a Tour, same as a new story + `maploom/src/common/tour/partial`
+
+## Edit Profile
+* **[mapstory/mapstory/templates/people/profile_edit.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/people/profile_edit.html)** - Comes from HTML generated by django in [mapstory/mapstory/forms.py](https://github.com/MapStory/mapstory/blob/master/mapstory/forms.py) under `EditProfileForm`.
+
+## Change Password
+* **[mapstory/mapstory/templates/people/profile_edit.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/people/profile_edit.html)** - Comes from [Django User Account]()'s `changePasswordView`. There are no templates or overrides for this in MapStory currently.
+
+## Notification Settings
+* **[mapstory/mapstory/templates/people/profile_detail.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/people/profile_detail.html)** - HTML generated by django in [mapstory/mapstory/notifications.py](https://github.com/MapStory/mapstory/blob/master/mapstory/notifications.py) under `PROFILE_NOTICE_SETTINGS`.
+* Redirects to profile page before loading the modal.
+
+## Profile
+* *TODO*: Fill out this section.
+
+## Admin
+* *TODO*: Fill out this section.
+
+## Log In
+* *TODO*: Fill out this section.
+
+## Viewer
+* *TODO*: Fill out this section.
+
+## Detail Pages
+* *TODO*: Fill out this section.
