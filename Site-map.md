@@ -20,9 +20,7 @@ Most pages on MapStory draw from these common templates.
     * the site's `<head>` tag, which includes minified stylesheets and vendor scripts
     * the `<body>` tag
     * plenty of `%include` statements to pull in the header, body, sidebar, `%middle`, footer, `_site_scripts.html`, etc.
-* **Header - [mapstory/mapstory/templates/_header.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/_header.html)** - Contains code for the site navigation for authenticated users and users who have not logged in.
-
-    Both **[mapstory/mapstory/templates/_login_register.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/_login_register.html)** and **[mapstory/mapstory/templates/_site_scripts.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/_site_scripts.html)** are included in `_header.html`.
+* **Header - [mapstory/mapstory/templates/_header.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/_header.html)** - Contains code for the site navigation for authenticated users and users who have not logged in. Includes `_login_register.html` (see below).
 * **Site Scripts - [mapstory/mapstory/templates/_site_scripts.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/_site_scripts.html)** - Contains `<script>` tags that bring in vendor JS, including autocomplete and [OS Geo Importer](https://github.com/GeoNode/django-osgeo-importer).
 * **Login/Register Modal - [mapstory/mapstory/templates/_login_register.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/_login_register.html)** - Contains code for the login modal—both the login form and the sign up form.
 * **Footer - [mapstory/mapstory/templates/_footer.html](https://github.com/MapStory/mapstory/blob/master/mapstory/templates/_footer.html)** - Contains code for the footer.
