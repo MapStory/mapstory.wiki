@@ -1,4 +1,3 @@
-# Site Map
 The following site map represents visually the organization of MapStory.org. It may be useful in discussing user paths or where certain templates and assets are located. Note that this site map is in progress and doesn't yet represent all the pages on MapStory.org (see legend for more detail). 
 
 Contact [@glynnis](http://github.com/glynnis) if you see specific areas that need revision or you have questions.
