@@ -1,16 +1,16 @@
-* **[[Creating Issues]]**
-  * [[How to request a feature]]
-  * [[How to create a spike]]
-  * [[How to report a bug]]
-  * [[How to request a design story]]
-  * [[How to create a milestone]]
+**[[Creating Issues]]**
+* [[How to request a feature]]
+* [[How to create a spike]]
+* [[How to report a bug]]
+* [[How to request a design story]]
+* [[How to create a milestone]]
 
-* **[[How to Contribute]]**
-  * [[Developer Setup]]
-  * [[HTML Styleguide]]
-  * [[CSS Styleguide]]
-  * [[Javascript Styleguide]]
-  * [[Python Styleguide]]
-  * [[Testing]]
+**[[How to Contribute]]**
+* [[Developer Setup]]
+* [[HTML Styleguide]]
+* [[CSS Styleguide]]
+* [[Javascript Styleguide]]
+* [[Python Styleguide]]
+* [[Testing]]
 
-* **[[Site Map]]**
+**[[Site Map]]**
