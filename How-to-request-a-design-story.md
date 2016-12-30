@@ -4,7 +4,7 @@ Design stories fall somewhere between feature requests and spikes—often there 
 
 To request a design story, include the following information:
 
-1. **User story** - A user story is a short description of and end user's need. User stories help guide conversation that leads to extracting business and technical requirements and eliminating hidden assumptions.  Use this simple template:  
+1. **User story** - A user story is a short description of an end user's need. User stories help guide conversation that leads to extracting business and technical requirements and eliminating hidden assumptions.  Use this simple template:  
 
     > As a *[specific user/persona/role]* I want *[desired feature/issue that needs to be solved]*, so that *[benefit from implementing the feature]*.  
 
