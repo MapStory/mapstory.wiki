@@ -9,6 +9,7 @@ Spikes are especially useful to:
 Spike results are different from a story since they generally produce information rather than working code. You can read more written about spikes [here](http://www.scaledagileframework.com/spikes/).
 
 To create a spike, include the following information:
+
 1. **Specific questions to be answered** - Are there specific questions that will be answered based on the spike deliverable? List them.
 
 1. **The expected deliverable of the spike** - The output of a spike should be demonstrable and visible to the team. Will the expected deliverable be feature requests? A demo to the team of a new technology? A short presentation of findings during a team meeting?
