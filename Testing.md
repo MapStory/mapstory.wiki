@@ -12,14 +12,14 @@ Inside the vagrant shell:
 
 ```bash
 # Go to the working directory
-cd /srv/git/mapstory/mapstory-geonode/
+cd /srv/git/mapstory/mapstory/
 
 # Change users
 sudo su mapstory
 workon mapstory
 
 # Run all tests
-python manage.py test mapstory.test
+coverage run ./manage.py test; coverage report; coverage html -d cover
 
 # Run box tests only
 python manage.py test mapstory.apps.boxes.tests
