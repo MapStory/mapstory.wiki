@@ -21,20 +21,10 @@ workon mapstory
 # Run all tests
 coverage run ./manage.py test; coverage report; coverage html -d cover
 
-# Run box tests only
-python manage.py test mapstory.apps.boxes.tests
+# Cherrypicking tests
+# For example to only run boxes tests:
+coverage run ./manage.py test mapstory.apps.boxes.tests; coverage report; coverage html -d cover
 ```
-
-### Including unit tests
-
-For tests to be included in the automated testing they must be imported inside the file `mapstory/test.py`
-like this: 
-
-```python
-# Import box tests into automated testing
-from apps.boxes.tests import *
-``` 
-
 ## End-to-end tests
 
 For running end-to-end tests:
