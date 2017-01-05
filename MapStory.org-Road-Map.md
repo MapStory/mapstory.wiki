@@ -1,28 +1,32 @@
 This road map starts with items we hope to tackle in the near-term, and is roughly in order of priority with farther-future pursuits we are still working to define near the bottom. Note that priorities (especially those closer to the bottom) may naturally shift and change order as the team completes work.
 
 1. [[Tech Debt]]
- - Address tech debt left from 2016
- - Prevent regressions
- - Get back up to date with core GeoNode
- - Prep for Data Model & Composer improvements (StoryTools refactor, removing old code, etc.)
- - Infrastructure improvements
+ - Tech Debt Left From 2016
+ - Prevent Regressions
+ - Get Back Up to Date with Core GeoNode
+ - Prep for Data Model & Composer Improvements
+ - Infrastructure Improvements
 1. [[Data Model Improvements]]
  - Gazetteer
  - Importer & Data Standardization Improvements
- - Standardize schemas on import
- - Features to enhance Initiatives
+ - Standardize Schemas on Import
+ - Features to Enhance Initiatives
 1. [[Story Composer, Viewer & Details Page Improvements]]
- - StoryTools refactor
- - Implement improvements for Composer
- - Implement improvements for the MapStory Viewer & Story Details Page
+ - StoryTools Refactor
+ - Improvements for Composer
+ - Improvements for the MapStory Viewer & Story Details Page
  - Future work
 1. [[Layer Editor, Viewer & Details Page Improvements]]
- - Layer Editor improvements
- - Implement improvements for the Layer Viewer & Layer Details Page
+ - Layer Editor Improvements
+ - Improvements for the Layer Viewer & Layer Details Page
+ - Improvements That Require New GeoGig Features
 1. [[Explore & Content Discovery Improvements]]
- - Add geospatial and temporal search to aid in discovery
- - Improve search consistency
- - Profile improvements
+ - Add Geospatial and Temporal Search to Aid in Discovery
+ - Improve Search Consistency
+ - Profile Improvements
 1. [[Open Data Community]]
- - Improvements to stars, reviews, comments, and other social and ratings-oriented features on details pages
- - Help users communicate change & intent
+ - Organization Pages
+ - Community Initiatives
+ - Improve Notifications
+ - Community Improvements to Layer Detail pages
+ - Peer Review Tools
