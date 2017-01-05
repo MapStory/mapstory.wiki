@@ -30,3 +30,10 @@ This road map starts with items we hope to tackle in the near-term, and is rough
  - Improve Notifications
  - Community Improvements to Layer Detail pages
  - Peer Review Tools
+1. [[ Ideas for the Future That Still Need Definition]]
+ - Warper & Wiki Login Integration
+ - Robust Support for Geologic Time
+ - 3D MapStories
+ - Crowdsourced Translation
+ - Developers Tab on Details Pages
+ - Collaborative Editing
