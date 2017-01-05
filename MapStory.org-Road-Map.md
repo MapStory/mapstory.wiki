@@ -4,7 +4,7 @@ This road map starts with items we hope to tackle in the near-term, and is rough
  - Prevent regressions
  - Get back up to date with core GeoNode
  - Prep for Data Model & Composer improvements (StoryTools refactor, removing old code, etc.)
-1. [[Data model Improvements]], with eye toward longevity
+1. [[Data Model Improvements]]
  - Gazetteer
  - Importer improvements
  - Features to enhance Initiatives
