@@ -11,6 +11,9 @@
 - Standards/schemas on import
  - To support/enable Gazetteer
  - To support/enable Initiatives' schemas and encourage users to support Initiatives' efforts/themes
+- Support for Raster data
+- Allow users to append and/or join data to layers
+- Support for negative time
 
 ### Features to enhance Initiatives
 - Allow initiatives to define and standardize around their own schemas
