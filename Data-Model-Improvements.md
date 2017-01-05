@@ -8,11 +8,13 @@
 
 ### Importer & Data Standardization Improvements
 - Connect importer to remote data streams like WMS, GeoRSS, KML, etc. and allow syncing to keep them up to date.  - Could/should we leverage external data sets via Registry? Are they spatiotemporal and could be used as cards in our search? Do they have an owner (since MapStory doesn’t allow orphaned layers) etc. Discuss in data model discussion to provide clarity to make sure there’s alignment of what it means to have data in MapStory. Could we hit remote servers and have use cases like Planet Labs?
-- Standards/schemas on import
- - To support/enable Gazetteer
- - To support/enable Initiatives' schemas and encourage users to support Initiatives' efforts/themes
+
+### Standardize schemas on import
+- To support/enable Gazetteer
+- To support/enable Initiatives' schemas and encourage users to support Initiatives' efforts/themes (see [Features to enhance Initiatives](https://github.com/MapStory/mapstory/wiki/Data-Model-Improvements#features-to-enhance-initiatives))
 - Support for Raster data
-- Allow users to append and/or join data to layers
+- Allow users to append/join data to existing geospatial layers
+- Consider what will allow support of Geologic time
 - Support for negative time
 - On import, users should be able to indicate if they're uploading referential data
  - Right now, MapStory users duplicate referential data so they can add additional information to it
@@ -25,10 +27,6 @@
 - Add support for raster data
  - Warper improvements can be made once we have raster support
  - Helps with “back in time” pre-GIS data
-### Standards/schemas on import
-- Allow users to append/join data to existing geospatial layers
-- Consider what will allow support of Geologic time
-- Support for negative time
 - Enable Community Initiative Leads to define pre-set Schemas for data imported or appended to initiative StoryLayers
  - This will be a great way to engage users and give them a mechanism for participation. For example: voting and gerrymandering as an avenue for teachers to engage their class.
 - Technical components that an initiative needs
