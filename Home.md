@@ -24,3 +24,6 @@ Just joined the team or planning to develop on the project? Here are some styleg
 
 ## Site Map
 We've got a site map as well as some documentation about where to find particular templates, Javascript assets, etc., and where we're overriding or relying on other open source projects for our UI. Check out the [[Site Map]] page for the deep dive.
+
+## MapStory.org Roadmap
+Interested in what the team will be up to in the future? Check out our [[MapStory.org Road Map]] for details. The the list starts with items we hope to tackle in the near-term, and is roughly in order with farther-future pursuits we are still working to define near the bottom.
