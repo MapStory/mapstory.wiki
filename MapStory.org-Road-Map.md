@@ -3,7 +3,7 @@ This road map starts with items we hope to tackle in the near-term, and is rough
 1. [[Tech Debt]]
  - Prevent regressions
  - Get back up to date with core GeoNode
- - Prep for Data Model & Composer improvements (StoryTools refactor, removing old cold, etc.)
+ - Prep for Data Model & Composer improvements (StoryTools refactor, removing old code, etc.)
 1. [[Data model Improvements]], with eye toward longevity
  - Gazetteer
  - Standardized schema(s) on import
