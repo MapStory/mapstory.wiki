@@ -1,32 +1,37 @@
-- Address tech debt left from 2016
- - This needs more detail & definition
-- Prevent regressions
- - This will be done by completing the automated testing suite.
- - Establish standard best practices for new development, create a process to support them, and ensure they are followed
- - Increase test coverage from 37% to as close to 100% as possible
- - Tests can be added as we do refactor work and touch different areas of the site
- - Set benchmarks for areas that won't see new development in the near term
+### Address tech debt left from 2016
+- This needs more detail & definition
+
+### Prevent regressions
+- This will be done by completing the automated testing suite.
+- Establish standard best practices for new development, create a process to support them, and ensure they are followed
+- Increase test coverage from 37% to as close to 100% as possible
+- Tests can be added as we do refactor work and touch different areas of the site
+- Set benchmarks for areas that won't see new development in the near term
 - Create a process for systematically addressing bugs
  - So that bugs are regularly addressed but don't derail new development efforts, define a system of classifying bug severity to help the team better prioritize and address bugs.
-- Get back up to date with core GeoNode
-- Prep for Data Model & Composer improvements
- - StoryTools refactor
- - Remove old code
-- Infrastructure improvements
- - Fix build process to work better with OS-Geo Importer
- - StoryScapes Devops work
-  - caching at most every level and auto deploying more servers as resources get maxed out
-  - Set up Redmine
-  - Code in GitLab
-  - Building in Jenkins
-  - About.yml (in project) compliant with 18F standard
-  - “Sidecar” GitLab project for additional .yml files to support automated security artifact generation
-  - Jenkins build tied in with:
-   - SonarQube
-   - HP Fortify (maybe findbugs in the future)
-   - OWASP ZAP
-   - Ion Channel
-   - Nessus/OpenScap
- - Manual research for vulnerabilities (especially for code not covered by scanning suite)
+
+### Get back up to date with core GeoNode
+- Needs better definition.
+
+### Prep for Data Model & Composer Improvements
+- StoryTools refactor
+- Remove old code
+
+### Infrastructure improvements
+- Fix build process to work better with OS-Geo Importer
+- StoryScapes Devops work
+ - caching at most every level and auto deploying more servers as resources get maxed out
+ - Set up Redmine
+ - Code in GitLab
+ - Building in Jenkins
+ - About.yml (in project) compliant with 18F standard
+ - “Sidecar” GitLab project for additional .yml files to support automated security artifact generation
+ - Jenkins build tied in with:
+  - SonarQube
+  - HP Fortify (maybe findbugs in the future)
+  - OWASP ZAP
+  - Ion Channel
+  - Nessus/OpenScap
+- Manual research for vulnerabilities (especially for code not covered by scanning suite)
  - Remediation identified for any vulnerabilities
  - GEOAXiS Integration (once inside UC)
