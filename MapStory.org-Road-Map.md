@@ -17,6 +17,10 @@ This road map starts with items we hope to tackle in the near-term, and is rough
 1. [[Layer Editor, Viewer & Details Page Improvements]]
  - Layer Editor improvements
  - Implement improvements for the Layer Viewer & Layer Details Page
+1. [[Explore & Content Discovery Improvements]]
+ - Add geospatial and temporal filters to aid in discovery
+ - Improve search consistency
+ - Profile improvements
 1. [[Open Data Community]]
  - Improvements to stars, reviews, comments, and other social and ratings-oriented features on details pages
  - Help users communicate change & intent
