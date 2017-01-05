@@ -1,9 +1,11 @@
 This road map starts with items we hope to tackle in the near-term, and is roughly in order of priority with farther-future pursuits we are still working to define near the bottom. Note that priorities (especially those closer to the bottom) may naturally shift and change order as the team completes work.
 
 1. [[Tech Debt]]
+ - Address tech debt left from 2016
  - Prevent regressions
  - Get back up to date with core GeoNode
  - Prep for Data Model & Composer improvements (StoryTools refactor, removing old code, etc.)
+ - Infrastructure improvements
 1. [[Data Model Improvements]]
  - Gazetteer
  - Importer improvements
