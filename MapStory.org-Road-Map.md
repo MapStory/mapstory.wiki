@@ -8,9 +8,9 @@ This road map starts with items we hope to tackle in the near-term, and is rough
  - Infrastructure improvements
 1. [[Data Model Improvements]]
  - Gazetteer
- - Importer improvements
+ - Importer & Data Standardization Improvements
+ - Standardize schemas on import
  - Features to enhance Initiatives
- - Standardized schema(s) on import
 1. [[Story Composer, Viewer & Details Page Improvements]]
  - StoryTools refactor
  - Implement improvements for Composer
