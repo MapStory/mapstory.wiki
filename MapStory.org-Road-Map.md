@@ -6,12 +6,9 @@ This road map starts with items we hope to tackle in the near-term, and is rough
  - Prep for Data Model & Composer improvements (StoryTools refactor, removing old code, etc.)
 1. [[Data model Improvements]], with eye toward longevity
  - Gazetteer
+ - Importer improvements
+ - Features to enhance Initiatives
  - Standardized schema(s) on import
-   - Establish place name standards & other data cleanliness that will help with future work on improvements to Explore, discoverability, etc.
- - Schemas for initiatives
- - Support for Raster data
- - Allow users to append and/or join data to layers
- - Support for negative time
 1. [[Story Composer, Viewer; & Details Page Improvements]]
  - StoryTools refactor
  - Implement improvements for Composer
