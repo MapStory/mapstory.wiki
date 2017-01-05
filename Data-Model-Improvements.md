@@ -25,7 +25,7 @@
 - Add support for raster data
  - Warper improvements can be made once we have raster support
  - Helps with “back in time” pre-GIS data
-- Standards/schemas on import
+### Standards/schemas on import
 - Allow users to append/join data to existing geospatial layers
 - Consider what will allow support of Geologic time
 - Support for negative time
