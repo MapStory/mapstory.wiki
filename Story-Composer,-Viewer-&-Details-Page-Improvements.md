@@ -67,3 +67,17 @@
  - Set desired time length and have playback work backwards
  - Allows different ‘pacing’ variables by decade and month for example
  - Works with existing Composer, like a toolkit that integrates with ext.js/geoext, could do something half way and keep old controls on composer and have a new one to work with it
+- Templates and pre-set configurations
+ - We should define a set of "templates" that guide the storyteller in composing a story of a particular type
+ - For example, many journalists will want to tell "quick stories" that almost serve as animated gifs. These stories will likely be a single chapter, have a fast playback rate, etc.
+ - These templates need user research and better definition.
+- Heatmap and Clustered Styling
+ - Needs user research, heuristic evaluation of competitor toolsets, and definition of scope
+ - Clustering is more important in the short term
+ - Heatmap is a nice to have
+ - Carto is the only platform that offers spatiotemporal visualization for points (not polygons, lines, etc.).    
+ - What is the best way to offer visualizations/styles on the timeline (as opposed to on the map)?
+ - The next generation of styling for MapStory will focus on dealing with the "clutter" that will emerge with MapStories that have several layers and lots of features. Clustering features that become "unclustered" upon zoom, and blobbing features into density heat maps are two starter solutions to think about.
+ - Reflect styles in CSS which is directly editable.
+ - Standardize CSS for maps between CartoCSS and GeoServer’s CSS stuff
+ - Let a user "pick" from a drop-down of publicly saved styles on a layer, similar to the way they can pick from a drop-down for basemaps now.
