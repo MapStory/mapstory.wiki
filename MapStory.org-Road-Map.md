@@ -13,6 +13,7 @@ This road map starts with items we hope to tackle in the near-term, and is rough
  - StoryTools refactor
  - Implement improvements for Composer
  - Implement improvements for the MapStory Viewer & Story Details Page
+ - Future work
 1. [[Layer Editor, Viewer & Details Page Improvements]]
  - Layer Editor improvements
  - Implement improvements for the Layer Viewer & Layer Details Page
