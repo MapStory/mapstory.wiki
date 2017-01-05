@@ -22,3 +22,4 @@
 * [[Layer Editor, Viewer & Details Page Improvements]]
 * [[Explore & Content Discovery Improvements]]
 * [[Open Data Community]]
+* [[Ideas for the Future That Still Need Definition]]
