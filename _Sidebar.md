@@ -18,6 +18,6 @@
 **[[MapStory.org Road Map]]**
 * [[Tech Debt]]
 * [[Data Model Improvements]]
-* [[Story Composer, Viewer; & Details Page Improvements]]
+* [[Story Composer, Viewer & Details Page Improvements]]
 * [[Layer Editor, Viewer & Details Page Improvements]]
 * [[Open Data Community]]
