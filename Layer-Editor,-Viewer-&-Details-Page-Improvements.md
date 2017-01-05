@@ -13,3 +13,6 @@
  - Show StoryLayers that have the same time range
  - Show StoryLayers that have the same geographic range
  - Show MapStories that use this StoryLayer
+
+### Improvements that require new GeoGig features
+- If there are GeoGig requirements we need to be met, we need to bring in the GeoGig team and align our road maps and give them plenty of lead time.
