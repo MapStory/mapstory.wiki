@@ -16,8 +16,8 @@
 **[[Site Map]]**
 
 **[[MapStory.org Road Map]]**
-* [[Tech debt]]
-* [[Data model improvements, with eye toward longevity]]
-* [[Composer & Story Viewer/Details Page Improvements]]
-* [[Layer Editor & Layer Viewer/Details Page Improvements]]
+* [[Tech Debt]]
+* [[Data Model Improvements]]
+* [[Story Composer, Viewer; & Details Page Improvements]]
+* [[Layer Editor, Viewer & Details Page Improvements]]
 * [[Open Data Community]]
