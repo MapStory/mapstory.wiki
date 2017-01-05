@@ -6,7 +6,7 @@
 - “Did you know?” - if you pull up the feature or info box on a feature, the attributes and info there is “closed” and based only on that feature and/or layer, but with the Gazetteer/data model improvements, we can more easily provide links to similar data or related assets. -- this is further afield
 - Add preset schema support to importer, so that if a user has a "place name" in their import, they are coached to present that place name in accordance with a format supported in the gazetteer so that places can be searched across multiple layers
 
-### Importer Improvements
+### Importer & Data Standardization Improvements
 - Connect importer to remote data streams like WMS, GeoRSS, KML, etc. and allow syncing to keep them up to date.  - Could/should we leverage external data sets via Registry? Are they spatiotemporal and could be used as cards in our search? Do they have an owner (since MapStory doesn’t allow orphaned layers) etc. Discuss in data model discussion to provide clarity to make sure there’s alignment of what it means to have data in MapStory. Could we hit remote servers and have use cases like Planet Labs?
 - Standards/schemas on import
  - To support/enable Gazetteer
@@ -14,8 +14,13 @@
 - Support for Raster data
 - Allow users to append and/or join data to layers
 - Support for negative time
+- On import, users should be able to indicate if they're uploading referential data
+ - Right now, MapStory users duplicate referential data so they can add additional information to it
+ - If one person uploads US Counties from 1946 and someone wants to use those to add population, currently they have to download someone else’s, re-upload it, and if they make changes they’re out of sync.
 
 ### Features to enhance Initiatives
+- Allow uploads of statistics that can join to common geometries (like states or countries)
+ - Example: allow users who are economists without GIS background who have important data but don’t want to deal with geospatial data to join or append their statistics to an existing layer so they don’t have to create or supply the geometries themselves
 - Allow initiatives to define and standardize around their own schemas
 - Add support for raster data
  - Warper improvements can be made once we have raster support
