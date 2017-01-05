@@ -20,4 +20,5 @@
 * [[Data Model Improvements]]
 * [[Story Composer, Viewer & Details Page Improvements]]
 * [[Layer Editor, Viewer & Details Page Improvements]]
+* [[Explore & Content Discovery Improvements]]
 * [[Open Data Community]]
