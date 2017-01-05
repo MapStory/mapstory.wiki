@@ -9,7 +9,7 @@ This road map starts with items we hope to tackle in the near-term, and is rough
  - Importer improvements
  - Features to enhance Initiatives
  - Standardized schema(s) on import
-1. [[Story Composer, Viewer; & Details Page Improvements]]
+1. [[Story Composer, Viewer & Details Page Improvements]]
  - StoryTools refactor
  - Implement improvements for Composer
  - Implement improvements for the MapStory Viewer & Story Details Page
