@@ -14,13 +14,13 @@ Using the command line or your preferred Git Software (we like Sourcetree), clon
 
 Follow our [Developer Setup Instructions](https://github.com/MapStory/mapstory-geonode/wiki/Developer-Setup) in order to deploy Mapstory to your local machine.  If you run into any issues during the process, please submit a Github Issue by following our [Issue & Bug Report Guidelines](https://github.com/MapStory/mapstory-geonode/wiki/How-to-report-a-bug). 
 
-### Issues
+## Issues
 
 The list of outstanding Mapstory feature requests and bugs can be found on our main repository's [issue tracker](https://github.com/MapStory/mapstory).  You can also browse our overall roadmap by taking a look at the [Mapstory Roadmap repository](https://github.com/MapStory/mapstory-roadmap).  Pick an unassigned issue that you think you can accomplish, add a comment to let others know that you'll be working on it and assign the issue to yourself.
 
 If you attempt the issue and need help, feel free to comment on the issue and bring other developers into the conversation.  Never be afraid to ask for help.  If you're truly stumped, let others know that you're moving on from that issue in the comments and move it back to unassigned.
 
-### Contributing Code with Topic Branches and Pull Requests
+## Contributing Code with Topic Branches
 
 So you've decided on an issue and you're ready to tackle it?  Great!  First you'll want to make sure that your fork is up to date with the upstream master branch.  Assuming you're up to date, you can get started.  Start by creating a topic branch and start writing your code.  Make sure to follow all of our development best practices at style guides located in [our Wiki](https://github.com/MapStory/mapstory-geonode/wiki) when you're writing your code.  
 
@@ -33,10 +33,6 @@ Make sure that you're descriptive in your branch name and you align it to the is
 
 Once you're happy with your code and ready to submit it, you can submit a pull request from the branch that you created on your fork.  Before you do that, please make sure to read the next section about getting your pull requests accepted.
 
-### Creating Proper Pull Requests 
-
-We'd excited that you've chosen to work on our project, and we definitely want to get your pull request incorporated into the master branch, but there's a few rules to keep in mind if you want a core committer to approve your pull request and merge it into the code base.
-
 ### Run the Tests
 
 The very first thing that anyone reviewing your pull request is going to do is run the suite of tests that we have provided.  You can learn how to run our test suite on our [Testing](https://github.com/MapStory/mapstory-geonode/wiki/Testing) Wiki.  Travis CI will also automatically run the tests when you submit your pull request, but please run them locally first so that you don't submit code you know will end up failing in the Travis CI build.
@@ -47,8 +43,6 @@ If you've added any code, you'll need to write tests for it as well.  Code witho
 
 You can refer to the Coding Style Guides and Testing documents on our [Wiki](https://github.com/MapStory/mapstory-geonode/wiki) for additional information on writing good tests.
 
-### Reviewing Pull Requests
+### Ready to submit a pull request?
 
-Pull requests will be reviewed by a core committer on the project.  They'll be looking for all of the pieces we outlined above, in addition to adherence with all of our Coding Style Guides.  We'll check your code out, run the tests, run it through a linting process and review it for overall functionality and fit within our code.  We'll want to make sure that it completes the issue you worked on and follows all of the documentation outlined in our Wiki.
-
-Assuming everything looks good, we'll merge it into the master branch and your code will be deployed for all of the Mapstory users.  
+Check out our [[Guidelines for submitting a pull request]].
