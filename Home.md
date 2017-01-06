@@ -14,7 +14,7 @@ Are you a MapStory user? Part of the team? Someone from the open source communit
 Just joined the team or planning to develop on the project? Here are some styleguides and contribution guidelines that will help you get up to speed:
 
 * [[How to Contribute]]
-* [[Guidelines for submitting a PR]]
+* [[Guidelines for Submitting a Pull Request]]
 * [[Developer Setup]]
 * [[HTML Styleguide]]
 * [[CSS Styleguide]]
