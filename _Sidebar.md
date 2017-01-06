@@ -7,6 +7,7 @@
 
 **[[How to Contribute]]**
 * [[Developer Setup]]
+* [[Guidelines for Submitting a Pull Request]]
 * [[HTML Styleguide]]
 * [[CSS Styleguide]]
 * [[Javascript Styleguide]]
