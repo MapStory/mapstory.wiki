@@ -6,11 +6,9 @@
 - “Did you know?” - Right now if you pull up the FeatureBox (get-feature-info) for a feature while in composer or edit mode, the attributes info is based only on that feature and/or layer. With the Gazetteer/data model improvements, we can more easily provide links to similar data or related assets.
 - Add preset schema support to importer, so that if a user has a "place name" in their import, they are coached to present that place name in accordance with a format supported in the gazetteer so that places can be searched across multiple layers
 
-### Data Standardization Improvements
+### Importer Improvements
 - Connect importer to remote data streams like WMS, GeoRSS, KML, etc. and allow syncing to keep them up to date.  - Could/should we leverage external data sets via Registry? Are they spatiotemporal and could be used as cards in our search? Do they have an owner (since MapStory doesn’t allow orphaned layers) etc. Discuss in data model discussion to provide clarity to make sure there’s alignment of what it means to have data in MapStory. Could we hit remote servers and have use cases like Planet Labs?
 - Support/enable Initiatives' schemas and encourage users to support Initiatives' efforts/themes (see [Features to enhance Initiatives](https://github.com/MapStory/mapstory/wiki/Data-Model-Improvements#features-to-enhance-initiatives))
-
-### Importer Improvements
 - Support Raster data upload
  - Warper improvements can be made once we have raster support
  - Helps with “back in time” pre-GIS data
