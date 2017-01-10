@@ -14,7 +14,7 @@
 ### Get back up to date with core GeoNode
 - Needs better definition.
 
-### Prep for Data Model & Composer Improvements
+### Prep for Composer Improvements
 - StoryTools refactor
 - Remove old code
 
