@@ -36,3 +36,16 @@
  - Initiatives provide a way for users to communicate about completing a certain task/initiative/theme like “all the beer halls in the state”, “historic highways across the US”, etc.
  - On import, show users which initiatives their layer could be a part of, and provide intelligent suggestions of what changes they could make to their layer's schema.
  - Users engaging in efforts led by Initiatives will find a lot of value in appending data to existing layers (bulk uploading edits for a layer). For example: a user who is not a GIS specialist may have a lot of stats and data about population in a certain area. With an append feature, they could add that data to an existing layer that already has all the related geospatial information.
+
+### Robust Support for Geologic Time
+- Support data imports with time information extending to 4.5 billion years BCE 
+ - 4.5 billion years exceeds carbon dating technology, but as an iterative step we could create themes for dealing with time, for example: volcanic events, elevation change models, paleomagnetic change, carbon dating data
+ - This might help us know better what kind of data we want to support
+ - For example: US geological society data structure for fossil data that might give us a way to show those date formats on a timeline without having to create a computer science model from scratch (we’d have to invent our own time structure because these aren’t epochs)
+ - The Holocene Era is attainable, the most recent era prior to human history. It's not 4.5 billion years of support, but with an iterative approach we could add new eras one at a time, starting with most recent first. Starting with the Holocene Era would handles all of carbon dating time.
+- What are use cases for how they want to use this? Research needed.
+- Would these timelines be incorporated into the current timelines, or would we use a completely different timeline model that can’t be mixed with modern day time supported by the standard date time model?
+- Maybe doesn’t have to be precise, it just needs to go on a timeline
+- StoryScapes focuses on the human and the built environment and likely wouldn't need Geologic time support in the near term, but we could do user research to find out.
+- First effort: use ASU students to develop test data with plate tectonics as a sample we can work from
+- Gazetteer questions around eras for research
