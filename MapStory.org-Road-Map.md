@@ -32,7 +32,7 @@ This road map starts with items we hope to tackle in the near-term, and is rough
  - [Community Improvements to Layer Detail pages](https://github.com/MapStory/mapstory/wiki/Open-Data-Community#community-improvements-to-layer-detail-pages)
  - [Peer Review Tools](https://github.com/MapStory/mapstory/wiki/Open-Data-Community#peer-review-tools)
 1. [[Farther-Future Pursuits]]
- - [Warper Integration](https://github.com/MapStory/mapstory/wiki/Ideas-for-the-Future-That-Still-Need-Definition#warper-integration)
+ - [Warper Integration](https://github.com/MapStory/mapstory/wiki/Ideas-for-the-Future-That-Still-Need-Definition#Warper-Integration)
  - [Robust Support for Geologic Time](https://github.com/MapStory/mapstory/wiki/Ideas-for-the-Future-That-Still-Need-Definition#robust-support-for-geologic-time)
  - [3D MapStories](https://github.com/MapStory/mapstory/wiki/Ideas-for-the-Future-That-Still-Need-Definition#3d-mapstories)
  - [Crowdsourced Translation](https://github.com/MapStory/mapstory/wiki/Ideas-for-the-Future-That-Still-Need-Definition#crowdsourced-translation)
