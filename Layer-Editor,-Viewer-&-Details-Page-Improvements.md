@@ -1,7 +1,7 @@
 ### Layer Editor Improvements
 - Enable feature editing from a table rather than just on a map. 
 - Edits from table view should be captured in version history and easily applied to a StoryLayer
-- Users can add new attributes to a layer after it has been created or uploaded
+- Users can add new attributes to a layer after it has been created or uploaded (Right now users can't change attributes of a layer once its been imported or created)
 - Better leverage and display the core features of GeoGig regarding version history and editing
 - If a layer is editable, can we capture the edit history, make edits, and do it at a level of scale
  - GeoGig has gone down frequently. How do we improve uptime for GeoGig on MapStory?
