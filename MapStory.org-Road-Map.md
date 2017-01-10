@@ -25,6 +25,7 @@ This road map starts with items we hope to tackle in the near-term, and is rough
  - [Add Geospatial and Temporal Search to Aid in Discovery](https://github.com/MapStory/mapstory/wiki/Explore-%26-Content-Discovery-Improvements#add-geospatial-and-temporal-search-to-aid-in-discovery)
  - [Improve Search Consistency](https://github.com/MapStory/mapstory/wiki/Explore-%26-Content-Discovery-Improvements#improve-search-consistency)
  - [Profile Improvements](https://github.com/MapStory/mapstory/wiki/Explore-%26-Content-Discovery-Improvements#profile-improvements)
+ - [Organization Profiles](https://github.com/MapStory/mapstory/wiki/Explore-%26-Content-Discovery-Improvements#organization-profiles)
 1. [[Open Data Community]]
  - [Community Initiatives](https://github.com/MapStory/mapstory/wiki/Open-Data-Community#community-initiatives)
  - [Improve Notifications](https://github.com/MapStory/mapstory/wiki/Open-Data-Community#improve-notifications)
