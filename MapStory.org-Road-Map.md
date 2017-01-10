@@ -12,15 +12,15 @@ This road map starts with items we hope to tackle in the near-term, and is rough
  - [Improvements for Composer](https://github.com/MapStory/mapstory/wiki/Story-Composer%2C-Viewer-%26-Details-Page-Improvements#improvements-for-composer)
  - [Improvements for the MapStory Viewer & Story Details Page](https://github.com/MapStory/mapstory/wiki/Story-Composer%2C-Viewer-%26-Details-Page-Improvements#improvements-for-the-mapstory-viewer--story-details-page)
  - [Future work](https://github.com/MapStory/mapstory/wiki/Story-Composer%2C-Viewer-%26-Details-Page-Improvements#future-work)
+1. [[Layer Editor, Viewer & Details Page Improvements]]
+ - [Layer Editor Improvements](https://github.com/MapStory/mapstory/wiki/Layer-Editor%2C-Viewer-%26-Details-Page-Improvements#layer-editor-improvements)
+ - [Improvements for the Layer Viewer & Layer Details Page](https://github.com/MapStory/mapstory/wiki/Layer-Editor%2C-Viewer-%26-Details-Page-Improvements#improvements-for-the-layer-viewer--layer-details-page)
+ - [Improvements That Require New GeoGig Features](https://github.com/MapStory/mapstory/wiki/Layer-Editor%2C-Viewer-%26-Details-Page-Improvements#improvements-that-require-new-geogig-features)
 1. [[Data Model Improvements]]
  - [Gazetteer](https://github.com/MapStory/mapstory/wiki/Data-Model-Improvements#gazetteer)
  - [Importer Improvements](https://github.com/MapStory/mapstory/wiki/Data-Model-Improvements#importer-improvements)
  - [Features to Enhance Initiatives](https://github.com/MapStory/mapstory/wiki/Data-Model-Improvements#features-to-enhance-initiatives)
  - [Robust Support for Geologic Time](https://github.com/MapStory/mapstory/wiki/Data-Model-Improvements#robust-support-for-geologic-time)
-1. [[Layer Editor, Viewer & Details Page Improvements]]
- - [Layer Editor Improvements](https://github.com/MapStory/mapstory/wiki/Layer-Editor%2C-Viewer-%26-Details-Page-Improvements#layer-editor-improvements)
- - [Improvements for the Layer Viewer & Layer Details Page](https://github.com/MapStory/mapstory/wiki/Layer-Editor%2C-Viewer-%26-Details-Page-Improvements#improvements-for-the-layer-viewer--layer-details-page)
- - [Improvements That Require New GeoGig Features](https://github.com/MapStory/mapstory/wiki/Layer-Editor%2C-Viewer-%26-Details-Page-Improvements#improvements-that-require-new-geogig-features)
 1. [[Explore & Content Discovery Improvements]]
  - [Add Geospatial and Temporal Search to Aid in Discovery](https://github.com/MapStory/mapstory/wiki/Explore-%26-Content-Discovery-Improvements#add-geospatial-and-temporal-search-to-aid-in-discovery)
  - [Improve Search Consistency](https://github.com/MapStory/mapstory/wiki/Explore-%26-Content-Discovery-Improvements#improve-search-consistency)
