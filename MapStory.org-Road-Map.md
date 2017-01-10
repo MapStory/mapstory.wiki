@@ -17,6 +17,7 @@ This road map starts with items we hope to tackle in the near-term, and is rough
  - [Importer & Data Standardization Improvements](https://github.com/MapStory/mapstory/wiki/Data-Model-Improvements#importer--data-standardization-improvements)
  - [Standardize Schemas on Import](https://github.com/MapStory/mapstory/wiki/Data-Model-Improvements#standardize-schemas-on-import)
  - [Features to Enhance Initiatives](https://github.com/MapStory/mapstory/wiki/Data-Model-Improvements#features-to-enhance-initiatives)
+ - [Robust Support for Geologic Time](https://github.com/MapStory/mapstory/wiki/Data-Model-Improvements#robust-support-for-geologic-time)
 1. [[Layer Editor, Viewer & Details Page Improvements]]
  - [Layer Editor Improvements](https://github.com/MapStory/mapstory/wiki/Layer-Editor%2C-Viewer-%26-Details-Page-Improvements#layer-editor-improvements)
  - [Improvements for the Layer Viewer & Layer Details Page](https://github.com/MapStory/mapstory/wiki/Layer-Editor%2C-Viewer-%26-Details-Page-Improvements#improvements-for-the-layer-viewer--layer-details-page)
