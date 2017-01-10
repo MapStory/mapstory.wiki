@@ -38,3 +38,4 @@
  - GEOAXiS Integration (once inside UC)
 
 ### Data Model Architecture Mapping
+- Evaluate initial gazetteer work done by Rob Atkinson and complete an exercise that clearly maps out a comprehensive data modal for MapStory that can result in detailed User Stories to be pursued in the Data Model Improvements epic
