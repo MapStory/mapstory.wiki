@@ -1,6 +1,6 @@
-### Warper & Wiki Login Integration
+### Warper Integration
 - Establish seamless sync between warper.mapstory.org and MapStory Importer to allow users to upload unscanned maps and warp them to be georeferenced.
-- Integrate logins across mapstory.org, wiki, warper, and other tools
+- Integrate logins across mapstory.org, warper, and other tools
 
 ### Robust Support for Geologic Time
 - Support data imports with time information extending to 4.5 billion years BCE 
