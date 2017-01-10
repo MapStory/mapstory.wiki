@@ -21,7 +21,6 @@
 - Improve results returned in searches on Explore to feature portfolio pieces that are especially relevant
 - We should think about organization pages as part of this too?
 
-### Organization Profiles
 ### Organization pages
 - Organization Pages will be like the MapStory equivalent of a Facebook Business page
 - Do we provide org page owners a digest of info that would be interesting to them to motivate them to create an org page? Like an org-specific set of notifications
