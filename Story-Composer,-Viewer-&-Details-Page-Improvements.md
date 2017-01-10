@@ -3,9 +3,9 @@
 
 ### Improvements for Composer
 - Now that we have all the basic components for map storytelling in place (chapters, pins, frames, styling), we need to make usability improvements to the UI. The current UI was meant as a "utilitarian" interface. Improvements should optimize the composer for novice users who aren't familiar with our terms and workflows.
-- Possible User Stories
- - As a user, I need to be able to customize how the Get Feature Info appears for the features in my StoryLayers when I’m working in composer, and if a viewer of my story will be able to click on features to see Get Feature Info or not.
- - As a user, I need to be able to click on the Get Feature Info / Infobox on a feature of a published story in which the creator of that story has set it so I can click on features.
+- User Stories
+ - As a user, I need to be able to customize how the FeatureBoxes (aka Get-Feature-Info) appears for the features in my StoryLayers when I’m working in composer, and if a viewer of my story will be able to click on features to see FeatureBoxes (Get Feature Info) or not.
+ - As a user, I need to be able to click on the FeatureBoxes (Get Feature Info) on a feature of a published story in which the creator of that story has set it so I can click on features.
  - As a user, when I’m composing a story I need a better way to see all the elements I’ve added to my story - layers, boxes, pins (Table of Contents)
  - As a user, when composing a story I need to be able to click and copy StoryLayers to different chapters rather than having to add a StoryLayer again in the chapter by going back to the search modal
  - As a user, I need to have the zoom resolution on my published story appear as I set it when composing the story.
