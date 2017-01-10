@@ -14,7 +14,8 @@
 - Support Raster data upload
  - Warper improvements can be made once we have raster support
  - Helps with “back in time” pre-GIS data
-- Allow users to append/join data to existing geospatial layers
+- Allow uploads of statistics that can join to common geometries (like states or countries)
+ - Example: allow users who are economists without GIS background who have important data but don’t want to deal with geospatial data to join or append their statistics to an existing layer so they don’t have to create or supply the geometries themselves
 - Provide Common Reference Data
  - Right now, MapStory users duplicate common reference data (like states, counties, or countries) so they can add additional information to it. If one person uploads US Counties from 1946 and someone wants to use those to add population, currently they have to download someone else’s, re-upload it, and if they make changes they’re out of sync.
 
@@ -23,8 +24,6 @@
  - Initiatives are one way MapStory can allow users to bring together a set of data (i.e. layers) into a common schema.
  - Initiatives help to direct the community to give them a theme to follow or an effort to throw their time behind.
  - Initiatives provide a way for users to communicate about completing a certain task/initiative/theme like “all the beer halls in the state”, “historic highways across the US”, etc.
-- Allow uploads of statistics that can join to common geometries (like states or countries)
- - Example: allow users who are economists without GIS background who have important data but don’t want to deal with geospatial data to join or append their statistics to an existing layer so they don’t have to create or supply the geometries themselves
 - Allow initiatives to define and standardize around their own schemas
 - Enable Community Initiative Leads to define pre-set Schemas for data imported or appended to initiative StoryLayers
  - This will be a great way to engage users and give them a mechanism for participation. For example: voting and gerrymandering as an avenue for teachers to engage their class.
