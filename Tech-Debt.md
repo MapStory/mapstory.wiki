@@ -39,4 +39,4 @@
 
 ### Data Model Architecture Mapping
 - Evaluate initial gazetteer work done by Rob Atkinson and complete an exercise that clearly maps out a comprehensive data modal for MapStory that can result in detailed User Stories to be pursued in the Data Model Improvements epic
-- By having the mapping conversation during the technical debt period, we can provide lead time for any issues that need to be addressed with dependencies prior to engaging in the Data Model Improvements epic (i.e. with OS-geo importer or Geogig)
+- By having the data model mapping conversation during the technical debt period, we can provide lead time for any issues that need to be addressed with dependencies prior to engaging in the Data Model Improvements epic (i.e. with OS-geo importer or Geogig)
