@@ -2,13 +2,14 @@
 - This needs more detail & definition
 
 ### Prevent regressions
-- This will be done by completing the automated testing suite.
+- Completing the automated testing suite.
 - Establish standard best practices for new development, create a process to support them, and ensure they are followed
 - Increase test coverage from 57% to as close to 100% as is possible and practical
 - Tests can be added as we do refactor work and touch different areas of the site
 - Set benchmarks for areas that won't see new development in the near term
 - Create a process for systematically addressing bugs
  - So that bugs are regularly addressed but don't derail new development efforts, define a system of classifying bug severity to help the team better prioritize and address bugs.
+- Following clear process of moving code from local environments to demo.mapstory.org, to mapstory.org, and a few weeks following, to storyscapes.geointservices.io
 
 ### Get back up to date with core GeoNode
 - Needs better definition.
