@@ -20,3 +20,16 @@
  - General user experience improvements improve/eliminate tabs and make the Profile pages easier to navigate and understand
 - Improve results returned in searches on Explore to feature portfolio pieces that are especially relevant
 - We should think about organization pages as part of this too?
+
+### Organization Profiles
+### Organization pages
+- Organization Pages will be like the MapStory equivalent of a Facebook Business page
+- Do we provide org page owners a digest of info that would be interesting to them to motivate them to create an org page? Like an org-specific set of notifications
+- There are some example orgs that could be considered during personas work, like CIESIN or the Fund for Peace or the Hagley Museum
+- Org Pages would display all of an organization's layers, all their researchers’ stories, and would serve as a good outreach mechanism to disseminate their research and show their progress and effort
+- Provide organization page owners with an "analytics digest" that can be shared with Org Page administrators. The analytics would provide intel on use of layers by users across the site, edit history, stories published, data downloads, and other items of interest to Org Page administrators as we learn needs over time.
+- The organization page should be at a simple URL, like www.mapstory.org/OrgName
+- A user should be able to be given "admin rights" over an Organization Page. This empowers them to edit the Organization Page profile and add storytellers to the profile. Similar function to a Facebook organization page.
+- The Org page design should feel like a "home page for an organization". We should consider a nice carousel for layers and stories the Org wants to feature.
+- Admins can add storytellers to the profile (like github orgs)
+- Needs exploration/user research to determine what’s most useful to users
