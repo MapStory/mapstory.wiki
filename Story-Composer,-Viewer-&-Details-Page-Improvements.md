@@ -7,27 +7,19 @@
  - As a user, I need to be able to customize how the Get Feature Info appears for the features in my StoryLayers when I’m working in composer, and if a viewer of my story will be able to click on features to see Get Feature Info or not.
  - As a user, I need to be able to click on the Get Feature Info / Infobox on a feature of a published story in which the creator of that story has set it so I can click on features.
  - As a user, when I’m composing a story I need a better way to see all the elements I’ve added to my story - layers, boxes, pins (Table of Contents)
- - As a user, when composing a story I need to be able to click and drag StoryLayers to different chapters rather than having to add a StoryLayer again in the chapter
+ - As a user, when composing a story I need to be able to click and copy StoryLayers to different chapters rather than having to add a StoryLayer again in the chapter by going back to the search modal
  - As a user, I need to have the zoom resolution on my published story appear as I set it when composing the story.
- - As a user, I want to be able to set the playback rate for my chapters.
+ - As a user, I want to be able to set the playback rate that my chapter will begin playback at for the viewer.
  - As a user, I need to pick between a set of Templates that correspond with the type of ‘story’ I have in mind.
  - As a user, I need to add information to the Chapter Info content box that can be interactive with the map interface (i.e. charts, graphs).
  - As a user, I need to download a story in a print format that is coherent to use as a handout (i.e. pdf).
  - As a user, I need to show my features in a clustered view if there are a high number of them, to make viewing more graceful at different zoom levels.
- - As a user, I need to view stories with elevation data (4D - cesium)
- - As a user, I need to compose a story with other users also composing on that same story, at the same time
- - As a user, I need to have multiple users be assigned as “authors” of the same story, if they helped to work on it.
-- Styling in Composer
  - Intelligently detect what styles to show to the user based on the type of layer (lines vs. polygons vs. points), and only present styles that are relevant for each
  - We should try to offer a similar amount of styles for each layer type
- - We can push the envelope more than competitors since we’re spatiotemporally oriented
 - Customizable legend
- - We should improve on masking features by letting the storyteller "hide" any storylayers they don't want to appear in the legend. Also, the basemap toggle should be put back in the legend drop down. 
- - What is the legend and how should it function? (in composer vs. layer editing vs. viewer, etc.)
  - Basemap toggle should be put back in the legend dropdown
 - Storypins
- - Allow StoryPins that are not tied to geographic locations and can appear in the viewer. Let the user choose where these StoryPins should appear: bottom left, bottom right, etc.
- - Allow StoryPins to appears on timeline (rather than on the map)
+ - Allow StoryPins that are not tied to geographic locations appear in the sidebar
 
 ### Improvements for the MapStory Viewer & Story Details Page
 - Add presentation for single chapter MapStories (so that story summaries and chapter info are not duplicated)
@@ -52,8 +44,8 @@
 - Interactive Mode
  - While the storyteller can set the "default playback settings" they would prefer a viewer to view the story in, the viewer can always hit "pause" and engage with content...like clicking StoryPins on and off, or scrolling back and forth on the timeline.
  - Create a button that lets a viewer "return to origin settings" of the chapter in a story and begin the chapter again with the original default playback settings in tact that the storyteller wanted
- - Provide zoom controls to the viewer and allow zoom setting to persist in story playback
- - Show gazetteer
+ - Provide zoom controls to the viewer and allow zoom setting to persist in story playback if the viewer changes the setting. If they want to go back to the original settings set by the storyteller, they can hit the "return to original settings" button.
+ - show a search box for the gazetteer so place names can be searched for in the story (and lyer)
  - Allow viewer to toggle basemaps on a story
  - Allow viewer to toggle layers and legend on/off 
 - Playheads on the timeline in Composer
@@ -62,8 +54,6 @@
  - Variable speed, combined frames, 2x speed etc.
  - Prebuffering
  - Aggressive time sliding/scrubbing of timeline
- - Cumulative and normal playback
- - Advance one frame at a time
  - Set desired time length and have playback work backwards
  - Allows different ‘pacing’ variables by decade and month for example
  - Works with existing Composer, like a toolkit that integrates with ext.js/geoext, could do something half way and keep old controls on composer and have a new one to work with it
@@ -74,10 +64,8 @@
 - Heatmap and Clustered Styling
  - Needs user research, heuristic evaluation of competitor toolsets, and definition of scope
  - Clustering is more important in the short term
- - Heatmap is a nice to have
- - Carto is the only platform that offers spatiotemporal visualization for points (not polygons, lines, etc.).    
+ - Heatmap is a nice to have   
  - What is the best way to offer visualizations/styles on the timeline (as opposed to on the map)?
  - The next generation of styling for MapStory will focus on dealing with the "clutter" that will emerge with MapStories that have several layers and lots of features. Clustering features that become "unclustered" upon zoom, and blobbing features into density heat maps are two starter solutions to think about.
  - Reflect styles in CSS which is directly editable.
- - Standardize CSS for maps between CartoCSS and GeoServer’s CSS stuff
  - Let a user "pick" from a drop-down of publicly saved styles on a layer, similar to the way they can pick from a drop-down for basemaps now.
