@@ -36,3 +36,5 @@
 - Manual research for vulnerabilities (especially for code not covered by scanning suite)
  - Remediation identified for any vulnerabilities
  - GEOAXiS Integration (once inside UC)
+
+### Data Model Architecture Mapping
