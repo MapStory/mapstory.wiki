@@ -13,7 +13,7 @@
  - Show StoryLayers that have the same time range
  - Show StoryLayers that have the same geographic range
  - Show MapStories that use this StoryLayer
-- Improve FeatureBoxes
+- Improve FeatureBoxes (aka get-feature-info)
  - In the Layer Editor and in Composer, users can click on map features to see attribute information about a specific feature, including masks that customize attribute names
  - On the current site this is kind of a phantom feature, since FeatureBoxes are present in Composer and Layer Editor, but aren’t shown anywhere on a published story or from the viewer. Viewers can’t click on features to see FeatureBoxes.
  - FeatureBoxes need to be accessible on click in interactive mode for published MapStories (see [Future Work for Composer and Story Viewer improvements](https://github.com/MapStory/mapstory/wiki/Story-Composer,-Viewer-&-Details-Page-Improvements#future-work).
