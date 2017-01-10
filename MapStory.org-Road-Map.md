@@ -6,16 +6,16 @@ This road map starts with items we hope to tackle in the near-term, and is rough
  - [Get Back Up to Date with Core GeoNode](https://github.com/MapStory/mapstory/wiki/Tech-Debt#get-back-up-to-date-with-core-geonode)
  - [Prep for Data Model & Composer Improvements](https://github.com/MapStory/mapstory/wiki/Tech-Debt#prep-for-data-model--composer-improvements)
  - [Infrastructure Improvements](https://github.com/MapStory/mapstory/wiki/Tech-Debt#infrastructure-improvements)
-1. [[Data Model Improvements]]
- - [Gazetteer](https://github.com/MapStory/mapstory/wiki/Data-Model-Improvements#gazetteer)
- - [Importer & Data Standardization Improvements](https://github.com/MapStory/mapstory/wiki/Data-Model-Improvements#importer--data-standardization-improvements)
- - [Standardize Schemas on Import](https://github.com/MapStory/mapstory/wiki/Data-Model-Improvements#standardize-schemas-on-import)
- - [Features to Enhance Initiatives](https://github.com/MapStory/mapstory/wiki/Data-Model-Improvements#features-to-enhance-initiatives)
 1. [[Story Composer, Viewer & Details Page Improvements]]
  - [StoryTools Refactor](https://github.com/MapStory/mapstory/wiki/Story-Composer%2C-Viewer-%26-Details-Page-Improvements#storytools-refactor)
  - [Improvements for Composer](https://github.com/MapStory/mapstory/wiki/Story-Composer%2C-Viewer-%26-Details-Page-Improvements#improvements-for-composer)
  - [Improvements for the MapStory Viewer & Story Details Page](https://github.com/MapStory/mapstory/wiki/Story-Composer%2C-Viewer-%26-Details-Page-Improvements#improvements-for-the-mapstory-viewer--story-details-page)
  - [Future work](https://github.com/MapStory/mapstory/wiki/Story-Composer%2C-Viewer-%26-Details-Page-Improvements#future-work)
+1. [[Data Model Improvements]]
+ - [Gazetteer](https://github.com/MapStory/mapstory/wiki/Data-Model-Improvements#gazetteer)
+ - [Importer & Data Standardization Improvements](https://github.com/MapStory/mapstory/wiki/Data-Model-Improvements#importer--data-standardization-improvements)
+ - [Standardize Schemas on Import](https://github.com/MapStory/mapstory/wiki/Data-Model-Improvements#standardize-schemas-on-import)
+ - [Features to Enhance Initiatives](https://github.com/MapStory/mapstory/wiki/Data-Model-Improvements#features-to-enhance-initiatives)
 1. [[Layer Editor, Viewer & Details Page Improvements]]
  - [Layer Editor Improvements](https://github.com/MapStory/mapstory/wiki/Layer-Editor%2C-Viewer-%26-Details-Page-Improvements#layer-editor-improvements)
  - [Improvements for the Layer Viewer & Layer Details Page](https://github.com/MapStory/mapstory/wiki/Layer-Editor%2C-Viewer-%26-Details-Page-Improvements#improvements-for-the-layer-viewer--layer-details-page)
