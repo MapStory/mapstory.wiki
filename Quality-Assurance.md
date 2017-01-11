@@ -10,10 +10,6 @@
 ### Get back up to date with core GeoNode
 - Needs better definition.
 
-### Prep for Composer Improvements
-- StoryTools refactor
-- Remove old code
-
 ### Infrastructure improvements
 - Fix build process to work better with OS-Geo Importer
 
