@@ -2,6 +2,7 @@
 - Relaunch and support warper.mapstory.org to allow users to upload unscanned maps and warp them to be georeferenced
 - Establish seamless sync between warper.mapstory.org and MapStory Importer so that georeferenced images don't have to be downloaded from warper and re-uploaded to mapstory but instead can be added to mapstory in a single process.
 - Integrate logins across mapstory.org, warper, and other tools
+
 ### 3D MapStories
 - Enable 3D Mapstories 
 - There are several cool WebGL toolkits that may let us view MapStories not just in 2D but in 3D, over time. We should incorporate these so that users can render data that shows height.
