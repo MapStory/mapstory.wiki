@@ -17,7 +17,7 @@
 **[[Site Map]]**
 
 **[[MapStory.org Road Map]]**
-* [[Tech Debt]]
+* [[Quality Assurance]]
 * [[Story Composer, Viewer & Details Page Improvements]]
 * [[Layer Editor, Viewer & Details Page Improvements]]
 * [[Data Model Improvements]]
