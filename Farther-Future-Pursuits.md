@@ -31,7 +31,7 @@
 - Tile access, just some sample tile requests, to TMS or XYZ tiles
 - May need to do some GeoServer WPS calls and possibly make some processes to get sample values.
 
-### Collaborative Editing
+### Collaborative Editing (stories, mostly)
 - Indicate verified or unverified features of a layer
 - Users can add notes about their edits. For example, an editor may want to note that evidence they have to support an edit, or uncertainty that they have despite making an edit.
 - As a user, I need an editing interface for StoryLayers that makes it easy to see all features in the layer, to see edits that have already been made to the StoryLayer and by whom, and to make new edits to the StoryLayer myself.
