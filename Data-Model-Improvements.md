@@ -8,8 +8,10 @@
 - Connect importer to remote data streams like WMS, GeoRSS, KML, etc. and allow syncing to keep them up to date.  - 
 - Support/enable Initiatives' schemas and encourage users to support Initiatives' efforts/themes (see [Features to enhance Initiatives](https://github.com/MapStory/mapstory/wiki/Data-Model-Improvements#features-to-enhance-initiatives))
 - Support Raster data upload (images, old print maps, etc)
-- Provide Common Reference Data (like states or countries))
-- Allow uploads of statistics that can join to common geometries 
+- Allow KML upload
+- Provide Common Reference Data (like states or countries)
+- Allow uploads of statistics that can join to common geometries
+- Support all common projections
 
 ### Features to enhance Initiatives
 Initiatives are centered around a schema of data. For example: Open Street Map (OSM) has one master schema that everyone works under. In OSM roads are labeled in a standardized way. So defining one or several schemas helps users understand how features get encoded on a map. Right now MapStory has thousands of layers, all with different schemas.
