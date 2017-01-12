@@ -43,4 +43,5 @@ An improved UI for the composer will build on the basic components already in pl
 
 ### Timeline Improvements
  - Research question: What is the best way to offer visualizations/styles on the timeline (as opposed to on the map)?
+ - Once geologic time and gazetteer are implemented, consider how Eras can be presented on timeline rather than only true dates.
  
