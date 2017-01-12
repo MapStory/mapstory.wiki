@@ -31,8 +31,8 @@ This road map starts with items we hope to tackle in the near-term, and is rough
  - [Improve Notifications](https://github.com/MapStory/mapstory/wiki/Open-Data-Community#improve-notifications)
  - [Community Improvements to Layer Detail pages](https://github.com/MapStory/mapstory/wiki/Open-Data-Community#community-improvements-to-layer-detail-pages)
  - [Peer Review Tools](https://github.com/MapStory/mapstory/wiki/Open-Data-Community#peer-review-tools)
-1. [[Farther-Future Pursuits]]
- - [3D MapStories](https://github.com/MapStory/mapstory/wiki/Farther-Future-Pursuits#3d-mapstories)
- - [Crowdsourced Translation](https://github.com/MapStory/mapstory/wiki/Farther-Future-Pursuits#crowdsourced-translation)
- - [Developers Tab on Details Pages](https://github.com/MapStory/mapstory/wiki/Farther-Future-Pursuits#developers-tab-on-details-pages)
- - [Collaborative Story Composing](https://github.com/MapStory/mapstory/wiki/Farther-Future-Pursuits#collaborative-story-composing)
+1. [[Next Plateau]]
+ - [3D MapStories](https://github.com/MapStory/mapstory/wiki/Next-Plateau#3d-mapstories)
+ - [Crowdsourced Translation](https://github.com/MapStory/mapstory/wiki/Next-Plateau#crowdsourced-translation)
+ - [Developers Tab on Details Pages](https://github.com/MapStory/mapstory/wiki/Next-Plateau#developers-tab-on-details-pages)
+ - [Collaborative Story Composing](https://github.com/MapStory/mapstory/wiki/Next-Plateau#collaborative-story-composing)
