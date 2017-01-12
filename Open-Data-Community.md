@@ -3,8 +3,6 @@ MapStory is much more than an app for making MapStories. As an "open data commun
 ### Community Initiatives
 - Create a front-end presence where active Initiatives can be described (who are the leads? what is the schema? how 'far along' is progress?
  - Does each initiative get an individual page, or do we create a single infinite-scroll page where info on all initiatives can live with links to the layers that are part of the initiative, or importer with the schema drop-down? 
-- Improve dev ops process that doesn’t lose content for Initiative Pages (currently deploying to production means a lot of the data and content on Initiative Pages disappears)
-- Allow Community Initiatives leads to define their own schemas (covered in [Gazetteer work](https://github.com/MapStory/mapstory/wiki/Data-Model-Improvements#gazetteer))
 - Allow administrators to designate Community Initiative Leads in the django-admin
 
 ### Community Journal
