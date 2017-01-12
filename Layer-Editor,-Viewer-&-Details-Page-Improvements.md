@@ -10,6 +10,7 @@
  - When gazetteer work is done, FeatureBoxes should also include “did you know” info
 - Show an infographic that communicates the frequency and density of edits on a layer (like the Github heatmap and sparklines on repos and user profiles)
 - Implement a Leaderboard to clearly show which users have contributed the most edits to a layer
+- Let any user that contributes an edit to a StoryLayer also edit the metadata (all metadata edits need to be versioned and tracked by users)
 
 ### Improvements that require new GeoGig features
 - Is Geogig designed for scale? MapStory expects thousands of layers to be edited by thousands of users. We need to be sure the Geogig team is planning for this
