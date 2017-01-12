@@ -22,7 +22,6 @@ This road map starts with items we hope to tackle in the near-term, and is rough
  - [Warper Integration](https://github.com/MapStory/mapstory/wiki/Data-Model-Improvements#Warper-Integration)
 1. [[Explore & Content Discovery Improvements]]
  - [Add Geospatial and Temporal Search to Aid in Discovery](https://github.com/MapStory/mapstory/wiki/Explore-%26-Content-Discovery-Improvements#add-geospatial-and-temporal-search-to-aid-in-discovery)
- - [Improve Search Consistency](https://github.com/MapStory/mapstory/wiki/Explore-%26-Content-Discovery-Improvements#improve-search-consistency)
  - [Add "related" hooks to MapStory and StoryLayer detail pages](https://github.com/MapStory/mapstory/wiki/Explore-%26-Content-Discovery-Improvements#Add "related" hooks to MapStory and StoryLayer detail pages)
  - [Profile Improvements](https://github.com/MapStory/mapstory/wiki/Explore-%26-Content-Discovery-Improvements#profile-improvements)
  - [Organization Profiles](https://github.com/MapStory/mapstory/wiki/Explore-%26-Content-Discovery-Improvements#organization-profiles)
