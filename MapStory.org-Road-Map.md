@@ -34,4 +34,4 @@ This road map starts with items we hope to tackle in the near-term, and is rough
  - [3D MapStories](https://github.com/MapStory/mapstory/wiki/Farther-Future-Pursuits#3d-mapstories)
  - [Crowdsourced Translation](https://github.com/MapStory/mapstory/wiki/Farther-Future-Pursuits#crowdsourced-translation)
  - [Developers Tab on Details Pages](https://github.com/MapStory/mapstory/wiki/Farther-Future-Pursuits#developers-tab-on-details-pages)
- - [Collaborative Editing](https://github.com/MapStory/mapstory/wiki/Farther-Future-Pursuits#collaborative-editing)
+ - [Collaborative Story Composing](https://github.com/MapStory/mapstory/wiki/Farther-Future-Pursuits#collaborative-story-composing)
