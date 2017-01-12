@@ -2,7 +2,7 @@ This road map starts with items we hope to tackle in the near-term, and is rough
 
 1. [[Quality Assurance]]
  - [Tests](https://github.com/MapStory/mapstory/wiki/Quality-Assurance#tests)
- - [Prevent Regressions](https://github.com/MapStory/mapstory/wiki/Tech-Debt#prevent-regressions)
+ - [Github Management](https://github.com/MapStory/mapstory/wiki/Quality-Assurance#Github-Management)
  - [Get Back Up to Date with Core GeoNode](https://github.com/MapStory/mapstory/wiki/Tech-Debt#get-back-up-to-date-with-core-geonode)
  - [Prep for Composer Improvements](https://github.com/MapStory/mapstory/wiki/Tech-Debt#prep-for-data-model--composer-improvements)
  - [Infrastructure Improvements](https://github.com/MapStory/mapstory/wiki/Tech-Debt#infrastructure-improvements)
