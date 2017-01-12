@@ -4,9 +4,6 @@ This road map starts with items we hope to tackle in the near-term, and is rough
  - [Tests](https://github.com/MapStory/mapstory/wiki/Quality-Assurance#tests)
  - [Github Management](https://github.com/MapStory/mapstory/wiki/Quality-Assurance#Github-Management)
  - [Infrastructure Improvements](https://github.com/MapStory/mapstory/wiki/Quality-Assurance#Infrastructure-Improvements)
- - [Prep for Composer Improvements](https://github.com/MapStory/mapstory/wiki/Tech-Debt#prep-for-data-model--composer-improvements)
- - [Infrastructure Improvements](https://github.com/MapStory/mapstory/wiki/Tech-Debt#infrastructure-improvements)
- - [Data Model Architecture Mapping](https://github.com/MapStory/mapstory/wiki/Tech-Debt#Data-Model-Architecture-Mapping)
 1. [[Story Composer, Viewer & Details Page Improvements]]
  - [StoryTools Refactor](https://github.com/MapStory/mapstory/wiki/Story-Composer%2C-Viewer-%26-Details-Page-Improvements#storytools-refactor)
  - [Improvements for Composer](https://github.com/MapStory/mapstory/wiki/Story-Composer%2C-Viewer-%26-Details-Page-Improvements#improvements-for-composer)
