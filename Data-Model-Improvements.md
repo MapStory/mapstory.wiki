@@ -39,3 +39,8 @@
 - StoryScapes focuses on the human and the built environment and likely wouldn't need Geologic time support in the near term, but we could do user research to find out.
 - First effort: use ASU students to develop test data with plate tectonics as a sample we can work from
 - Gazetteer questions around eras for research
+
+### Warper Integration
+- Relaunch and support warper.mapstory.org to allow users to upload unscanned maps and warp them to be georeferenced
+- Establish seamless sync between warper.mapstory.org and MapStory Importer so that georeferenced images don't have to be downloaded from warper and re-uploaded to mapstory but instead can be added to mapstory in a single process.
+- Integrate logins across mapstory.org, warper, and other tools
