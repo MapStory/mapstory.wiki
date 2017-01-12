@@ -8,7 +8,8 @@ This road map starts with items we hope to tackle in the near-term, and is rough
  - [StoryTools Refactor](https://github.com/MapStory/mapstory/wiki/Story-Composer%2C-Viewer-%26-Details-Page-Improvements#storytools-refactor)
  - [Improvements for Composer](https://github.com/MapStory/mapstory/wiki/Story-Composer%2C-Viewer-%26-Details-Page-Improvements#improvements-for-composer)
  - [Improvements for the MapStory Viewer & Story Details Page](https://github.com/MapStory/mapstory/wiki/Story-Composer%2C-Viewer-%26-Details-Page-Improvements#improvements-for-the-mapstory-viewer--story-details-page)
- - [Future work](https://github.com/MapStory/mapstory/wiki/Story-Composer%2C-Viewer-%26-Details-Page-Improvements#future-work)
+ - [Playback Modes](https://github.com/MapStory/mapstory/wiki/Story-Composer%2C-Viewer-%26-Details-Page-Improvements#Playback-Modes)
+ - [Timeline Improvements](https://github.com/MapStory/mapstory/wiki/Story-Composer%2C-Viewer-%26-Details-Page-Improvements#Timeline-Improvements)
 1. [[Layer Editor, Viewer & Details Page Improvements]]
  - [Layer Editor Improvements](https://github.com/MapStory/mapstory/wiki/Layer-Editor%2C-Viewer-%26-Details-Page-Improvements#layer-editor-improvements)
  - [Improvements for the Layer Viewer & Layer Details Page](https://github.com/MapStory/mapstory/wiki/Layer-Editor%2C-Viewer-%26-Details-Page-Improvements#improvements-for-the-layer-viewer--layer-details-page)
