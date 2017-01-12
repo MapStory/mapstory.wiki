@@ -25,13 +25,6 @@ The Journal is designed as a place for all registered users to author posts that
 - Make sure users can track any activity on content they created
 - Make it easy for users to follow activity on issues they care about ("Watch this StoryLayer")
 
-### Community Improvements to Layer Detail pages
-- Show more editing status information on StoryLayer detail pages
- - The information displayed on the StoryLayer detail page should help a user make two decisions: (1) Can/should I edit it to make it more complete and accurate? (2) Can/should I use it in a MapStory?
- - Heatmap/timeline to show density of edits over time
- - List of sources used by all editors (like Wikipedia's footnotes)
- - Contributing editors presented as a leaderboard
-
 ### Peer Review tools
 - Needs more definition and requirements, good opportunity for heuristic evaluation and user research
 - Star rating and flagging layers for inaccuracy, violation of terms, or being broken currently exist
