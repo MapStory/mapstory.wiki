@@ -3,6 +3,7 @@
 - Add Open Linked Data API information to search indexes so that a search for a “place” generates results showing, for example, all the StoryLayers and StoryScapes that reference that “place”
 - Enable "zoom to place" search on the map canvas everywhere but a museum-mode mapstory
 - Add preset schema support to importer, so that if a user has a "place name" in their import, they are coached to present that place name in accordance with a format supported in the gazetteer
+- Add "eras" support for time
 
 ### Importer Improvements
 - Connect importer to remote data streams like WMS, GeoRSS, KML, etc. and allow syncing to keep them up to date.  - 
