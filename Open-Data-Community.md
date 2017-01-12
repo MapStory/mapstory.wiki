@@ -6,7 +6,8 @@ MapStory is much more than an app for making MapStories. As an "open data commun
 - Allow administrators to designate Community Initiative Leads in the django-admin
 
 ### Community Journal
-The Journal is designed as a place for all registered users to author posts that can be shared with the community. Posts might be about events users are hosting, updates on projects they are working on, links to resources, general thought pieces, and more.
+The Journal is designed as a place for all registered users to author posts that can be shared with the community. 
+
  - Add WYSIWYG editor (bold, italics, underline, headers, ordered and unordered bulleted lists, blockquotes, hyperlinks)
  - Add basic filters for finding posts like “most recent” vs. “most read”
  - Let author upload images as part of their post.
