@@ -1,6 +1,6 @@
 ### Add geospatial and temporal search to aid in discovery
 - Allow users to search StoryLayers by time
- - In retro.mapstory.org temporal and geographic search were available. The implementation for Time required the user to manually enter a Start Time and End Time, and layers and stories that had time spans within the range were shared in the search results. 
+ - In retro.mapstory.org temporal search was available. The implementation for Time required the user to manually enter a Start Time and End Time, and layers and stories that had time spans within the range were shared in the search results. 
  - We should also consider the use of Eras in temporal search as a way to standardize time outside of conventional cartesian time
 - Allow users to search StoryLayers by geographic areas
  - The implementation for Geographic Search on Retro was a bounding box. The user could draw a box on a map, and layers and stories that fit within the coordinates of the box appeared in the search results. 
