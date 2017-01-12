@@ -23,4 +23,4 @@
 * [[Data Model Improvements]]
 * [[Explore & Content Discovery Improvements]]
 * [[Open Data Community]]
-* [[Farther Future Pursuits]]
+* [[Next Plateau]]
