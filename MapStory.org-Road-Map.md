@@ -1,7 +1,7 @@
 This road map starts with items we hope to tackle in the near-term, and is roughly in order of priority with farther-future pursuits we are still working to define near the bottom. Note that priorities (especially those closer to the bottom) may naturally shift and change order as the team completes work, or as new resources and team members become available.
 
 1. [[Quality Assurance]]
- - [Tech Debt Left From 2016](https://github.com/MapStory/mapstory/wiki/Tech-Debt#address-tech-debt-left-from-2016)
+ - [Tests](https://github.com/MapStory/mapstory/wiki/Quality-Assurancet#tests)
  - [Prevent Regressions](https://github.com/MapStory/mapstory/wiki/Tech-Debt#prevent-regressions)
  - [Get Back Up to Date with Core GeoNode](https://github.com/MapStory/mapstory/wiki/Tech-Debt#get-back-up-to-date-with-core-geonode)
  - [Prep for Composer Improvements](https://github.com/MapStory/mapstory/wiki/Tech-Debt#prep-for-data-model--composer-improvements)
