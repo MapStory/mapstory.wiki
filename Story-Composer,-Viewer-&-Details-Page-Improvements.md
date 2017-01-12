@@ -1,6 +1,6 @@
-### Prep for Composer Improvements
-- StoryTools refactor
-- Remove old code
+### StoryTools Refactor
+
+- more detail tbd.
 
 ### Improvements for Composer
 - Now that we have all the basic components for map storytelling in place (chapters, pins, frames, styling), we need to make usability improvements to the UI. The current UI was meant as a "utilitarian" interface. Improvements should optimize the composer for novice users who aren't familiar with our terms and workflows.
