@@ -26,10 +26,6 @@
 - Tile access, just some sample tile requests, to TMS or XYZ tiles
 - May need to do some GeoServer WPS calls and possibly make some processes to get sample values.
 
-### Collaborative Editing (stories, mostly)
-- Indicate verified or unverified features of a layer
-- Users can add notes about their edits. For example, an editor may want to note that evidence they have to support an edit, or uncertainty that they have despite making an edit.
-- As a user, I need an editing interface for StoryLayers that makes it easy to see all features in the layer, to see edits that have already been made to the StoryLayer and by whom, and to make new edits to the StoryLayer myself.
-- Features that have been edited many times should be clearly indicated as such.
+### Collaborative Story Composing
 - Enable multiple users to work on the same MapStory at the same time. This might require GeoGig support, even for MapStories (not just Layers)
-- Can we represent the same MapStory associated with multiple users’ accounts and display multiple authors of a single MapStory?
+- Represent the same MapStory associated with multiple users’ accounts and display multiple authors of a single MapStory
