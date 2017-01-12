@@ -1,22 +1,20 @@
 ### 3D MapStories
 - Enable 3D Mapstories 
-- There are several cool WebGL toolkits that may let us view MapStories not just in 2D but in 3D, over time. We should incorporate these so that users can render data that shows height.
-- Cesium is the top of the list, they've done some cool timeline stuff, and are fully webgl 3d enabled.
-- OpenLayers 3 will hopefully provide some stuff, and make it easy to incorporate Cesium.
-- To do this truly right there's some backend infrastructure in GeoServer/GeoTools to enable, but that's for true 3D, and we can probably do quite a lot without that. But would be good to track, as others may fund. And there's some cool w3ds stuff being done in GeoServer. Be able to bring in collada models and the like potentially.
+- There are several cool WebGL toolkits that may let us view MapStories not just in 2D but in 3D, over time. We should incorporate these so that users can render data that shows height. Cesium is the top of the list.
+- To do this truly right there's some backend infrastructure in GeoServer/GeoTools to enable. And there's some cool w3ds stuff being done in GeoServer. Be able to bring in collada models and the like potentially.
 
 ### Crowdsourced Translation
 - Translate MapStory into many languages
 - Implement i18n tags
 - Start a crowd-sourced localization effort
 - Contribute translation effort to GeoNode and OSS community where possible
-- Transifex is the library GeoNode uses for translation and would be a good place to start.
+- Transifex is the library GeoNode uses for translation. We have it enabled. Just need to ensure tags are there for all strings.
 
 ### Developers Tab on Details Pages
 - Add a developers’ tab to StoryLayer and MapStory detail pages (like 'share', ‘contributions’ etc.) 
 - Filtered capabilities endpoint for each layer, or we'd figure out on the server side how to group the layers in a map in one capabilities document
 - Display the capabilities endpoints
-- Display self-documenting snippets for that layer, showing how to use it on Open Layers, Google Maps, and with demo requests. Could have it be a bit self introspecting so each demo request is a valid command they could use right then. So the tab would be a bunch of generated resources that subtly teach the user about OGC requests and the like. And for a developer who doesn't know anything about geo it is just some nice API's that they can figure out, with a working example right there, and hopefully links to more resources
+- Display self-documenting snippets for that layer, showing how to use it on Open Layers, Google Maps, and with demo requests. 
 - Static image at a time slice (use a WMS reflector request, then they can play and learn about WMS)
 - Dynamic map in Open Layers and/or GeoExplorer, ideally working with time animation properly.
 - Google Map at a time slice, show the exact javascript to use with Google Maps API, at a valid time slice.
