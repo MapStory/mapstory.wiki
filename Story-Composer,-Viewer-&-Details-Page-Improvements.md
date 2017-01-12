@@ -21,6 +21,7 @@ An improved UI for the composer will build on the basic components already in pl
  - Users to make StoryPins that are not tied to geographic locations appear in the sidebar
  - Users to define the time range for my StoryPins by clicking on the timeline, rather than selecting in a calendar box.
  - Users to edit styles in CSS which is directly editable, for users that are comfortable with CSS
+ - Users to use MapBox GL styles
 
 ### Improvements for the MapStory Viewer & Story Details Page
 
