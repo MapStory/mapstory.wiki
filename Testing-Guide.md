@@ -12,8 +12,9 @@ Testing Guide
 
 **Test coverage (%)** is a measure of the percentage of lines in the source code that are invoked during a test run.
 
-- Current coverage: [TODO: Coverage badge here]
-- Current coverage details: [TODO: Link to coveralls here]
+- Current coverage: [![Coverage Status](https://coveralls.io/repos/github/MapStory/mapstory/badge.svg?branch=master)](https://coveralls.io/github/MapStory/mapstory?branch=master)
+
+- Coverage details: [Click here](https://coveralls.io/github/MapStory/mapstory)
 
 ### Types of tests
 
