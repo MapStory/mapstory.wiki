@@ -8,7 +8,7 @@ When reporting a bug, please provide:
 1. URL where the bug occurred
 1. what user you're logged in as (what username, is it an admin?)
 1. screenshots of the bug
-1. operating environment (browser with version, OS, etc)
+1. operating environment (browser with version, OS, etc and which site, i.e. mapstory.org, demo.mapstory.org)
 1. time stamp (when this occurred)
 1. Be sure to apply the label "bug" to your issue when you submit it:
 
