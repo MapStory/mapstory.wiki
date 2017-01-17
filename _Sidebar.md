@@ -12,7 +12,7 @@
 * [[CSS Styleguide]]
 * [[Javascript Styleguide]]
 * [[Python Styleguide]]
-* [[Testing]]
+* [[Testing Guide]]
 
 **[[Site Map]]**
 
