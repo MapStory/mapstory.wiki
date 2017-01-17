@@ -1,14 +1,39 @@
-Tests
-=====
+Testing Guide
+=============
 
-## Unit tests
+> Before submitting a pull request, please make sure to read and follow this guide. 
 
-To run the unit tests:
+### Rules for submitting code
 
-1. Start the vagrant machine with `vagrant reload` or `vagrant up` . 
-2. Start the vagrant shell with `vagrant ssh`
+- All tests should pass. 
+- Your code should not bring down **test coverage (%)**.
 
-Inside the vagrant shell:
+### Testing coverage
+
+**Test coverage (%)** is a measure of the percentage of lines in the source code that are invoked during a test run.
+
+- Current coverage: [TODO: Coverage badge here]
+- Current coverage details: [TODO: Link to coveralls here]
+
+### Types of tests
+
+- *Unit tests*: Only tests a single unit of code. Smallest unit of test.
+- *Integration tests*: Tests the interaction between components.
+- *End to end tests*: Tests the system from a user's perspective.
+
+
+Running tests
+-------------
+
+To run all python tests:
+
+With your local machine, open a shell: 
+
+1. cd to the vagrant provision directory (`mapstory/mapstory/scripts/provision`) and start the server with `vagrant up`:
+
+2. Start a vagrant shell to the server with `vagrant ssh` 
+
+Inside vagrant ssh:
 
 ```bash
 # Go to the working directory
@@ -19,24 +44,55 @@ sudo su mapstory
 workon mapstory
 
 # Run all tests
-coverage run ./manage.py test; coverage report; coverage html -d cover
-
-# Cherrypicking tests
-# For example to only run boxes tests:
-coverage run ./manage.py test mapstory.apps.boxes.tests; coverage report; coverage html -d cover
+coverage run ./manage.py test && coverage report && coverage html -d cover
 ```
-## End-to-end tests
+
+This will run all tests inside python files that follow these rules:
+
+- File name starts with `test`
+- Test functions start with `test_`
+
+
+Running End to end tests
+------------------------
+
+End-to-end tests simulate the user's actions on a browser. They provide a way to test complex interactions between website components as a real user would.
+
+If you don't have protractor installed, follow the guide bellow
+
+To run all e2e tests:
+
+
+__1. Start the server__
+ 
+cd to the vagrant provision directory (`mapstory/mapstory/scripts/provision`) and start the server with `vagrant up`:
+
+__2. Start the webdriver__
+
+On a new local shell:
+
+- `cd` into `mapstory/tests` and 
+- run the script `./startWebDriver.sh`. 
+
+__3. Run tests with protractor__
+
+On a new local shell:
+
+- `cd` into `mapstory/tests` and
+- run the script `./runE2ETests.sh`
+
+Install End-to-end dependencies
+-------------------------------
 
 For running end-to-end tests:
 
-### 1: Install Protractor
+__1: Install Protractor__
 
 The following needs to be installed on your system for running e2e tests:
 
 - `protractor`
-- `webdriver-manager`
 
-To install both:
+To install
 
 **1.1** Go to http://www.protractortest.org/#/ and follow the install instructions.
 
@@ -50,16 +106,39 @@ To install both:
 
 `browserName: 'chrome'` or `browserName: 'firefox'`
 
-### 2: Start the server
+Autofind tests
+---------------
 
-Start the server with `vagrant up` or `vagrant reload` 
+Any file following these rules will be found and run automatically as a test by the testRunner, and considered for the coverage report:
 
-### 3: Start the webdriver
+- File name starts with `test`
+- Test functions start with `test_`
 
-On another shell `cd` into `mapstory/tests` and run the script 
-`./startWebDriver.sh`. 
+Tests directory structure
+-------------------------
 
-### 4: Run the tests with protractor
+### Unit test structure
 
-On another shell `cd` into `mapstory/tests` and run the script `./runE2ETests.sh`
+*All unit tests should use django's  auto-generated `test.py` filebe inside their parent's app directory.*
+
+### All other tests structure
+
+*Intregration and any additional tests they should follow the structure below:*
+
+```
+mapstory/tests/
+    integration/
+    unit/
+    js/
+```
+
+Any common objects, scripts and config files belong inside `mapstory/tests`
+
+The subfolders inside should be organized like this:
+
+- **integration** : For integration tests
+
+- **unit** : For unit tests that do now belong inside an app's test file.
+
+- **js** : For protractor's End-to-end test files.
 
