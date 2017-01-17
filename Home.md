@@ -20,7 +20,7 @@ Just joined the team or planning to develop on the project? Here are some styleg
 * [[CSS Styleguide]]
 * [[Javascript Styleguide]]
 * [[Python Styleguide]]
-* [[Testing]]
+* [[Testing Guide]]
 
 ## Site Map
 We've got a site map as well as some documentation about where to find particular templates, Javascript assets, etc., and where we're overriding or relying on other open source projects for our UI. Check out the [[Site Map]] page for the deep dive.
