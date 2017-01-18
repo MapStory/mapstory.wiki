@@ -9,3 +9,8 @@
 ### Infrastructure Improvements
 - Get back up to core GeoNode
 - Fix build process to work better with OS-Geo Importer
+- Transition to Docker based deployments
+  - This will make testing various deployment scenarios easier (e.g. exact clone of Production)
+  - GeoNode and other dependencies are starting to use Docker, so it'll be easier if we follow
+  - Minimize differences between Prod and Test environments
+  - Long term, splitting up all of the components into separate containers will ease horizontal scaling
