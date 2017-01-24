@@ -30,20 +30,15 @@ To run all python tests:
 
 With your local machine, open a shell: 
 
+1. If you don't already have Ansible, Fabric, and virtualenv installed, you'll need to do that before moving to the next step.
+
+  To install Ansible, run `pip install ansible` from the root directory of the MapStory project. You'll also need to `pip install fabric` and `pip install virtualenv`.
+
+  Ansible is used to automate repetitive tasks during our build process, and Fabric  is a command-line tool for streamlining the use of SSH for application deployment or systems administration tasks. Virtualenv is a tool to create isolated Python environments that creates a folder which contains all the necessary executables to use the packages that a Python project needs.
+
 1. cd to the vagrant provision directory (`mapstory/mapstory/scripts/provision`) and start the server with `vagrant up`.
 
-  If you don't already have Ansible installed locally, you may see the following error when you try to `vagrant up`:
-
-  ```bash
-  The Ansible software could not be found! Please verify
-  that Ansible is correctly installed on your host system.
-  ```
-
-  To install Ansible, run `pip install ansible` from the root directory of the MapStory project. You'll also need to `pip install fabric`. 
-
-  Ansible is used to automate repetitive tasks during our build process, and Fabric  is a command-line tool for streamlining the use of SSH for application deployment or systems administration tasks.
-
-2. Start a vagrant shell to the server with `vagrant ssh` 
+1. Start a vagrant shell to the server with `vagrant ssh` 
 
   Inside vagrant ssh:
 
