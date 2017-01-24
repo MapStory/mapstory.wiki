@@ -66,7 +66,7 @@ Your vagrant machine should now be installed and can be started like this:
 Start a virtual server shell
 ----------------------------
 
-**Step 1: (Optional) Start mapstory server:**
+**Step 1: Start mapstory server:**
 
 If your mapstory virtual server is not up yet:
 
