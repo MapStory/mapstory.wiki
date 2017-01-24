@@ -11,7 +11,7 @@ This guide assumes you are running a Linux/MaxOsx terminal and have the followin
 
 ### *Step 1:* Create a local working directory
 
-**Note:** We are installing everything inside the user's home directory (`~`); if you want to install somewhere else just replace `~` with any custom path.
+**Note:** We are installing everything inside the user's home directory (`~`); if you want to install somewhere else just replace `~` with your custom path.
 
 Run the following commands in your terminal. 
 
@@ -37,14 +37,14 @@ This will result in the following directory structure:
 ### *Step 3:* Install and provision a vagrant virtual machine
 
 
-**Important Note:** You only need to provision the machine once. In the future you can start the machine with `vagrant reload`. 
+**Important Note:** You only need to provision the machine once. In the future, you can start the machine with `vagrant reload`. 
 
 - `cd ~/mapstory/mapstory/scripts/provision/`
 - `vagrant up --provision`
 
-This will download and install and might take a while.
+This will download and install a virtual machine and might take a while.
 
-If you encounter any issues during this process, please create an issue following [the issue guide](#)
+If you encounter any issues during this process, please create an issue following the [[Creating Issues]] guide.
 
 ### *Step 4:* Setup Elasticsearch autofix 
 
@@ -52,7 +52,7 @@ There is a known problem with elasticsearch and it often needs to be restarted. 
 
 This step is optional but recommended so you don't have to manually restart elastic search.
 
-**Step 4.1: Start a vagrant shell **
+**Step 4.1: Start a vagrant shell**
 
 Inside `~/mapstory/mapstory/scripts/provision` Run
 
@@ -153,7 +153,7 @@ If your mapstory virtual server is not up yet:
 
 **Step 2: Work on mapstory as mapstory**
 
-_This step is crucial do not forget to workon mapstory as mapstory user only!_
+_This step is crucial! do not forget to workon mapstory as mapstory user only!_
 
 - `cd /srv/git/mapstory/mapstory/`
 - `sudo su mapstory`
