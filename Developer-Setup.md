@@ -52,6 +52,72 @@ There is a known problem with elasticsearch and it often needs to be restarted. 
 
 This step is optional but recommended so you don't have to manually restart elastic search.
 
+**Step 4.1: Start a vagrant shell **
+
+Inside `~/mapstory/mapstory/scripts/provision` Run
+
+- `vagrant ssh`
+
+This will start a shell on the virtual server
+
+**Step 4.2: Edit bash profile**
+
+Inside the virtual shell run:
+
+- `nano ~/.bashrc`
+
+At the bottom of the file insert this text:
+
+```
+./autofixElastic.sh
+```
+
+- Save with `ctrl` + `o`
+- Exit with `ctrl` + `x`
+
+**Step 4.3: Create the fix script**
+
+Inside the virtual server shell run:
+
+- `touch ~/autofixElastic.sh`
+- `chmod +x ~/autofixElastic.sh`
+- `nano ~/autofixElastic.sh`
+
+Add this text to the file:
+
+```
+clear
+echo ""
+echo "------------------------"
+echo "Elastic Search Auto-Fix"
+echo "------------------------"
+echo ""
+echo "[*] Creating Directory ..."
+sudo mkdir /var/run/elasticsearch
+echo ""
+echo "[*] Chowning Directory ..."
+sudo chown elasticsearch:elasticsearch /var/run/elasticsearch
+echo ""
+echo "[*] Restarting elastic search"
+sudo supervisorctl restart elasticsearch
+echo ""
+echo "-----------------"
+echo "Success fixing!!"
+echo "-----------------"
+echo ""
+```
+
+- Save with `ctrl` + `o`
+- Exit with `ctrl` + `x`
+
+**Step 4.4: Reload bash profile**
+
+Run this on the virtual shell
+
+- `source .bashrc`
+
+The elastic search autofix should now run everytime you start a virtual shell.
+
 How to
 ======
 
