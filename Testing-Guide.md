@@ -1,12 +1,12 @@
 Testing Guide
 =============
 
-> Before submitting a pull request, please make sure to read and follow this guide. 
+Before submitting a pull request, please make sure to read and follow this guide. 
 
 ### Rules for submitting code
 
-- All tests should pass. 
-- Your code should not bring down **test coverage (%)**.
+- All tests should pass. Ideally, tests are run locally before a PR is submitted. See below for a guide on how to run tests on your own machine. 
+- Your code should not decrease **test coverage (%)**.
 
 ### Testing coverage
 
@@ -30,23 +30,34 @@ To run all python tests:
 
 With your local machine, open a shell: 
 
-1. cd to the vagrant provision directory (`mapstory/mapstory/scripts/provision`) and start the server with `vagrant up`:
+1. cd to the vagrant provision directory (`mapstory/mapstory/scripts/provision`) and start the server with `vagrant up`.
+
+  If you don't already have Ansible installed locally, you may see the following error when you try to `vagrant up`:
+
+  ```bash
+  The Ansible software could not be found! Please verify
+  that Ansible is correctly installed on your host system.
+  ```
+
+  To install Ansible, run `pip install ansible` from the root directory of the MapStory project. You'll also need to `pip install fabric`. 
+
+  Ansible is used to automate repetitive tasks during our build process, and Fabric  is a command-line tool for streamlining the use of SSH for application deployment or systems administration tasks.
 
 2. Start a vagrant shell to the server with `vagrant ssh` 
 
-Inside vagrant ssh:
+  Inside vagrant ssh:
 
-```bash
-# Go to the working directory
-cd /srv/git/mapstory/mapstory/
+  ```bash
+  # Go to the working directory
+  cd /srv/git/mapstory/mapstory/
 
-# Change users
-sudo su mapstory
-workon mapstory
+  # Change users
+  sudo su mapstory
+  workon mapstory
 
-# Run all tests
-coverage run ./manage.py test && coverage report && coverage html -d cover
-```
+  # Run all tests
+  coverage run ./manage.py test && coverage report && coverage html -d cover
+  ```
 
 This will run all tests inside python files that follow these rules:
 
