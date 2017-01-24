@@ -54,50 +54,51 @@ This step is optional but recommended so you don't have to manually restart elas
 
 # How tos
 
-## Start mapstory server
+## Start the mapstory virtual server
 
 Your vagrant machine should now be installed and can be started like this:
 
 - `cd ~/mapstory/mapstory/scripts/provision`
 - `vagrant reload`
 
-## Virtual server shell
+## Start a virtual server shell
 
-1. Start mapstory server:
+*Step 1: (Optional) Start mapstory server:*
+
+If your mapstory virtual server is not up yet:
+
 - `cd ~/mapstory/mapstory/scripts/provision`
 - `vagrant reload`
 
-2. Start a vagrant shell:
+*Step 2: Start a vagrant shell:*
+
 - `vagrant shell`
 
 ## Run django management commands
 
-1. Start a vagrant shell
+*Step 1: Start a vagrant shell*
+
 - `cd ~/mapstory/mapstory/scripts/provision/`
 - Optional: (If your vagrant machine isn't up run: `vagrant reload`)
 - `vagrant ssh`
 
-2. Work on mapstory as mapstory
+*Step 2: Work on mapstory as mapstory*
 
-This step is crucial do not forget to workon mapstory as mapstory user only!
+_This step is crucial do not forget to workon mapstory as mapstory user only!_
 
 - `cd /srv/git/mapstory/mapstory/`
 - `sudo su mapstory`
 - `workon mapstory`
 
-3. Run a management command
+*Step 3: Run a management command*
 
 Now you should be able to run Django's management commands with `./manage.py`
 
-You can start an ipython session with Django modules preloaded like this:
+Start an ipython session with Django modules preloaded like this:
 
 - `./manage.py shell_plus`
 
+Run the automated tests:
 
+- `./manage.py test mapstory`
 
-
-
-
-
-
-### WIP
