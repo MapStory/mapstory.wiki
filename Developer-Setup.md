@@ -52,37 +52,40 @@ There is a known problem with elasticsearch and it often needs to be restarted. 
 
 This step is optional but recommended so you don't have to manually restart elastic search.
 
-# How tos
+How to
+======
 
-## Start the mapstory virtual server
+Start the mapstory virtual server
+---------------------------------
 
 Your vagrant machine should now be installed and can be started like this:
 
 - `cd ~/mapstory/mapstory/scripts/provision`
 - `vagrant reload`
 
-## Start a virtual server shell
+Start a virtual server shell
+----------------------------
 
-*Step 1: (Optional) Start mapstory server:*
+**Step 1: (Optional) Start mapstory server:**
 
 If your mapstory virtual server is not up yet:
 
 - `cd ~/mapstory/mapstory/scripts/provision`
 - `vagrant reload`
 
-*Step 2: Start a vagrant shell:*
+**Step 2: Start a vagrant shell:**
 
 - `vagrant shell`
 
 ## Run django management commands
 
-*Step 1: Start a vagrant shell*
+**Step 1: Start a vagrant shell**
 
 - `cd ~/mapstory/mapstory/scripts/provision/`
 - Optional: (If your vagrant machine isn't up run: `vagrant reload`)
 - `vagrant ssh`
 
-*Step 2: Work on mapstory as mapstory*
+**Step 2: Work on mapstory as mapstory**
 
 _This step is crucial do not forget to workon mapstory as mapstory user only!_
 
@@ -90,7 +93,7 @@ _This step is crucial do not forget to workon mapstory as mapstory user only!_
 - `sudo su mapstory`
 - `workon mapstory`
 
-*Step 3: Run a management command*
+**Step 3: Run a management command**
 
 Now you should be able to run Django's management commands with `./manage.py`
 
