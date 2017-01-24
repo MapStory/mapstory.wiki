@@ -32,7 +32,7 @@ With your local machine, open a shell:
 
 1. If you don't already have Ansible, Fabric, and virtualenv installed, you'll need to do that before moving to the next step.
 
-  To install Ansible, run `pip install ansible` from the root directory of the MapStory project. You'll also need to `pip install fabric` and `pip install virtualenv`.
+  To install Ansible, run `pip install ansible` from the root directory of the MapStory project. You'll also need to `pip install fabric` and `pip install virtualenv`. You can find more tips on getting your environment set up that may help with troubleshooting in our [[Developer Setup]] guide.
 
   Ansible is used to automate repetitive tasks during our build process, and Fabric  is a command-line tool for streamlining the use of SSH for application deployment or systems administration tasks. Virtualenv is a tool to create isolated Python environments that creates a folder which contains all the necessary executables to use the packages that a Python project needs.
 
