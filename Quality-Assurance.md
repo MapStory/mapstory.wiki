@@ -15,3 +15,8 @@
   - GeoNode and other dependencies are starting to use Docker, so it'll be easier if we follow
   - Minimize differences between Prod and Test environments
   - Long term, splitting up all of the components into separate containers will ease horizontal scaling
+
+### Data Migration Completion
+- Brief product owners on performance implications of having legacy data and stories on mapstory.org to enable decision making
+- Complete basic triage using list of priority "power user" accounts: 1) fix what we can fix 2) Delete what never worked 3) Give work back to users that they can do
+- Ensure only working layers and stories are published
