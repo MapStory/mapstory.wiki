@@ -8,6 +8,7 @@
 
 ### Infrastructure Improvements
 - Get back up to core GeoNode
+- Get back up to latest on OS-Geo Importer
 - Fix build process to work better with OS-Geo Importer
 - Transition to Docker based deployments
   - This will make testing various deployment scenarios easier (e.g. exact clone of Production)
