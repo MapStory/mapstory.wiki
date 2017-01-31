@@ -4,7 +4,7 @@ This road map presents the full scope of work for MapStory 1.0 release, as well 
  - [Tests](https://github.com/MapStory/mapstory/wiki/Quality-Assurance#tests)
  - [Github Management](https://github.com/MapStory/mapstory/wiki/Quality-Assurance#Github-Management)
  - [Infrastructure Improvements](https://github.com/MapStory/mapstory/wiki/Quality-Assurance#Infrastructure-Improvements)
- - [Data Migration Completion](https://github.com/MapStory/mapstory/wiki/Qual;ity-Assurance#Data-Migration-Completion)
+ - [Data Migration Completion](https://github.com/MapStory/mapstory/wiki/Quality-Assurance#Data-Migration-Completion)
 1. [[Story Composer, Viewer & Details Page Improvements]]
  - [StoryTools Refactor](https://github.com/MapStory/mapstory/wiki/Story-Composer%2C-Viewer-%26-Details-Page-Improvements#storytools-refactor)
  - [Improvements for Composer](https://github.com/MapStory/mapstory/wiki/Story-Composer%2C-Viewer-%26-Details-Page-Improvements#improvements-for-composer)
