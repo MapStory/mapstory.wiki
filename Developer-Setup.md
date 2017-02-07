@@ -135,13 +135,15 @@ Run the server for local development
 
 Assuming you've already provisioned vagrant and run `vagrant up` from `/mapstory/scripts/provision/`, from the root project folder, run `source venv/bin/activate`. This should create your virtual environment. 
 
-With `(venv)` active, from `/mapstory`, run `fab dev runserver` (if you haven't already, you may also need to run `pip install ansible` and `pip install fabric` after `source venv/bin/activate`). You'll be prompted to enter a password:
+With `(venv)` active, from `/mapstory` run `fab dev runserver` (if you haven't already, you may also need to run `pip install ansible` and `pip install fabric` after `source venv/bin/activate`). You'll be prompted to enter a password:
 ```
-[192.168.56.151] Passphrase for private key:
+[192.168.56.151] Login password for 'vagrant':
 ```
 The password is `vagrant`.
 
 Now your server should be running at `http://192.168.56.151/`. From `mapstory/static/` you can run `grunt watch` to update assets as you save changes.
+
+If you have trouble and aren't seeing your changes reflected, try running `fab dev collect restart` from `/mapstory` before rerunning `fab dev runserver`.
 
 Start a virtual server shell
 ----------------------------
