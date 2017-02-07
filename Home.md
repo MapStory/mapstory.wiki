@@ -1,4 +1,4 @@
-Welcome to the MapStory wiki!
+Welcome to the MapStory wiki! MapStory officially supports IE 9+, FF 31+, and Chrome 52.5+.
 
 ## Creating Issues
 Are you a MapStory user? Part of the team? Someone from the open source community? Whatever the answer, these guidelines will help you help the team deliver quality work efficiently! Please take a peek before you submit an issue, or follow these guidelines before re-opening an issue the team has closed for lack of detail.
