@@ -1,11 +1,9 @@
-Testing Guide
-=============
+_Before submitting a pull request, please make sure to read and follow this guide._
 
-Before submitting a pull request, please make sure to read and follow this guide. 
-
-### Rules for submitting code
+### Before submitting code
 
 - All tests should pass. Ideally, tests are run locally before a PR is submitted. See below for a guide on how to run tests on your own machine. 
+
 - Your code should not decrease **test coverage (%)**.
 
 ### Testing coverage
