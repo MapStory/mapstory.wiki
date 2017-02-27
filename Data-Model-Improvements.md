@@ -11,7 +11,7 @@
 - Support Raster data upload (images, old print maps, etc)
 - Allow KML upload
 - Provide Common Reference Data (like states or countries)
-- Allow uploads of statistics that can join to common geometries
+- Allow uploads of styles and statistics that can join to common geometries
 - Support all common projections
 
 ### Features to enhance Initiatives
