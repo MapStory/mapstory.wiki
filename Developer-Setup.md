@@ -147,6 +147,26 @@ Now your server should be running at `http://192.168.56.151/`. From `mapstory/st
 
 If you have trouble and aren't seeing your changes reflected, try running `fab dev collect restart` from `/mapstory` before rerunning `fab dev runserver`. Note that image assets and test data are not provided in the local build and you'll have to add those yourself via the site (or from Django Admin).
 
+Restart elastic search
+----------------------
+From `mapstory/scripts/provision`, run the following commands:
+```
+vagrant ssh
+sudo supervisorctl restart elasticsearch
+```
+
+If that doesn't fix the problem, it may because there is no directory that exists for elastic search, in which case, try `sudo supervisorctl tail elasticsearch`. If the output includes this error (or something similar):
+```
+- FileNotFoundException[/var/run/elasticsearch/elasticsearch.pid (No such file or directory)]
+java.io.FileNotFoundException: /var/run/elasticsearch/elasticsearch.pid (No such file or directory)
+```
+...then run the following commands:
+```
+sudo mkdir /var/run/elasticsearch
+sudo chown elasticsearch:elasticsearch /var/run/elasticsearch
+sudo supervisorctl restart elasticsearch
+```
+
 Start a virtual server shell
 ----------------------------
 
