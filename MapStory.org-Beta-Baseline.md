@@ -15,7 +15,7 @@ There are 10 current ‘core components’ that encompass the Beta 0.1.0 release
 
 
 Component | Feature | Live on Demo Site | Live on Beta Site
------------- | ------------- | ------------ | ------------
+------------ | -------------------- | ------------ | ------------
 Search for published layers and stories | X 
 Play published layers and stories | X
 Embed a published story on another website | X
