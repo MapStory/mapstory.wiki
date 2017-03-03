@@ -133,7 +133,9 @@ Your vagrant machine should now be installed and can be started like this:
 Run the server for local development
 ------------------------------------
 
-Assuming you've already provisioned vagrant, run `vagrant up` from `/mapstory/scripts/provision/`. Then, from the root project folder run `source venv/bin/activate`. This should create your virtual environment. 
+Assuming you've already provisioned vagrant, run `vagrant up` from `/mapstory/scripts/provision/`. 
+
+Then, from the root project folder run `source venv/bin/activate`. This should create your virtual environment. 
 
 With `(venv)` active, from `/mapstory` run `fab dev runserver`. If you haven't already, you may also need to run `pip install ansible` and `pip install fabric` after `source venv/bin/activate`. 
 
@@ -143,7 +145,9 @@ You'll be prompted to enter a password:
 ```
 The password is `vagrant`.
 
-Now your server should be running at `http://192.168.56.151/`. From `mapstory/static/` you can run `grunt watch` to update assets as you save changes.
+Now your server should be running at `http://192.168.56.151/`. 
+
+From `mapstory/static/` you can run `grunt watch` to update assets as you save changes.
 
 If you have trouble and aren't seeing your changes reflected, try running `fab dev collect restart` from `/mapstory` before rerunning `fab dev runserver`. Note that image assets and test data are not provided in the local build and you'll have to add those yourself via the site (or from Django Admin).
 
@@ -166,6 +170,10 @@ sudo mkdir /var/run/elasticsearch
 sudo chown elasticsearch:elasticsearch /var/run/elasticsearch
 sudo supervisorctl restart elasticsearch
 ```
+
+If you re-provisioned and lost your local theme settings
+--------------------------------------------------------
+If you reprovisioned, you may have lost additions you made locally to `mapstory/settings/local_settings.py`. For example, you may need to add back the line `THEME = 'orange'` if you want your local MapStory to show the orange theme that's used on production.
 
 Start a virtual server shell
 ----------------------------
