@@ -49,7 +49,7 @@ Search | Enable published StoryLayers or geospatial narratives to be discovered 
 Peer Review & Support | Enable users to flag content | | X
 Peer Review & Support | Enable users to provide threaded comments on content | | X
 Peer Review & Support | Enable users to rate content on a 5-star scale | | X
-Peer Review & Support | Enable users to send direct private messages to one another
+Peer Review & Support | Enable users to send direct private messages to one another | | X
 Peer Review & Support | Enable users to author journal articles for all users to read | | X
 Peer Review & Support | Provide introductory trainings for users | | X
 Peer Review & Support | Provide a way for users to join a Volunteer Technical Community | | X
