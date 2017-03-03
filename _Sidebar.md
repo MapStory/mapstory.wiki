@@ -28,4 +28,4 @@
 * [[Open Data Community]]
 * [[Next Plateau]]
 
-** [[MapStory.org Baseline]]**
+**[[MapStory.org Baseline]]**
