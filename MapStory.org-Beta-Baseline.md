@@ -37,9 +37,7 @@ Composer | Enable user to customize the title of the StoryLayers as they appear 
 Composer | Enable user to define the default playback settings of their geospatial narrative | | X
 Composer | Enable user to create StoryPins that extend to the same time extents as StoryLayers | X
 Composer | Enable user to upload many StoryPins at once | | X
-Comment on StoryLayers and MapStories | | X
 Publisher | Enable user to publish a geospatial narrative to the public | | X
-Feature stories on Home | | | X
 Publisher | Enable user to publish a StoryLayer to the public | | X
 Publisher | Enable published geospatial narratives to persist styles and settings defined by user in Composer | | X
 Publisher | Enable published StoryLayers to persist the zoom extent, timeline and feature types as set by user who uploaded or created the StoryLayer | | X
