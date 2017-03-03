@@ -33,7 +33,7 @@ Collaborative Version Edit tool | Enable all edits to be tracked by user account
 Collaborative Version Edit tool | Enable administrator to activate and deactivate community editing on a layer | X
 Append Tool | Enable user to upload large numbers of edits to a StoryLayer tracked in version history | X
 Composer | Enable user to compose geospatial narrative with styled StoryLayers, chapters, boxes and pins | | X
-Composer | Enable user to customize the title of the StoryLayers as they appear in their narrative, as well as determine which attributes in a StoryLayer will appear as part of the legend | X
+Composer | Enable user to customize the title of the StoryLayers as they appear in their narrative, as well as determine which attributes in a StoryLayer will appear as part of the legend | | X
 Composer | Enable user to define the default playback settings of their geospatial narrative | | X
 Composer | Enable user to create StoryPins that extend to the same time extents as StoryLayers | X
 Composer | Enable user to upload many StoryPins at once | | X
@@ -48,3 +48,15 @@ Search | Enable published StoryLayers or geospatial narratives to be filtered by
 Search | Enable published StoryLayers or geospatial narratives to be discovered by the user that created them (WHO) | X
 Search | Enable published StoryLayers or geospatial narratives to be discovered by the time periods they address (WHEN) | X
 Search | Enable published StoryLayers or geospatial narratives to be discovered by the geographic locations (WHERE) | X
+Peer Review | Enable users to flag content | | X
+Peer Review | Enable users to provide threaded comments on content | | X
+Peer Review | Enable users to rate content on a 5-star scale | | X
+Peer Review | Enable users to send direct private messages to one another
+Peer Review | Enable users to author journal articles for all users to read | | X
+Peer Review | Provide introductory trainings for users | | X
+Peer Review | Provide a way for users to join a Volunteer Technical Community | | X
+Profile | Enable users to manage a profile that presents all of the StoryLayers, MapStories journal entries, icons and activities a user taken the platform | X
+Profile | Enable a group or organization to manage a profile that presents the users involved in their group, and their respective StorLayers, Geospatial narratives, journal entries, icons and activities taken on the platform | X
+Profile | Enable user to login with Facebook and Google accounts | X
+Profile | Enable user to engage with platform in multiple languages | X
+
