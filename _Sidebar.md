@@ -15,6 +15,7 @@
 * [[Testing Guide]]
 
 **[[Site Map]]**
+* [[Site Map]]
 * [[Template Locations]]
 
 **[[MapStory.org Road Map]]**
