@@ -103,6 +103,7 @@ Embed a published story on another website | X
 Search for and view profiles of registered users | X
 See _all_ layers and stories (published and unpublished) | | | X
 Import Data | | X
+Create StoryLayers | | X
 Compose and publish MapStory | | X
 Download Data | | X
 Edit their own StoryLayer | | X
