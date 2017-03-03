@@ -27,3 +27,5 @@
 * [[Explore & Content Discovery Improvements]]
 * [[Open Data Community]]
 * [[Next Plateau]]
+
+** [[MapStory.org Baseline]]**
