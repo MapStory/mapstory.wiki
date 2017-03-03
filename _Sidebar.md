@@ -17,6 +17,7 @@
 **[[Site Map]]**
 * [[Site Map]]
 * [[Template Locations]]
+* [[Permissions Table]]
 
 **[[MapStory.org Road Map]]**
 * [[Quality Assurance]]
