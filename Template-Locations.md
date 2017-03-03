@@ -1,4 +1,3 @@
-# Template Locations
 In addition to MapStory's scaffolding being in state of flux as refactoring and a move from MapLoom to Story Tools takes place, MapStory relies on several other projects for key interfaces and feature sets. For this reason, those new to the project may struggle to understand where to find specific templates and files to make changes to the UI.
 
 Though the team is working to improve name spacing and project structure so that finding files and templates is more intuitive, in the mean time our hope is that this documentation will help provide some orientation. 
