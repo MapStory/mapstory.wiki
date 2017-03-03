@@ -48,13 +48,13 @@ Search | Enable published StoryLayers or geospatial narratives to be filtered by
 Search | Enable published StoryLayers or geospatial narratives to be discovered by the user that created them (WHO) | X
 Search | Enable published StoryLayers or geospatial narratives to be discovered by the time periods they address (WHEN) | X
 Search | Enable published StoryLayers or geospatial narratives to be discovered by the geographic locations (WHERE) | X
-Peer Review | Enable users to flag content | | X
-Peer Review | Enable users to provide threaded comments on content | | X
-Peer Review | Enable users to rate content on a 5-star scale | | X
-Peer Review | Enable users to send direct private messages to one another
-Peer Review | Enable users to author journal articles for all users to read | | X
-Peer Review | Provide introductory trainings for users | | X
-Peer Review | Provide a way for users to join a Volunteer Technical Community | | X
+Peer Review & Support | Enable users to flag content | | X
+Peer Review & Support | Enable users to provide threaded comments on content | | X
+Peer Review & Support | Enable users to rate content on a 5-star scale | | X
+Peer Review & Support | Enable users to send direct private messages to one another
+Peer Review & Support | Enable users to author journal articles for all users to read | | X
+Peer Review & Support | Provide introductory trainings for users | | X
+Peer Review & Support | Provide a way for users to join a Volunteer Technical Community | | X
 Profile | Enable users to manage a profile that presents all of the StoryLayers, MapStories journal entries, icons and activities a user taken the platform | X
 Profile | Enable a group or organization to manage a profile that presents the users involved in their group, and their respective StorLayers, Geospatial narratives, journal entries, icons and activities taken on the platform | X
 Profile | Enable user to login with Facebook and Google accounts | X
