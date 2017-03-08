@@ -48,6 +48,9 @@ With your local machine, open a shell:
   sudo su mapstory
   workon mapstory
 
+  # We use mock just for testing. We need to install it manually
+  pip install mock
+
   # Run all tests
   coverage run ./manage.py test && coverage report && coverage html -d cover
   ```
