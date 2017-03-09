@@ -29,3 +29,4 @@
 * [[Next Plateau]]
 
 **[[MapStory.org Beta Baseline]]**
+**[[Beta Tester Guide]]**
