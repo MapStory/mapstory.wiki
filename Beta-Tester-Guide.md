@@ -12,7 +12,7 @@ _Once you’re ready to test:_
 
 1. Open this [typeform survey](https://rey52.typeform.com/to/IpjcXD), follow its prompts, and enter your answers. All testing will be done on the mapstory.org site. 
 2. As you complete the survey, feel free to submit “Feedback” tickets with our UserSnap tool to explain any problems you encounter in a more visual way. Just click “feedback” button at the bottom right of any page on mapstory.org.
-3. If you feel comfortable, go further and report bugs or feature ideas directly into our [Github repository](https://github.com/MapStory/mapstory/issues). Remember to follow our guidelines for creating bug reports or feature requests in Github.
+3. If you feel comfortable, go further and report bugs or feature ideas directly into our [Github repository](https://github.com/MapStory/mapstory/issues). Remember to follow our [guidelines](https://github.com/MapStory/mapstory/wiki/Creating-Issues) for creating bug reports or feature requests in Github.
 4. Check in anytime with the progress of our development team on our [Waffle board](https://waffle.io/MapStory/mapstory).
 
 Reach out with questions at any time:
