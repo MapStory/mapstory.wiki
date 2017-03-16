@@ -1,6 +1,6 @@
 ### Requirements
 
-This guide assumes you are running a Linux/MaxOsx terminal and have the following commands available:
+This guide assumes you are running a Linux/OSX terminal and have the following commands available:
 
 - `git`
 - `python` 
