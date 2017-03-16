@@ -60,6 +60,8 @@ Inside `~/mapstory/mapstory/scripts/provision` Run
 
 - `vagrant ssh`
 
+> Note: You must do all this as a regular user, not `mapstory` user
+
 This will start a shell on the virtual server
 
 **Step 4.2: Edit bash profile**
