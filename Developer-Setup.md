@@ -37,6 +37,7 @@ This will result in the following directory structure:
 
 ### *Step 3:* Install and provision a vagrant virtual machine
 
+Install [Vagrant](https://www.vagrantup.com/)
 
 **Important Note:** You only need to provision the machine once. In the future, you can start the machine with `vagrant reload`. 
 
@@ -51,7 +52,7 @@ If you encounter any issues during this process, please create an issue followin
 
 There is a known problem with elasticsearch and it often needs to be restarted. This trick will automatically fix and restart elastic search anytime the virtual vagrant shell is started.
 
-This step is optional but recommended so you don't have to manually restart elastic search.
+This step is optional but recommended so you don't have to manually restart elasticsearch.
 
 **Step 4.1: Start a vagrant shell**
 
@@ -117,7 +118,48 @@ Run this on the virtual shell
 
 - `source .bashrc`
 
-The elastic search autofix should now run everytime you start a virtual shell.
+The elastic search auto-fix should now run every time you start a virtual shell.
+
+Running test cases
+==================
+
+```
+./manage.py test
+```
+
+To run with coverage report:
+
+```
+coverage run ./manage.py test && coverage report && coverage html -d cover
+```
+
+This will generate documents. Open `cover/index.html` to view coverage report in browser
+
+Running browser tests
+=====================
+
+Requires [Protractor](http://www.protractortest.org/#/)
+
+To run automated browser tests:
+
+### Start protractor service
+
+Start the web driver and leave it running
+
+```
+cd mapstory/mapstory/mapstory/tests/
+./startWebDriver.sh
+```
+
+
+### Run tests
+
+On a separate shell start the testing suite
+
+```
+cd mapstory/mapstory/mapstory/tests/
+./runE2ETests.sh
+```
 
 How to
 ======
