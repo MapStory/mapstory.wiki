@@ -219,6 +219,30 @@ If you re-provisioned and lost your local theme settings
 --------------------------------------------------------
 If you reprovisioned, you may have lost additions you made locally to `mapstory/settings/local_settings.py`. For example, you may need to add back the line `THEME = 'orange'` if you want your local MapStory to show the orange theme that's used on production.
 
+If port 8000 is already in use
+------------------------------
+Sometimes the server doesn't shut down properly. In that case, you may see an error when you try to `fab dev runserver` that looks like this:
+```
+[192.168.56.151] out: Error: That port is already in use.
+[192.168.56.151] out:
+
+Fatal error: sudo() received nonzero return code 1 while executing!
+
+Requested: python manage.py runserver
+Executed: sudo -S -p 'sudo password:'  -u "www-data"  /bin/bash -l -c "cd /srv/git/mapstory/mapstory >/dev/null && source /home/mapstory/.virtualenvs/mapstory/bin/activate && python manage.py runserver"
+
+Aborting.
+Disconnecting from 192.168.56.151... done.
+```
+
+To fix this, run `vagrant ssh` from `/mapstory/scripts/provision/`. 
+
+Then, search for the server task: `ps aux | grep runserver`. 
+
+Locate the pid (in `www-data  9392  0.1  4.2 337708 86892 pts/0    S+   13:54   0:01 python manage.py runserver`, the pid is `9392`), and enter `sudo kill -9 [your pid here]`. So if your pid is 9392, you'd run `sudo kill -9 9392`. You can check to see that you killed that task by running `ps aux | grep runserver`. When you run this, you shouldn't see any tasks matching `runserver` except for your `grep`.
+
+Once you've killed the process within vagrant, you can exit to return to your local terminal, where you should be able to run the server normally.
+
 Start a virtual server shell
 ----------------------------
 
