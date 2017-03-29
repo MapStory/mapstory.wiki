@@ -28,7 +28,7 @@ Create Layer tool | Let created layers be version editable | X
 Collaborative Version Edit tool | Enable users to make layers version editable by other users | X
 Collaborative Version Edit tool | Enable all edits to be tracked by user accounts (versioned editing) | X
 Collaborative Version Edit tool | Enable administrator to activate and deactivate community editing on a layer | X
-Append Tool | Enable user to upload large numbers of edits to a StoryLayer tracked in version history | X
+Append Tool | Enable user to upload large numbers of edits to a StoryLayer tracked in version history | | X
 Composer | Enable user to compose geospatial narrative with styled StoryLayers, chapters, boxes and pins | | X
 Composer | Enable user to customize the title of the StoryLayers as they appear in their narrative, as well as determine which attributes in a StoryLayer will appear as part of the legend | | X
 Composer | Enable user to define the default playback settings of their geospatial narrative | | X
