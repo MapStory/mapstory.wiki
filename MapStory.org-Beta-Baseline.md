@@ -18,10 +18,7 @@ Component | Feature | In Progress | Live on Beta Production Site
 ------------ | -------------------- | ------------ | ------------
 Data Importer | Import SHP files | | X 
 Data Importer | Import CSV files | | X
-Data Importer | Importer Rasters | X
-Data Importer | Import Rasters from seamlessly synced georeferencing service | X
 Data Importer | Enable users to download datasets | | X
-Data Importer | Enable user to upload data with negative time at geologic scale | X
 Data Importer | Provide good documentation to user on importing | X
 Icons Commons | Upload icons as svg | | X
 Icons Commons | Upload collections of icons as svg | | X
