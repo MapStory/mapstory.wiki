@@ -18,6 +18,7 @@ Component | Feature | In Progress | Live on Beta Production Site
 ------------ | -------------------- | ------------ | ------------
 Data Importer | Import SHP files | | X 
 Data Importer | Import CSV files | | X
+Data Importer | Importer Raster files |
 Data Importer | Enable users to download datasets | | X
 Data Importer | Provide good documentation to user on importing | X
 Icons Commons | Upload icons as svg | | X
@@ -40,6 +41,7 @@ Publisher | Enable published geospatial narratives to persist styles and setting
 Publisher | Enable published StoryLayers to persist the zoom extent, timeline and feature types as set by user who uploaded or created the StoryLayer | | X
 Publisher | Enable geospatial narrative or StoryLayer to be viewed on a desktop of tablet | | X
 Search | Enable published StoryLayers or geospatial narratives to be filtered by categories and tags | | X
+Search | Enable published StoryLayers or geospatial narratives to be filter by spatial and temporal filters | 
 Peer Review & Support | Enable users to flag content | | X
 Peer Review & Support | Enable users to provide threaded comments on content | | X
 Peer Review & Support | Enable users to rate content on a 5-star scale | | X
@@ -47,6 +49,6 @@ Peer Review & Support | Enable users to send direct private messages to one anot
 Peer Review & Support | Enable users to author journal articles for all users to read | | X
 Peer Review & Support | Provide introductory trainings for users | | X
 Peer Review & Support | Provide a way for users to join a Volunteer Technical Community | | X
-Profile | Enable users to manage a profile that presents all of the StoryLayers, MapStories journal entries, and icons and activities a user taken the platform | | X
+Profile | Enable users to manage a profile that presents all of the StoryLayers, MapStories journal entries, and icons and activities a user taken the platform | X
 Profile | Enable a group or organization to manage a profile that presents the users involved in their group, and their respective StorLayers, Geospatial narratives, journal entries, icons and activities taken on the platform | X
 Profile | Enable user to login with Facebook and Google accounts | X
