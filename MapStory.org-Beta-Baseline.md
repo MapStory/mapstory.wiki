@@ -23,10 +23,10 @@ Data Importer | Provide good documentation to user on importing | X
 Icons Commons | Upload icons as svg | | X
 Icons Commons | Upload collections of icons as svg | | X
 Icons Commons | Make icons available in composer | | X
-Create Layer tool | Let new user create layers | X
-Create Layer tool | Let created layers be version editable | X
-Collaborative Version Edit tool | Enable users to make layers version editable by other users | X
-Collaborative Version Edit tool | Enable all edits to be tracked by user accounts (versioned editing) | X
+Create Layer tool | Let new user create layers | | X
+Create Layer tool | Let created layers be version editable | | X
+Collaborative Version Edit tool | Enable users to make layers version editable by other users | | X
+Collaborative Version Edit tool | Enable all edits to be tracked by user accounts (versioned editing) | | X
 Collaborative Version Edit tool | Enable administrator to activate and deactivate community editing on a layer | X
 Append Tool | Enable user to upload large numbers of edits to a StoryLayer tracked in version history | | X
 Composer | Enable user to compose geospatial narrative with styled StoryLayers, chapters, boxes and pins | | X
