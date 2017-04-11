@@ -1,8 +1,8 @@
 ### StoryTools Refactor
 
-- more detail tbd.
+- The dev team strongly recommends jettisoning maploom and running all story composing, publishing and viewing functional off of StoryTools. This refactor can be done in conjunction with the composer redesign, as discussed below.
 
-### Improvements for Composer
+### Composer redesign
 
 An improved UI for the composer will build on the basic components already in place (chapters, pins, frames, styling) and enable: 
  - Users to customize how the FeatureBoxes (aka Get-Feature-Info) display information in their published story.
