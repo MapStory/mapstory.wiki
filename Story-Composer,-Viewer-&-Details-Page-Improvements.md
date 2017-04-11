@@ -5,6 +5,7 @@
 ### Composer redesign
 
 An improved UI for the composer will build on the basic components already in place (chapters, pins, frames, styling) and enable: 
+ - Users to search/find features from a layer while in a story composer session by entering keywords
  - Users to customize how the FeatureBoxes (aka Get-Feature-Info) display information in their published story.
  - Users to more easily see all the elements they've added to their story in composer (i.e. Table of Contents)
  - Users to be able to click and copy StoryLayers to different chapters, if they want to use the same StoryLayer twice, rather than having to go back to the search modal
