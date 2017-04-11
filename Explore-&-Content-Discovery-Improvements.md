@@ -6,9 +6,8 @@
  - The implementation for Geographic Search on Retro was a bounding box. The user could draw a box on a map, and layers and stories that fit within the coordinates of the box appeared in the search results. 
 - A big leap forward for MapStory search would also be the ability to search at a feature level, rather than just layers and stories. The advent of [the Gazetteer](https://github.com/MapStory/mapstory/wiki/Data-Model-Improvements#gazetteer) will generate linkages between individual features, also opening up possibilities for feature-level search.
 
-### Improve search consistency
-- Right now MapStory.org has a search bar on the homepage, a quick search in the header, and a search box on the Explore page. Are they consistent? Do the same search terms yield the same results?
-- Getting back to core GeoNode will help resolve some of these search issues
+### Add more search refinements
+- Let user filter for layers that are editable versus non-editable 
 
 ### Add "related" hooks to MapStory and StoryLayer detail pages
  - Show other MapStories by this Storyteller
