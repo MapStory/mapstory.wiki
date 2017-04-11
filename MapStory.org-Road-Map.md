@@ -23,7 +23,7 @@ This road map presents the full scope of work for MapStory 1.0 release, as well 
  - [Warper](https://github.com/MapStory/mapstory/wiki/Data-Model-Improvements#Warper-Integration)
 1. [[Explore & Content Discovery Improvements]]
  - [Add Geospatial and Temporal Search to Aid in Discovery](https://github.com/MapStory/mapstory/wiki/Explore-%26-Content-Discovery-Improvements#add-geospatial-and-temporal-search-to-aid-in-discovery)
- - [Add "related" hooks to MapStory and StoryLayer detail pages](https://github.com/MapStory/mapstory/wiki/Explore-%26-Content-Discovery-Improvements#Add "related" hooks to MapStory and StoryLayer detail pages)
+ - [Add "related" hooks to MapStory and StoryLayer detail pages](https://github.com/MapStory/mapstory/wiki/Explore-%26-Content-Discovery-Improvements#Add-"related"-hooks-to-MapStory-and-StoryLayer-detail-pages)
  - [Profile Improvements](https://github.com/MapStory/mapstory/wiki/Explore-%26-Content-Discovery-Improvements#profile-improvements)
  - [Organization Profiles](https://github.com/MapStory/mapstory/wiki/Explore-%26-Content-Discovery-Improvements#organization-profiles)
 1. [[Open Data Community]]
