@@ -5,6 +5,8 @@
 - Better leverage and display the core features of GeoGig regarding version history and editing
 - Users should be able to toggle the basemap that is used in an edit session
 - Users should be able to pick and choose a style (i.e. lens) they want to view data in during an editing session. This will require creating some kind of style creator in the editor as well. So an editor could generate a style, save it and share it for others to apply to the layer when they are viewing or editing a layer.
+- Users should be able to search/find features while in a edit session by entering keywords
+
 
 ### Improvements for the Layer Viewer & Layer Details Page
 - Promote discovery by showing “similar” layers from detail page or in search results (See explore)
