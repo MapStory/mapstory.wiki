@@ -2,7 +2,8 @@
 - Enable feature editing from a table rather than just on a map. 
 - Edits from table view should be captured in version history and easily applied to a StoryLayer
 - Users can add new attributes to a layer after it has been created or uploaded (Right now users can't change attributes of a layer once its been imported or created)
-- Better leverage and display the core features of GeoGig regarding version history and editing
+- Better leverage and display the core features of GeoGig regarding version history and editing.To include: add exact time-of-day an edit is made, rather than only the day; explain more clearly that red means delete, yellow means modify and green means add.
+- Provide more tooltips and guidance for user when editing
 - Users should be able to toggle the basemap that is used in an edit session
 - Users should be able to pick and choose a style (i.e. lens) they want to view data in during an editing session. This will require creating some kind of style creator in the editor as well. So an editor could generate a style, save it and share it for others to apply to the layer when they are viewing or editing a layer.
 - Users should be able to search/find features while in a edit session by entering keywords
