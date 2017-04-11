@@ -1,6 +1,8 @@
 ### Tests
 - Completing the automated testing suite and increase test coverage from 57% to as close to 100% as is possible and practical.
 - Enforce test passage before deploying code
+- Deploy health check service and tie to notifications so users know if services should be down
+- Audit current error messages and improve to ease user frustration and confusion.
 
 ### Github Management
 - Create a process and roles/responsibilities for systematically addressing user identified bugs in Github so that bugs are regularly addressed but don't derail new development efforts. Define a system of classifying bug severity to help the team better prioritize and address bugs.
@@ -20,3 +22,4 @@
 - Brief product owners on performance implications of having legacy data and stories on mapstory.org to enable decision making
 - Complete basic triage using list of priority "power user" accounts: 1) fix what we can fix 2) Delete what never worked 3) Give work back to users that they can do
 - Ensure only working layers and stories are published
+
