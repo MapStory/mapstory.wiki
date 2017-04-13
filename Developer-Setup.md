@@ -285,3 +285,48 @@ Run the automated tests:
 
 - `./manage.py test mapstory`
 
+
+Run MapLoom locally within MapStory to work on Composer locally
+---------------------------------------------------------------
+**Step 1: Clone the MapLoom project**
+Currently, MapStory uses a fork of MapLoom for the UI and underlying functionality of Composer. You can find the repo for that fork [here](https://github.com/MapStory/MapLoom). The branch is `feature/composer-wip`.
+
+To set up the fork for local development within the MapStory project, clone the repo into your MapStory parent folder:
+```
+$ git clone git@github.com:MapStory/MapLoom.git
+```
+
+Assuming you've set up a parent folder that houses all related MapStory repos, an `ls` within that parent folder may look something like this after you've cloned the MapLoom fork:
+```
+~/dev/mapstory $ ls
+developer-tools	mapstory	node_modules
+MapLoom		geonode		mapstory.wiki	venv
+```
+
+**Step 2: Configure MapLoom**
+Assuming you already have Node.js installed, run the following commands to configure MapLoom:
+```
+$ cd MapLoom
+$ sudo npm -g install grunt-cli karma bower
+$ npm install
+$ bower install
+```
+
+**Step 3: Configure MapStory to recognize the local instance of MapLoom**
+* Within the MapStory project directory (`/mapstory/mapstory` if your folder setup matches the example in Step 1), open `fabfile.py`.
+
+* From the MapStory project directory (`/mapstory/mapstory`) directory, run:
+```
+fab dev map_loom_django_dev
+```
+Note that [your virtual machine should be running](https://github.com/MapStory/mapstory/wiki/Developer-Setup#run-the-server-for-local-development), or this command will time out.
+
+* From the MapLoom project directory (`/mapstory/MapLoom`), run 
+```
+./clean-build
+```
+
+- From /mapstory dir: `fab dev collect restart`
+
+- From /MapLoom dir, `grunt watch` should keep html changes updated in browser
+if you add new html files, another `fab dev collect restart` from mapstory might be needed
