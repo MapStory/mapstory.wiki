@@ -8,6 +8,8 @@
 
 ### Add more search refinements
 - Let user filter for layers that are editable versus non-editable 
+- Provide visual treatments on layer cards to indicate editing permissions (editable or non editable)
+- Provide sorting treatments so users can sort by layers with most edits
 
 ### Add "related" hooks to MapStory and StoryLayer detail pages
  - Show other MapStories by this Storyteller
