@@ -1,3 +1,5 @@
+The current layer editor uses the MapLoom interface and lets a user do simple add, edit and delete of features. We need to build on this foundation to make editing fast, intuitive and accurate so that the largest community of people possible feels comfortable editing in MapStory. Priorities include:
+
 ### Layer Editor Improvements
 - Enable feature editing from a table rather than just on a map. 
 - Edits from table view should be captured in version history and easily applied to a StoryLayer
