@@ -4,25 +4,25 @@
 
 ### Composer redesign
 
-An improved UI for the composer will build on the basic components already in place (chapters, pins, frames, styling) and enable: 
- - Users to search/find features from a layer while in a story composer session by entering keywords
- - Users to customize how the FeatureBoxes (aka Get-Feature-Info) display information in their published story.
- - Users to more easily see all the elements they've added to their story in composer (i.e. Table of Contents)
- - Users to be able to click and copy StoryLayers to different chapters, if they want to use the same StoryLayer twice, rather than having to go back to the search modal
- - Users to have the aspect ratio / zoom level of published stories match what they set in composer
- - Users to be able to set the playback rate that a chapter will begin playback at for the viewer.
- - Users to pick between a set of Templates that correspond with the type of ‘story’ they have in mind.
- - Users to add information to the Chapter Info content box that can be interactive with the map interface (i.e. charts, graphs).
- - Users to download a story in a print format that is coherent to use as a handout (i.e. pdf).
- - Users to show features in a clustered view if there are a high number of them, to make viewing more graceful at different zoom levels.
- - Users to have styles recommended to them based on the type of layer (lines vs. polygons vs. points) they add to a story
- - Users to be able to pick styles created for a layer by other uses
- - Users to fully control how their legend appears on a published story
- - Users to be able to control how their timeline appears on a published story
- - Users to make StoryPins that are not tied to geographic locations appear in the sidebar
- - Users to define the time range for my StoryPins by clicking on the timeline, rather than selecting in a calendar box.
- - Users to edit styles in CSS which is directly editable, for users that are comfortable with CSS
- - Users to use MapBox GL styles
+An improved UI for the composer will build on the basic components already in place (chapters, pins, frames, styling) and enable users to: 
+ - search/find features from a layer while in a story composer session by entering keywords
+ - customize how the FeatureBoxes (aka Get-Feature-Info) display information in their published story.
+ - more easily see all the elements they've added to their story in composer (i.e. Table of Contents)
+ - click and copy StoryLayers to different chapters, if they want to use the same StoryLayer twice, rather than having to go back to the search modal
+ - have the aspect ratio / zoom level of published stories match what they set in composer
+ - be able to set the playback rate that a chapter will begin playback at for the viewer.
+ - pick between a set of Templates that correspond with the type of ‘story’ they have in mind.
+ - add information to the Chapter Info content box that can be interactive with the map interface (i.e. charts, graphs).
+ - download a story in a print format that is coherent to use as a handout (i.e. pdf).
+ - show features in a clustered view if there are a high number of them, to make viewing more graceful at different zoom levels.
+ - have styles recommended to them based on the type of layer (lines vs. polygons vs. points) they add to a story
+ - be able to pick styles created for a layer by other uses
+ - fully control how their legend appears on a published story
+ - be able to control how their timeline appears on a published story
+ - make StoryPins that are not tied to geographic locations appear in the sidebar
+ - define the time range for my StoryPins by clicking on the timeline, rather than selecting in a calendar box.
+ - edit styles in CSS which is directly editable, for users that are comfortable with CSS
+ - use MapBox GL styles
 
 ### Improvements for the MapStory Viewer & Story Details Page
 
