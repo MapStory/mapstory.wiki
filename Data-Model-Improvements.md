@@ -17,7 +17,7 @@ A key part of building on MapStory's initial foundation is to hone in on our fun
 - Support all common projections
 
 ### Features to enhance Initiatives
-Initiatives are centered around a schema of data. For example: Open Street Map (OSM) has one master schema that everyone works under. In OSM roads are labeled in a standardized way. So defining one or several schemas helps users understand how features get encoded on a map. Right now MapStory has thousands of layers, all with different schemas.
+Initiatives are centered around a schema of data. For example:
 - Enable Community Initiative Leads to define pre-set Schemas for data imported or appended to initiative StoryLayers
 - On import, show users which initiatives their layer could be a part of, and provide intelligent suggestions of what changes they could make to their layer's schema
 
