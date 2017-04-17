@@ -15,7 +15,7 @@ An improved UI for the composer will build on the basic components already in pl
  - add information to the Chapter Info content box that can be interactive with the map interface (i.e. charts, graphs).
  - download a story in a print format that is coherent to use as a handout (i.e. pdf).
  - show features in a clustered view if there are a high number of them, to make viewing more graceful at different zoom levels.
- - have styles recommended to them based on the type of layer (lines vs. polygons vs. points) they add to a story
+ - have styles recommended based on the type of layer (lines vs. polygons vs. points) they add to a story
  - be able to pick styles created for a layer by other uses
  - fully control how their legend appears on a published story
  - be able to control how their timeline appears on a published story
