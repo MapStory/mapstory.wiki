@@ -17,7 +17,7 @@ A key part of building on MapStory's initial foundation is to hone in on our fun
 - Support all common projections
 
 ### Features to enhance Initiatives
-Initiatives are centered around a schema of data. For example:
+Community Initiatives help a community of users crowd-edit data around a defined schema that one or multiple layers abide by. In 2017 we need to make it easier and more common for users to strengthen existing schemas rather than creating new ones that are similar to what exists. This includes:
 - Enable Community Initiative Leads to define pre-set Schemas for data imported or appended to initiative StoryLayers
 - On import, show users which initiatives their layer could be a part of, and provide intelligent suggestions of what changes they could make to their layer's schema
 
