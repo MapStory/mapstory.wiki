@@ -318,6 +318,14 @@ $ bower install
 ```
 
 **Step 3: Configure MapStory to recognize the local instance of MapLoom**
+* Create the MapLoom directory in vagrant. First, `vagrant ssh`, then:
+```
+cd /srv/git/mapstory/mapstory/mapstory/static/
+mkdir maploom
+exit
+```
+* Run `./clean-build` from `mapstory/MapLoom`
+* Run `fab dev collect restart` from `mapstory/mapstory`
 * From the MapStory project directory (`/mapstory/mapstory`) directory, run:
 ```
 fab dev map_loom_django_dev
