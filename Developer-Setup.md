@@ -318,8 +318,6 @@ $ bower install
 ```
 
 **Step 3: Configure MapStory to recognize the local instance of MapLoom**
-* Within the MapStory project directory (`/mapstory/mapstory` if your folder setup matches the example in Step 1), open `fabfile.py`.
-
 * From the MapStory project directory (`/mapstory/mapstory`) directory, run:
 ```
 fab dev map_loom_django_dev
