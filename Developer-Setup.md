@@ -48,6 +48,11 @@ This will download and install a virtual machine and might take a while.
 
 If you encounter any issues during this process, please create an issue following the [[Creating Issues]] guide.
 
+### *Step 3.1:* Install & configure venv
+From the project root directory (`mapstory/`), run `pip install virtualenv`. Next, run `virtualenv venv` to create the virtual environment for the project.
+
+Now your project should be configured so that you can run `source venv/bin/activate` from the project root directory for local development.
+
 ### *Step 4:* Setup Elasticsearch autofix 
 
 There is a known problem with elasticsearch and it often needs to be restarted. This trick will automatically fix and restart elastic search anytime the virtual vagrant shell is started.
