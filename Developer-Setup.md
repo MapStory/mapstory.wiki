@@ -325,19 +325,8 @@ mkdir maploom
 exit
 ```
 * Run `./clean-build` from `mapstory/MapLoom`
-* Run `fab dev collect restart` from `mapstory/mapstory`
-* From the MapStory project directory (`/mapstory/mapstory`) directory, run:
-```
-fab dev map_loom_django_dev
-```
+* Run `fab dev map_loom_django_dev` from `mapstory/mapstory`
 Note that [your virtual machine should be running](https://github.com/MapStory/mapstory/wiki/Developer-Setup#run-the-server-for-local-development), or this command will time out.
-
-* From the MapLoom project directory (`/mapstory/MapLoom`), run 
-```
-./clean-build
-```
-
-- From /mapstory dir: `fab dev collect restart`
-
-- From /MapLoom dir, `grunt watch` should keep html changes updated in browser
+* Run `fab dev collect restart` from `mapstory/mapstory`
+* From /MapLoom dir, `grunt watch` should keep html changes updated in browser
 if you add new html files, another `fab dev collect restart` from mapstory might be needed
