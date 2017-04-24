@@ -10,7 +10,7 @@ This guide assumes you are running a Linux/OSX terminal and have the following c
 - `fabric`
 - `ansible`
 
-### *Step 1:* Create a local working directory
+### Create a local working directory
 
 **Note:** We are installing everything inside the user's home directory (`~`); if you want to install somewhere else just replace `~` with your custom path.
 
@@ -20,7 +20,7 @@ Run the following commands in your terminal.
 - `mkdir mapstory`
 - `cd mapstory`
 
-### *Step 2:* Clone repositories to working directory
+### Clone repositories to working directory
 
 Inside our root `mapstory/` directory run:
 
@@ -35,7 +35,7 @@ This will result in the following directory structure:
      mapstory/
 ``` 
 
-### *Step 3:* Install and provision a vagrant virtual machine
+### Install and provision a vagrant virtual machine
 
 Install [Vagrant](https://www.vagrantup.com/)
 
@@ -48,18 +48,35 @@ This will download and install a virtual machine and might take a while.
 
 If you encounter any issues during this process, please create an issue following the [[Creating Issues]] guide.
 
-### *Step 3.1:* Install & configure venv
+### Install & configure venv
 From the project root directory (`mapstory/`), run `pip install virtualenv`. Next, run `virtualenv venv` to create the virtual environment for the project.
 
 Now your project should be configured so that you can run `source venv/bin/activate` from the project root directory for local development.
 
-### *Step 4:* Setup Elasticsearch autofix 
+### Fix Elastic Search
+
+Sometimes when running `vagrant provision`, you may run across an error like this:
+```
+TASK [web : create or update django super user] ********************************
+fatal: [192.168.56.151]: FAILED! => {"changed": true, "cmd": "PYTHONPATH=. DJANGO_SETTINGS_MODULE=mapstory.settings /home/mapstory/.virtualenvs/mapstory/bin/python -c \"import django; from geonode.people.models import Profile; django.setup(); p,_ = Profile.objects.get_or_create(username='admin'); p.is_staff=p.is_superuser=True; p.set_password('admin'); p.save()\"", "delta": "0:00:03.734981", "end": "2017-04-24 16:05:55.996408", "failed": true, "rc": 1, "start": "2017-04-24 16:05:52.261427", "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/home/mapstory/.virtualenvs/mapstory/local/lib/python2.7/site-packages/django/db/models/base.py\", line 734, in save\n    force_update=force_update, update_fields=update_fields)\n  File \"/home/mapstory/.virtualenvs/mapstory/local/lib/python2.7/site-packages/django/db/models/base.py\", line 771, in save_base\n    update_fields=update_fields, raw=raw, using=using)\n  File \"/home/mapstory/.virtualenvs/mapstory/local/lib/python2.7/site-packages/django/dispatch/dispatcher.py\", line 189, in send\n    response = receiver(signal=self, sender=sender, **named)\n  File \"mapstory/search/signals.py\", line 53, in handle_save\n    index.update_object(instance, using=using)\n  File \"/home/mapstory/.virtualenvs/mapstory/local/lib/python2.7/site-packages/haystack/indexes.py\", line 282, in update_object\n    backend.update(self, [instance])\n  File \"/home/mapstory/.virtualenvs/mapstory/local/lib/python2.7/site-packages/haystack/backends/elasticsearch_backend.py\", line 191, in update\n    bulk_index(self.conn, prepped_docs, index=self.index_name, doc_type='modelresult')\n  File \"/home/mapstory/.virtualenvs/mapstory/local/lib/python2.7/site-packages/elasticsearch/helpers/__init__.py\", line 182, in bulk\n    for ok, item in streaming_bulk(client, actions, **kwargs):\n  File \"/home/mapstory/.virtualenvs/mapstory/local/lib/python2.7/site-packages/elasticsearch/helpers/__init__.py\", line 124, in streaming_bulk\n    raise e\nelasticsearch.exceptions.ConnectionError: ConnectionError(<urllib3.connection.HTTPConnection object at 0x7f4012b1ed90>: Failed to establish a new connection: [Errno 111] Connection refused) caused by: NewConnectionError(<urllib3.connection.HTTPConnection object at 0x7f4012b1ed90>: Failed to establish a new connection: [Errno 111] Connection refused)", "stdout": "", "stdout_lines": [], "warnings": []}
+```
+
+The `Failed to establish a new connection: [Errno 111] Connection refused)` error is an indicator that Elastic Search is no longer running and needs to be restarted, which you can do manually like so from `mapstory/mapstory/scripts/provision`:
+
+```
+vagrant ssh
+sudo supervisorctl restart elasticsearch
+```
+
+Or you can follow the steps to set up an Elastic Search autofix below (which you'll need to do each time you re-provision).
+
+### Setup Elastic Search autofix 
 
 There is a known problem with elasticsearch and it often needs to be restarted. This trick will automatically fix and restart elastic search anytime the virtual vagrant shell is started.
 
 This step is optional but recommended so you don't have to manually restart elasticsearch.
 
-**Step 4.1: Start a vagrant shell**
+**Step 1: Start a vagrant shell**
 
 Inside `~/mapstory/mapstory/scripts/provision` Run
 
@@ -69,7 +86,7 @@ Inside `~/mapstory/mapstory/scripts/provision` Run
 
 This will start a shell on the virtual server
 
-**Step 4.2: Edit bash profile**
+**Step 2: Edit bash profile**
 
 Inside the virtual shell run:
 
@@ -84,7 +101,7 @@ At the bottom of the file insert this text:
 - Save with `ctrl` + `o`
 - Exit with `ctrl` + `x`
 
-**Step 4.3: Create the fix script**
+**Step 3: Create the fix script**
 
 Inside the virtual server shell run:
 
@@ -119,7 +136,7 @@ echo ""
 - Save with `ctrl` + `o`
 - Exit with `ctrl` + `x`
 
-**Step 4.4: Reload bash profile**
+**Step 4: Reload bash profile**
 
 Run this on the virtual shell
 
