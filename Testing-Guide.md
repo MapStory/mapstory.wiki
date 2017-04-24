@@ -150,3 +150,10 @@ The subfolders inside should be organized like this:
 
 - **js** : For protractor's End-to-end test files.
 
+## Error Screenshots
+
+When a test fails a screenshot is taken. 
+
+The filename is the timestamp and is saved to `mapstory/mapstory/tests/errors`
+
+This folder is ignored by git and will not push error images to the repository.
