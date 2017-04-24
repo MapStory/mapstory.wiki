@@ -248,6 +248,10 @@ Locate the pid (in `www-data  9392  0.1  4.2 337708 86892 pts/0    S+   13:54   
 
 Once you've killed the process within vagrant, you can exit to return to your local terminal, where you should be able to run the server normally.
 
+If importer hangs
+-----------------
+If importing layers locally hangs and will not complete, run `vagrant provision` from `mapstory/mapstory/scripts/provision/` to restart celery without doing a total rebuild.
+
 Start a virtual server shell
 ----------------------------
 
