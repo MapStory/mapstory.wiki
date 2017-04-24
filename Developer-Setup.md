@@ -389,7 +389,12 @@ story-tools-core-all.css Failed to load resource: the server responded with a st
 
 In the UI, this may show as a layer that displays "Loading..." indefinitely.
 
-To fix:
+A) To fix from bower:
+
+from `mapstory/mapstory/mapstory/static/`, run `bower update story-tools`
+then run `fab dev collect` from your mapstory project directory
+
+B) To fix from your VM:
 ```
 vagrant ssh
 cd /srv/git/mapstory/mapstory/mapstory/static/vendor
@@ -397,6 +402,7 @@ rm -rf story-tools
 ```
 
 Then, exit `vagrant ssh` and run `bower install` from `mapstory/mapstory/mapstory/static/`. You'll then need to run `fab dev collect restart`. On hard refresh, this should fix the layer viewer and eliminate console errors.
+
 
 Installing and running StoryTools within MapStory locally
 ---------------------------------------------------------
