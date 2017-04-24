@@ -351,3 +351,49 @@ Note that [your virtual machine should be running](https://github.com/MapStory/m
 * Run `fab dev collect restart` from `mapstory/mapstory`
 * From /MapLoom dir, `grunt watch` should keep html changes updated in browser
 if you add new html files, another `fab dev collect restart` from mapstory might be needed
+
+Fixing StoryTools console errors for when Layer/Viewer/Composer hangs on "Loading..."
+-------------------------------------------------------------------------------------
+Sometimes if changes are made to StoryTools, the virtual machine doesn't pick up those changes and you need to run `bower install` manually in Vagrant.
+
+These errors in the browser console are an indicator of this problem:
+```
+vendor-assets-min.js:4 Uncaught TypeError: a.indexOf is not a function
+    at r.fn.init.r.fn.load (vendor-assets-min.js:4)
+    at geonode:american_civil_war?showMetadata=true:1365
+story-tools-core-all.css Failed to load resource: the server responded with a status of 404 (Not Found)
+2story-tools-vendor-all.js Failed to load resource: the server responded with a status of 404 (Not Found)
+util.js:1171 Uncaught ReferenceError: ol is not defined
+    at Object.7 (util.js:1171)
+    at s (util.js:7)
+    at util.js:7
+    at Object.1../time/boxes (util.js:8)
+    at s (util.js:7)
+    at e (util.js:7)
+    at util.js:7
+    at util.js:7
+    at util.js:7
+jquery.min.js:2 Uncaught Error: [$injector:modulerr] http://errors.angularjs.org/1.3.15/$injector/modulerr?p0=viewer&p1=Error%3A…F%2F192.168.56.151%2Fstatic%2Fvendor%2Fangular%2Fangular.min.js%3A18%3A179)
+    at angular.js:38
+    at angular.js:4138
+    at r (angular.js:323)
+    at g (angular.js:4099)
+    at ab (angular.js:4025)
+    at d (angular.js:1452)
+    at uc (angular.js:1473)
+    at Jd (angular.js:1367)
+    at HTMLDocument.<anonymous> (angular.js:26304)
+    at j (jquery.min.js:2)
+story-tools-core-all.css Failed to load resource: the server responded with a status of 404 (Not Found)
+```
+
+In the UI, this may show as a layer that displays "Loading..." indefinitely.
+
+To fix:
+```
+vagrant ssh
+cd /srv/git/mapstory/mapstory/mapstory/static/vendor
+rm -rf story-tools
+```
+
+Then, exit `vagrant ssh` and run `bower install` from `mapstory/mapstory/mapstory/static/`. You'll then need to run `fab dev collect restart`. On hard refresh, this should fix the layer viewer and eliminate console errors.
