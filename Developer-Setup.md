@@ -403,6 +403,8 @@ rm -rf story-tools
 
 Then, exit `vagrant ssh` and run `bower install` from `mapstory/mapstory/mapstory/static/`. You'll then need to run `fab dev collect restart`. On hard refresh, this should fix the layer viewer and eliminate console errors.
 
+It's possible that a `bower update story-tools` and `fab dev collect` may also be a solution without requiring a `vagrant ssh`.
+
 
 Installing and running StoryTools within MapStory locally
 ---------------------------------------------------------
