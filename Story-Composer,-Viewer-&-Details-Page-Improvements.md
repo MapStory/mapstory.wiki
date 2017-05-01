@@ -1,6 +1,7 @@
 ### StoryTools Refactor
 
 - The dev team strongly recommends jettisoning maploom and running all story composing, publishing and viewing functional off of StoryTools. This refactor can be done in conjunction with the composer redesign, as discussed below.
+- Enable download of entire story as a geopackage
 
 ### Composer redesign
 
