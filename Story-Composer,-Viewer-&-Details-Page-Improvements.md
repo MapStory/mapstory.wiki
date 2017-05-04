@@ -33,10 +33,11 @@ An improved UI for the composer will build on the basic components already in pl
  - Give storytellers more ability to customize the viewer page for their story. For example, they should be able to update the summary or chapter info presented right from the detail page, without having to go into Composer to do so.
 
 ### Playback Modes
-- Museum Mode: A story can be played from start to finish with no viewer interactivity required. All StoryPin media will play automatically, chapters will transition automatically, etc.
+- Mode 1: Museum Mode: A story can be played from start to finish with no viewer interactivity required. All StoryPin media will play automatically, chapters will transition automatically, etc.
  - StoryPin media automatically plays, and then story resumes when media is complete
  - StoryPin content can scroll in the sidebar, as well as on the map.
-- Interactive Mode: While the storyteller can set the playback settings that the story will begin with, the viewer can click pause and interact with content in the story.
+- Once Museum mode is implemented, we can introduce "Playlists". Playlists are a preset sequence of stories that can be added to a user's profile or an Organization Page. Starting a playlist means that the first story in the playlist begins playing in Museum Mode and can continue playing, and transition into the next story, with out a viewer having to interact with the screen at all. The main use case of a playlist is a public display setting, where a museum is displaying content on a loop for viewers passing by.
+- Mode 2: Interactive Mode: While the storyteller can set the playback settings that the story will begin with, the viewer can click pause and interact with content in the story.
  - Create a button that lets a viewer "return to origin settings" of the chapter in a story and begin the chapter again with the original default playback settings in tact that the storyteller wanted
  - Provide zoom controls to the viewer and allow zoom setting to persist in story playback if the viewer changes the setting.
  - show a search box for the gazetteer so place names can be searched for in the story (and lyer)
