@@ -24,14 +24,12 @@ Run the following commands in your terminal.
 
 Inside our root `mapstory/` directory run:
 
-- `git clone https://github.com/MapStory/geonode.git`
 - `git clone https://github.com/MapStory/mapstory.git`
 
 This will result in the following directory structure:
 
 ```
 ~/mapstory/
-     geonode/
      mapstory/
 ``` 
 
