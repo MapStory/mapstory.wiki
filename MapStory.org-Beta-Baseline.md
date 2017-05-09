@@ -18,7 +18,7 @@ Component | Feature | In Progress | Live on Beta Production Site
 ------------ | -------------------- | ------------ | ------------
 Data Importer | Import SHP files | | X 
 Data Importer | Import CSV files | | X
-Data Importer | Importer Raster files |
+Data Importer | Importer Raster files | X
 Data Importer | Enable users to download datasets | | X
 Data Importer | Provide good documentation to user on importing | | X
 Icons Commons | Upload icons as svg | | X
