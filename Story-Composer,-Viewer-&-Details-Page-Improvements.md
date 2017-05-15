@@ -28,9 +28,10 @@ An improved UI for the composer will build on the basic components already in pl
 ### Improvements for the MapStory Viewer & Story Details Page
 
 - Add unique presentation for single chapter MapStories (so that story summaries and chapter info are not duplicated)
-- Promote discovery by showing “similar” stories from detail pages or in search results (see Discovery for detail)
-- Generate animated gifs and video outputs for MapStories to enable social sharing that communicates the motion inherent in MapStories
+- Promote discovery by showing “similar” stories from detail pages or in search results (see [discovery](https://github.com/MapStory/mapstory/wiki/Explore-%26-Content-Discovery-Improvements#Add-%22related%22-hooks-to-MapStory-and-StoryLayer-detail-pages) for detail)
+- Generate animated thumbnails and Twitter card outputs for MapStories to enable social sharing that communicates the motion inherent in MapStories
  - Give storytellers more ability to customize the viewer page for their story. For example, they should be able to update the summary or chapter info presented right from the detail page, without having to go into Composer to do so.
+- Make sure basic social features (comment, message, flag, favorite) are on MapStory detail pages 
 
 ### Playback Modes
 - Mode 1: Museum Mode: A story can be played from start to finish with no viewer interactivity required. All StoryPin media will play automatically, chapters will transition automatically, etc. StoryPin content can scroll in the sidebar, as well as on the map.
