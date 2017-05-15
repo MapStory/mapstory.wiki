@@ -6,10 +6,10 @@ Community Initiatives are a tool to promote community building and contributions
 
 - Functionally, Initiative Pages serve as sort of a "rich" version of a custom explore page. Their function is to show all the layers and stories that are "part" of the initiative, while also providing some additional community-building tools to promote contributions within the initiative contenxt.
 
--- Initiatives have "leads"...owners of the Initiative Page that can customize how they look.
+- Initiatives have "leads"...owners of the Initiative Page that can customize how they look.
 -- Initiatives have "Leaderboards"...listing of the top users that have contributed layers, edits or stories within the initiative
--- Initiatives have "stats"...summary statistics. More research TBD. I.E. "total number of edits to the initiative.
--- Initiatives have "projects"...projects are a sub-topic within the larger initiative. For example, the "American Politics" initiative may have projects for Political Parties, Gerrymandering, Presidential Elections, etc. Projects could simply be a visual grouping of StoryLayers and MapStories that have a _tag_ for the project. I.E. everything tagged with _gerrymandering_ could show up under the Gerrymandering project section on the Initiative Page.
+- Initiatives have "stats"...summary statistics. More research TBD. I.E. "total number of edits to the initiative.
+- Initiatives have "projects"...projects are a sub-topic within the larger initiative. For example, the "American Politics" initiative may have projects for Political Parties, Gerrymandering, Presidential Elections, etc. Projects could simply be a visual grouping of StoryLayers and MapStories that have a _tag_ for the project. I.E. everything tagged with _gerrymandering_ could show up under the Gerrymandering project section on the Initiative Page.
 
 ### Community Journal
 The Journal is designed as a place for all registered users to author posts that can be shared with the community. 
