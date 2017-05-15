@@ -17,8 +17,6 @@
  - Show MapStories that have the same geographic range
  - Show StoryLayers that have the same category.
  - Show StoryLayers that have the same tag
- - Show StoryLayers that have the same time range
- - Show StoryLayers that have the same geographic range
  - Show MapStories that use this StoryLayer
 
 ### Profile improvements
