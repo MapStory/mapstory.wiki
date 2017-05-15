@@ -2,7 +2,7 @@ MapStory is much more than an app for making MapStories. As an "open data commun
 
 ### Community Initiatives & Projects
 
-Community Initiatives are a tool to promote community building and contributions to MapStory. An Initiative as a set landing page at a simple URL, such as mapstory.org/initiative/americanpolitics. The page can be created by a user in a similar workflow to a creating a normal individual profile, but has to be "approved" by an administrator.
+Community Initiatives are a tool to promote community building and contributions to MapStory. An Initiative has a set landing page at a simple URL, such as mapstory.org/initiative/americanpolitics. The page can be created by a user in a similar workflow to a creating a normal individual profile, but has to be "approved" by an administrator.
 
 - Functionally, Initiative Pages serve as sort of a "rich" version of a custom explore page. Their function is to show all the layers and stories that are "part" of the initiative, while also providing some additional community-building tools to promote contributions within the initiative contenxt.
 
