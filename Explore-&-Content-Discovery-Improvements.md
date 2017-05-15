@@ -10,14 +10,13 @@
 - Provide sorting treatments so users can sort by layers with most edits
 
 ### Add "related" hooks to MapStory and StoryLayer detail pages
+ - Show MapStories that use this StoryLayer
  - Show other MapStories by this Storyteller
  - Show MapStories that have the same tag
  - Show MapStories that have the same category
- - Show MapStories that have the same time range
- - Show MapStories that have the same geographic range
  - Show StoryLayers that have the same category.
  - Show StoryLayers that have the same tag
- - Show MapStories that use this StoryLayer
+
 
 ### Profile improvements
 - Improve profile to help users think of it as a portfolio for showcasing their work, separately from a dashboard for staying current with new things on MapStory
