@@ -17,7 +17,7 @@ Storytelling templates will make it easier for a storyteller to compose and publ
 **Template Concepts that Achieve the User Statements**
 - See Rey designs.
 
-**Engineering Priorities Required by Templates (Draft)**
+**New Engineering Priorities Required by Templates (Draft)**
 - Enable StoryFrame specs (time and zoom level) to be derived from a StoryPin location.
 - Allow for StoryPin content to exist off-the-map in a sidebar
 - Enable storyteller to “Freeze Frame” a layer used in a chapter. This means that on story playback, the layer will show the features from a specified moment in time for the duration of a chapter
