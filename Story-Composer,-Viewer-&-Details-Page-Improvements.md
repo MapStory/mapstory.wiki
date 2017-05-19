@@ -18,13 +18,13 @@ Storytelling templates will make it easier for a storyteller to compose and publ
 - Enable storyteller to “Freeze Frame” a layer used in a chapter. This means that on story playback, the layer will show the features from a specified moment in time for the duration of a chapter
 - Allow storyteller to customize placement of timeline. Currently the timeline has one fixed location and behavior.
 - Allow users to further customize their legend. Right now the legend is purely derived from the layer data, which may not make sense in all story cases.
+- Let me customize ("mask") the feature-info pop-up that appears for my features. I want to be able to choose which attribute fields show up in that pop-up and mask the attribute headings.
 - Enable automated chapter transitions (related to Museum Mode)
 
 ### Composer UX enhancements separate from the Templates
 These UX enhancements to composer respond to user pain points with the existing composer:
 
 - Let me more easily see all the elements I’ve added to my mapstory in composer (i.e. Table of Contents)
-- Let me customize ("mask") the feature-info pop-up that appears for my features. I want to be able to choose which attribute fields show up in that pop-up and mask the attribute headings.
 - Improve the StoryPin time picker, and make sure StoryPins can extend to the full time range that StoryLayers can
 - Allow me to search/find features from a layer while in a story composer session from map or table view
 - Let me copy StoryLayers to different chapters, if I want to use the same StoryLayer twice, rather than having to go back to the search modal again
