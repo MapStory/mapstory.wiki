@@ -3,11 +3,11 @@ Storytelling templates will make it easier for a storyteller to compose and publ
 
 **Template User Story Statements**
 - As a user I want complete control over my story. Just show me everything of what’s possible! (Current composer design)
-- My story aims to show just a handful of key events. I have media and text for each of these events. Therefore, I need template options that makes it easy to create StoryPins, and let me pick nice base layers(s) as background for the StoryPins displayed (Rey’s “A” Templates).
-- My story aims to present lots of features at a single point in time. I get that MapStory is about change-over-time, but really I just need a static map. (Rey’s “B-1”)
-- My story aims to present layer features as they change over time. I really don’t need all that other stuff - frames, pins, etc. (Rey’s “B-2”).
-- My storm aims to present layer features as they change over time on top of another layer that doesn’t change. For example, I want to show an explorer’s journey animate over a historic print map (Rey’s “B-3”).
-- My story is really about showing lots of features on a timeline. The map is important too, but I’m more interested in the timeline showing my events (Rey’s “C” templates).
+- _Media-Centered:_My story aims to show just a handful of key events. I have media and text for each of these events. Therefore, I need template options that makes it easy to create StoryPins, and let me pick nice base layers(s) as background for the StoryPins displayed (Rey’s “A” Templates).
+- _Data-centered and static:_My story aims to present lots of features at a single point in time. I get that MapStory is about change-over-time, but really I just need a static map. (Rey’s “B-1”)
+- _Data-Centered and Dynamic:_My story aims to present layer features as they change over time. I really don’t need all that other stuff - frames, pins, etc. (Rey’s “B-2”).
+- _Data-Centered and Mixed:_My storm aims to present layer features as they change over time on top of another layer that doesn’t change. For example, I want to show an explorer’s journey animate over a historic print map (Rey’s “B-3”).
+- _Timeline-Centered_My story is really about showing lots of features on a timeline. The map is important too, but I’m more interested in the timeline showing my events (Rey’s “C” templates).
 
 **Template Concepts that Achieve the User Statements**
 - See Rey designs.
