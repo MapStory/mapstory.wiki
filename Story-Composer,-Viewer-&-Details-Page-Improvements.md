@@ -27,7 +27,7 @@ Storytelling templates will make it easier for a storyteller to compose and publ
 
 ### Composer UX enhancements separate from the Templates
 - Let me more easily see all the elements I’ve added to my mapstory in composer (i.e. Table of Contents)
-- Better communicate the ability I have to customize (“mask”) the feature info pop-up and legend.
+- Let me customize ("mask") the feature-info pop-up that appears for my features. I want to be able to choose which attribute fields show up in that pop-up and mask the attribute headings.
 - Improve the StoryPin time picker, and make sure StoryPins can extend to the full time range that StoryLayers can
 - Allow me to search/find features from a layer while in a story composer session from map or table view
 - Let me copy StoryLayers to different chapters, if I want to use the same StoryLayer twice, rather than having to go back to the search modal again
