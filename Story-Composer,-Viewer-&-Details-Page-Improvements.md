@@ -22,7 +22,7 @@ Storytelling templates will make it easier for a storyteller to compose and publ
 - Allow for StoryPin content to exist off-the-map in a sidebar
 - Enable storyteller to “Freeze Frame” a layer used in a chapter. This means that on story playback, the layer will show the features from a specified moment in time for the duration of a chapter
 - Allow storyteller to customize placement of timeline. Currently the timeline has one fixed location and behavior.
-Allow users to further customize their legend. Right now the legend is purely derived from the layer data, which may not make sense in all story cases.
+- Allow users to further customize their legend. Right now the legend is purely derived from the layer data, which may not make sense in all story cases.
 - Enable automated chapter transitions (related to Museum Mode)
 
 ### Composer UX enhancements separate from the Templates
