@@ -1,8 +1,3 @@
-### StoryTools Refactor
-
-- The dev team strongly recommends jettisoning maploom and running all story composing, publishing and viewing functional off of StoryTools. This refactor can be done in conjunction with the composer redesign, as discussed below.
-- As part of this, enable download of entire story as a geopackage
-
 ### Storytelling Templates
 Storytelling templates will make it easier for a storyteller to compose and publish a mapstory that communicates what the storyteller intends to communicate.
 
@@ -47,4 +42,6 @@ Ideally, a user could “create” a playlist from their Profile or Organization
 - Generate animated thumbnails and Twitter card outputs for MapStories to enable social sharing that communicates the motion inherent in MapStories
 - Make sure basic social features (comment, message, flag, favorite) are on MapStory detail pages
 
- 
+ ### Other
+Enable download of entire story as a geopackage
+
