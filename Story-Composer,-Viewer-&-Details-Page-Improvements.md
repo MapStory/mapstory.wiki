@@ -1,7 +1,7 @@
 ### StoryTools Refactor
 
 - The dev team strongly recommends jettisoning maploom and running all story composing, publishing and viewing functional off of StoryTools. This refactor can be done in conjunction with the composer redesign, as discussed below.
-- Enable download of entire story as a geopackage
+- As part of this, enable download of entire story as a geopackage
 
 ### Storytelling Templates
 Storytelling templates will make it easier for a storyteller to compose and publish a mapstory that communicates what the storyteller intends to communicate.
