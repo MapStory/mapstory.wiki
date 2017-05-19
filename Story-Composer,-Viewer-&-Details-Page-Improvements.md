@@ -21,6 +21,8 @@ Storytelling templates will make it easier for a storyteller to compose and publ
 - Enable automated chapter transitions (related to Museum Mode)
 
 ### Composer UX enhancements separate from the Templates
+These UX enhancements to composer respond to user pain points with the existing composer:
+
 - Let me more easily see all the elements I’ve added to my mapstory in composer (i.e. Table of Contents)
 - Let me customize ("mask") the feature-info pop-up that appears for my features. I want to be able to choose which attribute fields show up in that pop-up and mask the attribute headings.
 - Improve the StoryPin time picker, and make sure StoryPins can extend to the full time range that StoryLayers can
