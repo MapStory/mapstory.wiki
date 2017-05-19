@@ -2,6 +2,7 @@
 Storytelling templates will make it easier for a storyteller to compose and publish a mapstory that communicates what the storyteller intends to communicate.
 
 **Template User Story Statements**
+
 _What kind of MapStory do you want to tell?:_
 
 - As a user I want complete control over my story. Just show me everything of what’s possible! (Current composer design)
