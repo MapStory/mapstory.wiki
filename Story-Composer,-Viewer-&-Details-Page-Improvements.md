@@ -3,42 +3,48 @@
 - The dev team strongly recommends jettisoning maploom and running all story composing, publishing and viewing functional off of StoryTools. This refactor can be done in conjunction with the composer redesign, as discussed below.
 - Enable download of entire story as a geopackage
 
-### Composer redesign
+### Storytelling Templates
+Storytelling templates will make it easier for a storyteller to compose and publish a mapstory that communicates what the storyteller intends to communicate.
 
-An improved UI for the composer will build on the basic components already in place (chapters, pins, frames, styling) and enable users to: 
- - search/find features from a layer while in a story composer session by entering keywords
- - customize how the FeatureBoxes (aka Get-Feature-Info) display information in their published story.
- - more easily see all the elements they've added to their story in composer (i.e. Table of Contents)
- - click and copy StoryLayers to different chapters, if they want to use the same StoryLayer twice, rather than having to go back to the search modal
- - have the aspect ratio / zoom level of published stories match what they set in composer
- - be able to set the playback rate that a chapter will begin playback at for the viewer.
- - pick between a set of Templates that correspond with the type of ‘story’ they have in mind.
- - add information to the Chapter Info content box that can be interactive with the map interface (i.e. charts, graphs).
- - download a story in a print format that is coherent to use as a handout (i.e. pdf).
- - show features in a clustered view if there are a high number of them, to make viewing more graceful at different zoom levels.
- - have styles recommended based on the type of layer (lines vs. polygons vs. points) they add to a story
- - be able to pick styles created for a layer by other uses
- - fully control how their legend appears on a published story
- - be able to control how their timeline appears on a published story
- - make StoryPins that are not tied to geographic locations appear in the sidebar
- - define the time range for my StoryPins by clicking on the timeline, rather than selecting in a calendar box.
- - edit styles in CSS which is directly editable, for users that are comfortable with CSS
- - use MapBox GL styles
+**Template User Story Statements**
+- As a user I want complete control over my story. Just show me everything of what’s possible! (Current composer design)
+- My story aims to show just a handful of key events. I have media and text for each of these events. Therefore, I need template options that makes it easy to create StoryPins, and let me pick nice base layers(s) as background for the StoryPins displayed (Rey’s “A” Templates).
+- My story aims to present lots of features at a single point in time. I get that MapStory is about change-over-time, but really I just need a static map. (Rey’s “B-1”)
+My story aims to present layer features as they change over time. I really don’t need all that other stuff - frames, pins, etc. (Rey’s “B-2”).
+- My storm aims to present layer features as they change over time on top of another layer that doesn’t change. For example, I want to show an explorer’s journey animate over a historic print map (Rey’s “B-3”).
+- My story is really about showing lots of features on a timeline. The map is important too, but I’m more interested in the timeline showing my events (Rey’s “C” templates).
+
+**Template Concepts that Achieve the User Statements**
+- See Rey designs.
+
+**Engineering Priorities Required by Templates (Draft)**
+- Enable StoryFrame specs (time and zoom level) to be derived from a StoryPin location.
+- Allow for StoryPin content to exist off-the-map in a sidebar
+- Enable storyteller to “Freeze Frame” a layer used in a chapter. This means that on story playback, the layer will show the features from a specified moment in time for the duration of a chapter
+- Allow storyteller to customize placement of timeline. Currently the timeline has one fixed location and behavior.
+Allow users to further customize their legend. Right now the legend is purely derived from the layer data, which may not make sense in all story cases.
+- Enable automated chapter transitions (related to Museum Mode)
+
+### Composer UX enhancements separate from the Templates
+- Let me more easily see all the elements I’ve added to my mapstory in composer (i.e. Table of Contents)
+- Better communicate the ability I have to customize (“mask”) the feature info pop-up and legend.
+- Improve the StoryPin time picker, and make sure StoryPins can extend to the full time range that StoryLayers can
+- Allow me to search/find features from a layer while in a story composer session from map or table view
+- Let me copy StoryLayers to different chapters, if I want to use the same StoryLayer twice, rather than having to go back to the search modal again
+- Allow me to select styles created by other storytellers and apply them to the same StoryLayer in their story
+- Provide advice to users on styles that work well with particular types of layers
+edit story in CSS which is directly editable, for users that are comfortable with CSS
+
+### Museum Mode + Playlists
+Museum Mode means that a mapstory can be played from start to finish - across multiple chapters if the story has multiple chapters - without any user interaction. Its ideal for a museum display setting where viewers won’t be using a mouse.
+
+A playlist is several mapstories strung together. So, in a museum display setting you could have several mapstories be playing on a continuous loop without user interaction. 
+
+Ideally, a user could “create” a playlist from their Profile or Organization Page. Creating a playlist would involve giving the playlist itself a name, and selecting the mapstories that will be part of the playlist, and saving. The playlist would then appear on the Profile or Organization Page where visitors of the Profile or Organization Page could play it themselves.
 
 ### Improvements for the MapStory Viewer & Story Details Page
-
-- Add unique presentation for single chapter MapStories (so that story summaries and chapter info are not duplicated)
-- Promote discovery by showing “similar” stories from detail pages or in search results (see [discovery](https://github.com/MapStory/mapstory/wiki/Explore-%26-Content-Discovery-Improvements#Add-%22related%22-hooks-to-MapStory-and-StoryLayer-detail-pages) for detail)
+- Promote discovery by showing “similar” stories from detail pages or in search results (see discovery for detail).
 - Generate animated thumbnails and Twitter card outputs for MapStories to enable social sharing that communicates the motion inherent in MapStories
- - Give storytellers more ability to customize the viewer page for their story. For example, they should be able to update the summary or chapter info presented right from the detail page, without having to go into Composer to do so.
-- Make sure basic social features (comment, message, flag, favorite) are on MapStory detail pages 
+- Make sure basic social features (comment, message, flag, favorite) are on MapStory detail pages
 
-### Playback Modes
-- Mode 1: Museum Mode: A story can be played from start to finish with no viewer interactivity required. All StoryPin media will play automatically, chapters will transition automatically, etc. StoryPin content can scroll in the sidebar, as well as on the map.
-- Once Museum mode is implemented, we can introduce "Playlists". Playlists are a preset sequence of stories that can be added to a user's profile or an Organization Page. Starting a playlist means that the first story in the playlist begins playing in Museum Mode and can continue playing, and transition into the next story, with out a viewer having to interact with the screen at all. The main use case of a playlist is a public display setting, where a museum is displaying content on a loop for viewers passing by.
-- Mode 2: Interactive Mode: While the storyteller can set the playback settings that the story will begin with, the viewer can click pause and interact with content in the story. A button will let a viewer "return to origin settings" of the chapter in a story and begin the chapter again with the original default playback settings in tact that the storyteller wanted. Zoom controls allow zoom setting to persist in story playback if the viewer changes the setting. In ineractive mode, show a search box for the gazetteer so place names can be searched for in the story (and lyer). Allow viewer to toggle different basemaps. Allow viewer to toggle layers and legend on/off 
-
-### Timeline Improvements
- - Research question: What is the best way to offer visualizations/styles on the timeline (as opposed to on the map)?
- - Once geologic time and gazetteer are implemented, consider how Eras can be presented on timeline rather than only true dates.
  
