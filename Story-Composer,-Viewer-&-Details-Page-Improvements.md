@@ -43,7 +43,7 @@ A playlist is several mapstories strung together. So, in a museum display settin
 Ideally, a user could “create” a playlist from their Profile or Organization Page. Creating a playlist would involve giving the playlist itself a name, and selecting the mapstories that will be part of the playlist, and saving. The playlist would then appear on the Profile or Organization Page where visitors of the Profile or Organization Page could play it themselves.
 
 ### Improvements for the MapStory Viewer & Story Details Page
-- Promote discovery by showing “similar” stories from detail pages or in search results (see discovery for detail).
+- Promote discovery by showing “similar” stories from detail pages or in search results (see [Discovery section](https://github.com/MapStory/mapstory/wiki/Story-Composer%2C-Viewer-%26-Details-Page-Improvements) for detail).
 - Generate animated thumbnails and Twitter card outputs for MapStories to enable social sharing that communicates the motion inherent in MapStories
 - Make sure basic social features (comment, message, flag, favorite) are on MapStory detail pages
 
