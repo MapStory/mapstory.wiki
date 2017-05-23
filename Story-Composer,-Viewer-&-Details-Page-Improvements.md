@@ -28,6 +28,7 @@ _What kind of MapStory do you want to tell?:_
 ### Composer UX enhancements separate from the Templates
 These UX enhancements to composer respond to user pain points with the existing composer:
 
+- Let me see a full preview of my MapStory before I publish
 - Let me more easily see all the elements I’ve added to my mapstory in composer (i.e. Table of Contents)
 - Improve the StoryPin time picker, and make sure StoryPins can extend to the full time range that StoryLayers can
 - Allow me to search/find features from a layer while in a story composer session from map or table view
