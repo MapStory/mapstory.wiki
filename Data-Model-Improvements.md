@@ -6,7 +6,7 @@ A gazetteer will enable linked data mappings on features across layers. Right no
 - Add "Did you know?" hooks to FeatureBoxes that appear on StoryLayers and MapStories (in edit, composer and viewer modes) 
 - Add Open Linked Data API information to search indexes so that a search for a “place” generates results showing, for example, all the StoryLayers and StoryScapes that reference that “place”
 - Enable "zoom to place" search in mapstories (that aren't in Museum Mode)
-- Add preset schema support to importer, so that if a user has a "place name" in their import, they are coached to present that place name in accordance with a format supported in the gazetteer
+- Add pre-set schema support to importer, so that if a user has a "place name" in their import, they are coached to present that place name in accordance with a format supported in the gazetteer
 - Add "eras" support for time
 
 ### Importer Improvements
