@@ -50,5 +50,6 @@ Ideally, a user could “create” a playlist from their Profile or Organization
 - Make sure basic social features (comment, message, flag, favorite) are on MapStory detail pages
 
  ### Other
-Enable download of entire story as a geopackage
+- Revamp saving model for mapstories on a "draft", "staged changes" and "published" model.
+- Enable download of entire story as a geopackage
 
