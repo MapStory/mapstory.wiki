@@ -15,9 +15,8 @@
   - Long term, splitting up all of the components into separate containers will ease horizontal scaling
 
 ### Data Migration Completion
-- Brief product owners on performance implications of having legacy data and stories on mapstory.org to enable decision making
-- Complete basic triage using list of priority "power user" accounts: 1) fix what we can fix 2) Delete what never worked 3) Give work back to users that they can do
-- Ensure only working layers and stories are published
+- Migrate all legacy user accounts from old mapstory.org site to new mapstory.org site
+- Migrate all legacy layers that were not broken, test or incompatable to new data structure to new mapstory.org site
 
 ### Github Management
 - Create a process and roles/responsibilities for systematically addressing user identified bugs in Github so that bugs are regularly addressed but don't derail new development efforts. Define a system of classifying bug severity to help the team better prioritize and address bugs.
