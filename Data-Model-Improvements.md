@@ -1,6 +1,8 @@
 A key part of building on MapStory's initial foundation is to hone in on our fundamental data model across the platform. This includes:
 
 ### Gazetteer
+
+A gazetteer will enable linked data mappings on features across layers. Right now layers are "islands" with no linking of features across one another. Features that a gazetteer implementation will include:
 - Add "Did you know?" hooks to FeatureBoxes that appear on StoryLayers and MapStories (in edit, composer and viewer modes) 
 - Add Open Linked Data API information to search indexes so that a search for a “place” generates results showing, for example, all the StoryLayers and StoryScapes that reference that “place”
 - Enable "zoom to place" search on the map canvas everywhere but a museum-mode mapstory
