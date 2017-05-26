@@ -1,4 +1,4 @@
-MapStory is much more than an app for making MapStories. As an "open data community" we encourage sustained participation in the curation of data that is available for mapstorytelling.
+MapStory is much more than an app for making MapStories. As a community we encourage sustained participation in the curation of data that is available for mapstorytelling.
 
 ### Community Initiatives & Projects
 
