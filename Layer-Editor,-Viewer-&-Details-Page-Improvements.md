@@ -13,7 +13,6 @@ The current layer editor uses the MapLoom interface and lets a user do simple ad
 
 ### Improvements for the Layer Viewer & Layer Details Page
 - Promote discovery by showing “similar” layers from detail page or in search results (See explore)
-- Enable thumbnails to appear as animated GIFS so that change in the data is apparent in explore and social media sharing.
 - When gazetteer work is done, FeatureBoxes should also include “did you know” info
 - Show the frequency and density of edits on a layer (like the Github heatmap and sparklines on repos and user profiles) on the viewer page, and provide similar summary information on the Layer card.
 - Implement a Leaderboard on the layer detail page to clearly show which users have contributed the most edits to a layer
