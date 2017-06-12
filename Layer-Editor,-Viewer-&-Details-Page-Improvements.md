@@ -10,8 +10,8 @@ The current layer editor uses the MapLoom interface and lets a user do simple ad
 - Users should be able to pick and choose a style (i.e. lens) they want to view data in during an editing session. This will require creating some kind of style creator in the editor as well. So an editor could generate a style, save it and share it for others to apply to the layer when they are viewing or editing a layer.
 - Users should be able to search/find features while in a edit session by entering keywords
 
+### Layer Viewer & Detail Page Improvements
 
-### Improvements for the Layer Viewer & Layer Details Page
 - Promote discovery by showing “similar” layers from detail page or in search results (See explore)
 - When gazetteer work is done, FeatureBoxes should also include “did you know” info
 - Show the frequency and density of edits on a layer (like the Github heatmap and sparklines on repos and user profiles) on the viewer page, and provide similar summary information on the Layer card.
@@ -20,6 +20,7 @@ The current layer editor uses the MapLoom interface and lets a user do simple ad
 - Let a viewer select the style or "lens" they want to view the layer data in.
 
 ### Improvements that require new GeoGig features
+
 - Visually differentiate between features that have had many edits, and those that only one user has added (communicating "confidence")
 - Allow users to add notes about their edits. For example, an editor may want to note that evidence they have to support an edit, or uncertainty that they have despite making an edit.
 - Make sure administrators can turn on and off community editing powers on a StoryLayer
