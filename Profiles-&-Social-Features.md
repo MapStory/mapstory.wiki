@@ -1,4 +1,4 @@
-### Profile improvements
+### Individual Profiles
 - Improve profile UX based on Glynnis design
 - Improve notifications based on user research
 - Improve activity feed based on user research
@@ -40,7 +40,7 @@ The Journal is designed as a place for all registered users to author posts that
  - Let reader target posts by clicking on tags and filtering content
  - Let reader target posts by toggling between "most recent" or "most read"
 
-### Improve Notifications
+### Notifications
 - Let user control whether they are notified by email, or via my personal profile, about certain actions that occur on MapStory.org
 - review and update notification options currently allowed for in GeoNode
 - Create a notification summary space on the profile so the user can see notifications there as well as receiving email
