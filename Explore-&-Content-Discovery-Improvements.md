@@ -4,7 +4,7 @@
 - Allow users to search StoryLayers by geographic areas, perhaps by drawing a bounding box on a map interface and showing layers with a bounding box that falls inside those bounds.
 - A big leap forward for MapStory search would also be the ability to search at a feature level, rather than just layers and stories. The advent of [the Gazetteer](https://github.com/MapStory/mapstory/wiki/Data-Model-Improvements#gazetteer) will generate linkages between individual features, also opening up possibilities for feature-level search.
 
-### Add more search refinements
+### Add UX to search to show editing status of StoryLayers
 - Let user filter for layers that are editable versus non-editable 
 - Provide visual treatments on layer cards to indicate editing permissions (editable or non editable)
 - Provide sorting treatments so users can sort by layers with most edits
