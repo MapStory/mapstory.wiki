@@ -33,7 +33,14 @@ Organization Profiles will be like the MapStory equivalent of a Facebook Busines
 - A user should be able to be given "admin rights" over an Organization Profile. This empowers them to edit the Organization Page profile and add storytellers to the profile. Similar function to a Facebook organization page.
 - The Org profile design should feel like a "home page for an organization". We should consider a nice carousel for layers and stories the Org wants to feature.
 - Admins can add storytellers to the profile
-- Admin can "mask" their actions so they appear to be done by the Organization. IE. Organization "uploaded", Organization "composed", Organization "favorited"
+- Admin should be able to swtich between acting as a regular user and acting as an organization. I.e.
+  - Adding content to the "Featured Content" area (other users' StoryLayers and MapStories)
+  - Importing layers as an organization
+  - Uploading icons as an organization
+  - Creating MapStories as an organization
+  - Publishing, editing, and saving drafts of journal entries as an organization
+  - Removing or deleting/undoing any of the above
+- Organization Page should have an avatar that Admin can customize
 - Organization Page should have a place to put "about" information about the Organization
 - Organization Page should provide a place to link to social media accounts and other "links"
 - Organization Page should have an activity feed
