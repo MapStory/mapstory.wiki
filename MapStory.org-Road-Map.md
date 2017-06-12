@@ -24,8 +24,8 @@ This road map presents the full scope of work for releases after the 0.1.0 relea
  - [Add "related" hooks to MapStory and StoryLayer detail pages](https://github.com/MapStory/mapstory/wiki/Explore-%26-Content-Discovery-Improvements#Add-"related"-hooks-to-MapStory-and-StoryLayer-detail-pages)
 1. [[Profiles & Social Features]]
  - [Individual Profiles](https://github.com/MapStory/mapstory/wiki/Profiles-%26-Social-Features#individual-profiles)
- - [Organization Profiles](https://github.com/MapStory/mapstory/wiki/Explore-%26-Content-Discovery-Improvements#organization-profiles)
- - [Community Initiatives](https://github.com/MapStory/mapstory/wiki/Open-Data-Community#community-initiatives)
+ - [Organization Profiles](https://github.com/MapStory/mapstory/wiki/Profiles-%26-Social-Features#organization-profiles)
+ - [Community Journal](https://github.com/MapStory/mapstory/wiki/Open-Data-Community#community-initiatives)
  - [Improve Notifications](https://github.com/MapStory/mapstory/wiki/Open-Data-Community#improve-notifications)
  - [Community Improvements to Layer Detail pages](https://github.com/MapStory/mapstory/wiki/Open-Data-Community#community-improvements-to-layer-detail-pages)
  - [Peer Review Tools](https://github.com/MapStory/mapstory/wiki/Open-Data-Community#peer-review-tools)
