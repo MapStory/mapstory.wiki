@@ -27,8 +27,7 @@ This road map presents the full scope of work for releases after the 0.1.0 relea
  - [Organization Profiles](https://github.com/MapStory/mapstory/wiki/Profiles-%26-Social-Features#organization-profiles)
  - [Community Blog](https://github.com/MapStory/mapstory/wiki/Profiles-&-Social-Features#community-blog)
  - [Notifications](https://github.com/MapStory/mapstory/wiki/Profiles-%26-Social-Features#notifications)
- - [Community Improvements to Layer Detail pages](https://github.com/MapStory/mapstory/wiki/Open-Data-Community#community-improvements-to-layer-detail-pages)
- - [Peer Review Tools](https://github.com/MapStory/mapstory/wiki/Open-Data-Community#peer-review-tools)
+ - [Peer Review Tools](https://github.com/MapStory/mapstory/wiki/Profiles-%26-Social-Features#peer-review-tools)
 1. [[Next Plateau]]
  - [3D MapStories](https://github.com/MapStory/mapstory/wiki/Next-Plateau#3d-mapstories)
  - [Crowdsourced Translation](https://github.com/MapStory/mapstory/wiki/Next-Plateau#crowdsourced-translation)
