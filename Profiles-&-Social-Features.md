@@ -49,7 +49,7 @@ The Journal is designed as a place for all registered users to author posts that
 
 ### Peer Review tools
 - Add existing peer review tools to MapStory detail page:
- - Rate story
- - Flag story
- - Comment on story
- - Send message to story author
+  - Rate story
+  - Flag story
+  - Comment on story
+  - Send message to story author
