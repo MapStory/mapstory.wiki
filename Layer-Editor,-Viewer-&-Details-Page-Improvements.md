@@ -20,7 +20,6 @@ The current layer editor uses the MapLoom interface and lets a user do simple ad
 - Let a viewer select the style or "lens" they want to view the layer data in.
 
 ### Improvements that require new GeoGig features
-- Is Geogig designed for scale? MapStory expects thousands of layers to be edited by thousands of users. We need to be sure the Geogig team is planning for this
 - Visually differentiate between features that have had many edits, and those that only one user has added (communicating "confidence")
 - Allow users to add notes about their edits. For example, an editor may want to note that evidence they have to support an edit, or uncertainty that they have despite making an edit.
 - Make sure administrators can turn on and off community editing powers on a StoryLayer
