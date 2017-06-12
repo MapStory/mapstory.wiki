@@ -18,21 +18,8 @@ A gazetteer will enable linked data mappings on features across layers. Right no
 - Add pre-set schema support to importer, so that if a user has a "place name" in their import, they are coached to present that place name in accordance with a format supported in the gazetteer
 - Add "eras" support for time
 
-### Importer Improvements
-- Connect importer to remote data streams like WMS, GeoRSS, KML, etc. and allow syncing to keep them up to date.  - 
-- Support/enable Initiatives' schemas and encourage users to support Initiatives' efforts/themes (see [Features to enhance Initiatives](https://github.com/MapStory/mapstory/wiki/Data-Model-Improvements#features-to-enhance-initiatives))
-- Support Raster data upload (images, old print maps, etc)
-- Allow KML upload
-- Provide Common Reference Data (like states or countries)
-- Allow uploads of styles and statistics that can join to common geometries
-- Support all common projections
-
-### Features to enhance Initiatives
-Community Initiatives help a community of users crowd-edit data around a defined schema that one or multiple layers abide by. In 2017 we need to make it easier and more common for users to strengthen existing schemas rather than creating new ones that are similar to what exists. This includes:
-- Enable Community Initiative Leads to define pre-set Schemas for data imported or appended to initiative StoryLayers
-- On import, show users which initiatives their layer could be a part of, and provide intelligent suggestions of what changes they could make to their layer's schema
-
 ### Robust Support for Geologic Time
+
 - Support data imports with time information extending to 4.5 billion years BCE 
  - 4.5 billion years exceeds carbon dating technology, but as an iterative step we could create themes for dealing with time, for example: volcanic events, elevation change models, paleomagnetic change, carbon dating data
  - This might help us know better what kind of data we want to support. For example: US geological society data structure for fossil data that might give us a way to show those date formats on a timeline without having to create a computer science model from scratch (we’d have to invent our own time structure because these aren’t epochs)
@@ -41,3 +28,10 @@ Community Initiatives help a community of users crowd-edit data around a defined
 - First effort: use ASU students to develop test data with plate tectonics as a sample we can work from
 - Gazetteer questions around eras for research
 
+### Other Importer Improvements
+
+- Connect importer to remote data streams and allow syncing to keep them up to date.
+- Allow KML upload
+- Provide Common Reference Data (like states or countries)
+- Allow uploads of styles and statistics that can join to common geometries
+- Support all common projections or provide a method for converting to projections we support automatically.
