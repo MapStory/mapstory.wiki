@@ -18,7 +18,7 @@ This road map presents the full scope of work for releases after the 0.1.0 relea
  - [Raster Support](https://github.com/MapStory/mapstory/wiki/Data-Import-%26-Management-Improvements#raster-support)
  - [Gazetteer](https://github.com/MapStory/mapstory/wiki/Data-Import-%26-Management-Improvements#gazetteer)
  - [Managing Time Information](https://github.com/MapStory/mapstory/wiki/Data-Import-%26-Management-Improvements#managing-time-information)
- - [other Importer Improvements](https://github.com/MapStory/mapstory/wiki/Data-Import-%26-Management-Improvements#other-importer-improvements)
+ - [Other Importer Improvements](https://github.com/MapStory/mapstory/wiki/Data-Import-%26-Management-Improvements#other-importer-improvements)
 1. [[Explore & Content Discovery Improvements]]
  - [Add Geospatial and Temporal Search to Aid in Discovery](https://github.com/MapStory/mapstory/wiki/Explore-%26-Content-Discovery-Improvements#add-geospatial-and-temporal-search-to-aid-in-discovery)
  - [Add "related" hooks to MapStory and StoryLayer detail pages](https://github.com/MapStory/mapstory/wiki/Explore-%26-Content-Discovery-Improvements#Add-"related"-hooks-to-MapStory-and-StoryLayer-detail-pages)
