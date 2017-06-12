@@ -31,6 +31,10 @@ Organization Profiles will be like the MapStory equivalent of a Facebook Busines
 - The organization profile should be at a simple URL, like www.mapstory.org/OrgName
 - A user should be able to be given "admin rights" over an Organization Profile. This empowers them to edit the Organization Page profile and add storytellers to the profile. Similar function to a Facebook organization page.
 - The Org profile design should feel like a "home page for an organization". We should consider a nice carousel for layers and stories the Org wants to feature.
-- Admins can add storytellers to the profile (like github orgs)
+- Admins can add storytellers to the profile
+- Admin can "mask" their actions so they appear to be done by the Organization. IE. Organization "uploaded", Organization "composed", Organization "favorited"
+- Organization Page should provide a place to link to social media accounts and other "links"
+- Organization Page should have an activity feed
+- Organization Page should show icons uploaded and tied to the organization account.
 - Org Pages should be discoverable in general Search
 - Stretch goal: Provide organization profile owners with an "analytics digest" that can be shared with Org Page administrators. The analytics would provide intel on use of layers by users across the site, edit history, stories published, data downloads, and other items of interest to Org Page administrators as we learn needs over time. This is an "Org Page" specific set of notifications.
