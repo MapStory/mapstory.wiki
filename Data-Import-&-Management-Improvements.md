@@ -1,4 +1,13 @@
-A key part of building on MapStory's initial foundation is to hone in on our fundamental data model across the platform. This includes:
+We will build upon the basic CSV and SHP import support we currently have in the following ways:
+
+### Raster Support
+
+- Test and document support for geotiff individual files and zipped sequences.
+- Relaunch and support warper.mapstory.org to allow users to upload unscanned maps and warp them to be georeferenced
+- Establish seamless sync between warper.mapstory.org and MapStory Importer so that georeferenced images don't have to be downloaded from warper and re-uploaded to mapstory but instead can be added to mapstory in a single process.
+- Integrate logins across mapstory.org, warper, and other tools
+- Rasters cannot be version edited
+- Rasters are more like another form of basement. When added to composer, there should be an option to "view for duration of chapter" or "view for a specific length of time (start to end).
 
 ### Gazetteer
 
@@ -32,7 +41,3 @@ Community Initiatives help a community of users crowd-edit data around a defined
 - First effort: use ASU students to develop test data with plate tectonics as a sample we can work from
 - Gazetteer questions around eras for research
 
-### Warper Integration
-- Relaunch and support warper.mapstory.org to allow users to upload unscanned maps and warp them to be georeferenced
-- Establish seamless sync between warper.mapstory.org and MapStory Importer so that georeferenced images don't have to be downloaded from warper and re-uploaded to mapstory but instead can be added to mapstory in a single process.
-- Integrate logins across mapstory.org, warper, and other tools
