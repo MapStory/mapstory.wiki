@@ -28,8 +28,8 @@ Organization Profiles will be like the MapStory equivalent of a Facebook Busines
 - Org Pages should be discoverable in general Search
 - Stretch goal: Provide organization profile owners with an "analytics digest" that can be shared with Org Page administrators. The analytics would provide intel on use of layers by users across the site, edit history, stories published, data downloads, and other items of interest to Org Page administrators as we learn needs over time. This is an "Org Page" specific set of notifications.
 
-### Community Journal
-The Journal is designed as a place for all registered users to author posts that can be shared with the community. 
+### Community Blog
+The community blog is designed as a place for all registered users to author posts that can be shared with the community. 
 
  - Add WYSIWYG editor (bold, italics, underline, headers, ordered and unordered bulleted lists, blockquotes, hyperlinks)
  - Add basic filters for finding posts like “most recent” vs. “most read”
