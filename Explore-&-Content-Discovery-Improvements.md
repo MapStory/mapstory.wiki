@@ -29,6 +29,7 @@
 Organization Profiles will be like the MapStory equivalent of a Facebook Business page
 - Org Profiles would display all of an organization's layers, all their researchers’ stories, and would serve as a good outreach mechanism to disseminate their research and show their progress and effort
 - The organization profile should be at a simple URL, like www.mapstory.org/OrgName
+- Organization Page can be created by using a subscription/payment page directly on MapStory
 - A user should be able to be given "admin rights" over an Organization Profile. This empowers them to edit the Organization Page profile and add storytellers to the profile. Similar function to a Facebook organization page.
 - The Org profile design should feel like a "home page for an organization". We should consider a nice carousel for layers and stories the Org wants to feature.
 - Admins can add storytellers to the profile
