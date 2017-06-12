@@ -34,6 +34,7 @@ Organization Profiles will be like the MapStory equivalent of a Facebook Busines
 - The Org profile design should feel like a "home page for an organization". We should consider a nice carousel for layers and stories the Org wants to feature.
 - Admins can add storytellers to the profile
 - Admin can "mask" their actions so they appear to be done by the Organization. IE. Organization "uploaded", Organization "composed", Organization "favorited"
+- Organization Page should have a place to put "about" information about the Organization
 - Organization Page should provide a place to link to social media accounts and other "links"
 - Organization Page should have an activity feed
 - Organization Page should show icons uploaded and tied to the organization account.
