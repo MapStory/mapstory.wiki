@@ -27,7 +27,7 @@
 * [[Layer Editor, Viewer & Details Page Improvements]]
 * [[Data Model Improvements]]
 * [[Explore & Content Discovery Improvements]]
-* [[Community & Identity]]
+* [[Profiles & Social Features]]
 * [[Next Plateau]]
 
 **[[MapStory.org Beta Baseline]]**
