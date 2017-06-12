@@ -18,15 +18,19 @@ A gazetteer will enable linked data mappings on features across layers. Right no
 - Add pre-set schema support to importer, so that if a user has a "place name" in their import, they are coached to present that place name in accordance with a format supported in the gazetteer
 - Add "eras" support for time
 
-### Robust Support for Geologic Time
+### Managing Time Information
 
+- Allow users to upload layers without time information to start with
+  - For Vector layers, automatically give all features the same date (i.e. date uploaded)
+  - For Raster layers, the time information should be provided in the metadata for the layer.
+- Make sure time is displayed without added levels of granularity on playback. I.E. don't add days, hours, minutes if the data doesn't have that information.
 - Support data imports with time information extending to 4.5 billion years BCE 
- - 4.5 billion years exceeds carbon dating technology, but as an iterative step we could create themes for dealing with time, for example: volcanic events, elevation change models, paleomagnetic change, carbon dating data
- - This might help us know better what kind of data we want to support. For example: US geological society data structure for fossil data that might give us a way to show those date formats on a timeline without having to create a computer science model from scratch (we’d have to invent our own time structure because these aren’t epochs)
- - The Holocene Era is attainable, the most recent era prior to human history. It's not 4.5 billion years of support, but with an iterative approach we could add new eras one at a time, starting with most recent first. Starting with the Holocene Era would handles all of carbon dating time.
-- Would these timelines be incorporated into the current timelines, or would we use a completely different timeline model that can’t be mixed with modern day time supported by the standard date time model?
-- First effort: use ASU students to develop test data with plate tectonics as a sample we can work from
-- Gazetteer questions around eras for research
+  - 4.5 billion years exceeds carbon dating technology, but as an iterative step we could create themes for dealing with time, for example: volcanic events, elevation change models, paleomagnetic change, carbon dating data
+  - This might help us know better what kind of data we want to support. For example: US geological society data structure for fossil data that might give us a way to show those date formats on a timeline without having to create a computer science model from scratch (we’d have to invent our own time structure because these aren’t epochs)
+  - The Holocene Era is attainable, the most recent era prior to human history. It's not 4.5 billion years of support, but with an iterative approach we could add new eras one at a time, starting with most recent first. Starting with the Holocene Era would handles all of carbon dating time.
+  - Would these timelines be incorporated into the current timelines, or would we use a completely different timeline model that can’t be mixed with modern day time supported by the standard date time model?
+  - First effort: use ASU students to develop test data with plate tectonics as a sample we can work from
+  - Gazetteer questions around eras for research
 
 ### Other Importer Improvements
 
