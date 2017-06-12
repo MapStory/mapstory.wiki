@@ -25,7 +25,7 @@
 * [[Quality Assurance]]
 * [[Story Composer, Viewer & Details Page Improvements]]
 * [[Layer Editor, Viewer & Details Page Improvements]]
-* [[Data Model Improvements]]
+* [[Data Import & Management Improvements]]
 * [[Explore & Content Discovery Improvements]]
 * [[Profiles & Social Features]]
 * [[Next Plateau]]
