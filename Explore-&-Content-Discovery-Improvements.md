@@ -19,11 +19,10 @@
 
 
 ### Profile improvements
-- Improve profile to help users think of it as a portfolio for showcasing their work, separately from a dashboard for staying current with new things on MapStory
- - Improve notifications based on user research
- - Improve activity feed based on user research
- - Let users control what’s public vs. private
- - Let users control the order and display of their StoryLayers and MapStories on their profile
+- Improve profile UX based on Glynnis design
+- Improve notifications based on user research
+- Improve activity feed based on user research
+- Let users control the order and display of their StoryLayers and MapStories on their profile
 
 ### Organization Profiles
 Organization Profiles will be like the MapStory equivalent of a Facebook Business page
