@@ -8,6 +8,8 @@
 - Get back up to core GeoNode
 - Get back up to latest on OS-Geo Importer
 - Fix build process to work better with OS-Geo Importer
+- Get up to latest Geogig release (1.1)
+- Get up to appropriate Geoserver version
 - Transition to Docker based deployments
   - This will make testing various deployment scenarios easier (e.g. exact clone of Production)
   - GeoNode and other dependencies are starting to use Docker, so it'll be easier if we follow
