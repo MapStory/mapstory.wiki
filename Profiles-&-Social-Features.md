@@ -48,4 +48,8 @@ The Journal is designed as a place for all registered users to author posts that
 - Make it easy for users to follow activity on issues they care about ("Watch this StoryLayer")
 
 ### Peer Review tools
-- Needs more definition and requirements, good opportunity for heuristic evaluation and user research
+- Add existing peer review tools to MapStory detail page:
+ - Rate story
+ - Flag story
+ - Comment on story
+ - Send message to story author
