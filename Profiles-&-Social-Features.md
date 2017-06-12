@@ -1,15 +1,32 @@
-MapStory is much more than an app for making MapStories. As a community we encourage sustained participation in the curation of data that is available for mapstorytelling.
+### Profile improvements
+- Improve profile UX based on Glynnis design
+- Improve notifications based on user research
+- Improve activity feed based on user research
+- Let users control the order and display of their StoryLayers and MapStories on their profile
+- Let me see my notifications in a profile section, as well as just by email.
 
-### Community Initiatives & Projects
-
-Community Initiatives are a tool to promote community building and contributions to MapStory. An Initiative has a set landing page at a simple URL, such as mapstory.org/initiative/americanpolitics. The page can be created by a user in a similar workflow to a creating a normal individual profile, but has to be "approved" by an administrator before going live.
-
-- Functionally, Initiative Pages serve as sort of a "rich" version of a custom explore page. Their function is to show all the layers and stories that are "part" of the initiative, while also providing some additional community-building tools to promote contributions within the initiative contenxt.
-
-- Initiatives have "leads"...owners of the Initiative Page that can customize how they look.
-- Initiatives have "Leaderboards"...listing of the top users that have contributed layers, edits or stories within the initiative
-- Initiatives have "stats"...summary statistics. More research TBD. I.E. "total number of edits to the initiative.
-- Initiatives have "projects"...projects are a sub-topic within the larger initiative. For example, the "American Politics" initiative may have projects for Political Parties, Gerrymandering, Presidential Elections, etc. Projects could simply be a visual grouping of StoryLayers and MapStories that have a _tag_ for the project. I.E. everything tagged with _gerrymandering_ could show up under the Gerrymandering project section on the Initiative Page.
+### Organization Profiles
+Organization Profiles will be like the MapStory equivalent of a Facebook Business page
+- Org Profiles would display all of an organization's layers, all their researchers’ stories, and would serve as a good outreach mechanism to disseminate their research and show their progress and effort
+- The organization profile should be at a simple URL, like www.mapstory.org/OrgName
+- Organization Page can be created by using a subscription/payment page directly on MapStory
+- A user should be able to be given "admin rights" over an Organization Profile. This empowers them to edit the Organization Page profile and add storytellers to the profile. Similar function to a Facebook organization page.
+- The Org profile design should feel like a "home page for an organization". We should consider a nice carousel for layers and stories the Org wants to feature.
+- Admins can add storytellers to the profile
+- Admin should be able to swtich between acting as a regular user and acting as an organization. I.e.
+  - Adding content to the "Featured Content" area (other users' StoryLayers and MapStories)
+  - Importing layers as an organization
+  - Uploading icons as an organization
+  - Creating MapStories as an organization
+  - Publishing, editing, and saving drafts of journal entries as an organization
+  - Removing or deleting/undoing any of the above
+- Organization Page should have an avatar that Admin can customize
+- Organization Page should have a place to put "about" information about the Organization
+- Organization Page should provide a place to link to social media accounts and other "links"
+- Organization Page should have an activity feed
+- Organization Page should show icons uploaded and tied to the organization account.
+- Org Pages should be discoverable in general Search
+- Stretch goal: Provide organization profile owners with an "analytics digest" that can be shared with Org Page administrators. The analytics would provide intel on use of layers by users across the site, edit history, stories published, data downloads, and other items of interest to Org Page administrators as we learn needs over time. This is an "Org Page" specific set of notifications.
 
 ### Community Journal
 The Journal is designed as a place for all registered users to author posts that can be shared with the community. 
@@ -32,5 +49,3 @@ The Journal is designed as a place for all registered users to author posts that
 
 ### Peer Review tools
 - Needs more definition and requirements, good opportunity for heuristic evaluation and user research
-- Star rating and flagging layers for inaccuracy, violation of terms, or being broken currently exist
-  - What other peer review tools might help users understand completeness/accuracy of a layer?
