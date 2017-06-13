@@ -10,7 +10,7 @@ As a user, I want to improve knowledge I see representing places, time periods o
 
 **User Story 3:**
 
-As a user, I want to provide more nuance to knowledge others have shared about what has happened where and when in the world. My goal is to explain to you who or how things happened, and to do that I need to add qualitative reflection to the quantitative data.
+As a user, I want to provide more nuance to knowledge others have shared about what has happened where and when in the world. My goal is to explain to you why or how things happened, and to do that I need to add qualitative reflection to the quantitative data.
 
 **User Story 4:**
 
