@@ -15,6 +15,7 @@ This road map presents the full scope of work for releases after the 0.1.0 relea
  - [Layer Viewer & Layer Details Page Improvements](https://github.com/MapStory/mapstory/wiki/Layer-Editor%2C-Viewer-%26-Details-Page-Improvements#layer-viewer--detail-page-improvements)
  - [Improvements That Require New GeoGig Features](https://github.com/MapStory/mapstory/wiki/Layer-Editor%2C-Viewer-%26-Details-Page-Improvements#improvements-that-require-new-geogig-features)
 1. [[Data Import & Management Improvements]]
+ - [Layer Editing Rules](https://github.com/MapStory/mapstory/wiki/Data-Import-&-Management-Improvements#layer-editing-rules)
  - [Raster Support](https://github.com/MapStory/mapstory/wiki/Data-Import-%26-Management-Improvements#raster-support)
  - [Gazetteer](https://github.com/MapStory/mapstory/wiki/Data-Import-%26-Management-Improvements#gazetteer)
  - [Managing Time Information](https://github.com/MapStory/mapstory/wiki/Data-Import-%26-Management-Improvements#managing-time-information)
