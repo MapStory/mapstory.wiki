@@ -1,32 +1,56 @@
 ### Individual Profiles
 - Improve profile UX based on Glynnis design
-- Improve notifications based on user research
 - Improve activity feed based on user research
 - Let users control the order and display of their StoryLayers and MapStories on their profile
 - Let me see my notifications in a profile section, as well as just by email.
 
 ### Organization Profiles
-Organization Profiles will be like the MapStory equivalent of a Facebook Business page
-- Org Profiles would display all of an organization's layers, all their researchers’ stories, and would serve as a good outreach mechanism to disseminate their research and show their progress and effort
-- The organization profile should be at a simple URL, like www.mapstory.org/OrgName
-- Organization Page can be created by using a subscription/payment page directly on MapStory
-- A user should be able to be given "admin rights" over an Organization Profile. This empowers them to edit the Organization Page profile and add storytellers to the profile. Similar function to a Facebook organization page.
-- The Org profile design should feel like a "home page for an organization". We should consider a nice carousel for layers and stories the Org wants to feature.
-- Admins can add storytellers to the profile
-- Admin should be able to swtich between acting as a regular user and acting as an organization. I.e.
-  - Adding content to the "Featured Content" area (other users' StoryLayers and MapStories)
-  - Importing layers as an organization
-  - Uploading icons as an organization
-  - Creating MapStories as an organization
-  - Publishing, editing, and saving drafts of journal entries as an organization
-  - Removing or deleting/undoing any of the above
-- Organization Page should have an avatar that Admin can customize
-- Organization Page should have a place to put "about" information about the Organization
-- Organization Page should provide a place to link to social media accounts and other "links"
-- Organization Page should have an activity feed
-- Organization Page should show icons uploaded and tied to the organization account.
-- Org Pages should be discoverable in general Search
-- Stretch goal: Provide organization profile owners with an "analytics digest" that can be shared with Org Page administrators. The analytics would provide intel on use of layers by users across the site, edit history, stories published, data downloads, and other items of interest to Org Page administrators as we learn needs over time. This is an "Org Page" specific set of notifications.
+
+For Organization Pages, the goal is to promote participation by organizations who are thinking in terms of curating an organization page over the long term, not as a short term project management tool. Users that simply want to pool content under an Organization heading can use Tags for that.
+ 
+The basic pitch to an Organization is that registering an Organization Page provides:
+ 
+  - a public presence at a secured URL that is easy to find and share
+  - an opportunity to present content not as a real name, but as an Org name. MapStory has a real names policy, but understands that oftentimes organizations prefer to present content under the header of their org not an individual. 
+  - Ability for users to search for the Organization in the Explore
+  - a way to group all members of the Org in a common space
+  - analytics and notifications (down the line)
+ 
+MapStory administrators will work to make sure Organization URLs are only given to those Organizations registered with that name. For example, I can’t secure mapstory.org/organization/worldbank just because I requested it first. To enable this, there should be a manual activation of an organization page once the requesting org has submitted payment information.
+ 
+Since the goal is primarily to provide Organizations with a public channel, and not to provide them access to lots of proprietary software, the price point will be low. Organizations are in the habit of subscribing to Social Media like Instagram, Facebook and Twitter for no cost. In our marketing, we can emphasize that subscribing to an Organization page is part of what sustains MapStory and ensures that content on MapStory is not subject to commercial influence.
+ 
+As a starting frame, we recommend 3 pricing points:
+ 
+  - Nonprofit/educational
+  - Small business (under 10 employees)
+  - Corporate
+ 
+If a nonprofit/educational or small business org page were to exceed a certain threshold of data added to it, we would automatically move them into the Corporate pay level.
+ 
+We want to encourage Organization Pages that are long-standing, rather than lots of quick pop-up and take-down pages created for time-bounded projects. Again, for this users could just create a Tag to group content. Thus, the payment model would encourage long-term commitment. For example we could:
+ 
+Organization Page requirements:
+  - Org Profiles would display all of an organization's layers, all their researchers’ stories, and would serve as a good outreach mechanism to disseminate their research and show their progress and effort
+  - The organization profile should be at a simple URL, like www.mapstory.org/OrgName
+  - Organization Page can be created by using a subscription/payment page directly on MapStory
+  - A user should be able to be given "admin rights" over an Organization Profile. This empowers them to edit the Organization Page profile and add storytellers to the profile. Similar function to a Facebook organization page.
+  - The Org profile design should feel like a "home page for an organization". We should consider a nice carousel for layers and stories the Org wants to feature.
+  - Admins can add storytellers to the profile
+  - Admin should be able to swtich between acting as a regular user and acting as an organization. I.e.
+    - Adding content to the "Featured Content" area (other users' StoryLayers and MapStories)
+    - Importing layers as an organization
+    - Uploading icons as an organization
+    - Creating MapStories as an organization
+    - Publishing, editing, and saving drafts of journal entries as an organization
+    - Removing or deleting/undoing any of the above
+  - Organization Page should have an avatar that Admin can customize
+  - Organization Page should have a place to put "about" information about the Organization
+  - Organization Page should provide a place to link to social media accounts and other "links"
+  - Organization Page should have an activity feed
+  - Organization Page should show icons uploaded and tied to the organization account.
+  - Org Pages should be discoverable in general Search
+  - Stretch goal: Provide organization profile owners with an "analytics digest" that can be shared with Org Page administrators. The analytics would provide intel on use of layers by users across the site, edit history, stories published, data downloads, and other items of interest to Org Page administrators as we learn needs over time. This is an "Org Page" specific set of notifications.
 
 ### Community Blog
 The community blog is designed as a place for all registered users to author posts that can be shared with the community. 
