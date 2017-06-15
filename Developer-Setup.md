@@ -7,6 +7,7 @@ This guide assumes you are running a Linux/OSX terminal and have the following c
 - `pip`
 - `virtualenv`
 - `vagrant`
+- `virtualbox`
 - `fabric`
 - `ansible`
 
