@@ -1,6 +1,8 @@
-**[[Beta Tester Guide]]**
+**[[Project History]]**
 
 **[[User Stories]]**
+
+**[[Beta Tester Guide]]**
 
 **[[Creating Issues]]**
 * [[How to request a feature]]
