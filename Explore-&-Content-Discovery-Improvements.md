@@ -14,3 +14,9 @@
 - On the StoryLayer detail page, show StoryLayers that have the same tags 
 - On the MApStory detail page, show other MapStories by this Storyteller
 - On the MapStory detail page, show MapStories that have the same tag
+
+### Leaderboard filter for search
+- A filter within storyteller search that lets me see things like:
+  - user with most edits
+  - user with stories with most views
+  - perhaps those bits within each _tag_
