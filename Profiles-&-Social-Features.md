@@ -69,7 +69,8 @@ The community blog is designed as a place for all registered users to author pos
 - review and update notification options currently allowed for in GeoNode
 - Create a notification summary space on the profile so the user can see notifications there as well as receiving email
 - Make sure users can track any activity on content they created
-- Make it easy for users to follow activity on issues they care about ("Watch this StoryLayer")
+- Make it easy for users to follow activity on issues they care about ("Watch this StoryLayer"). This means they would be notified any time a layer or story with the interest tag is published
+- 
 
 ### Peer Review tools
 - Add existing peer review tools to MapStory detail page:
