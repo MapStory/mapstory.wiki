@@ -9,6 +9,7 @@ The current layer editor uses the MapLoom interface and lets a user do simple ad
   - Edits from table view should be captured in version history
   - Edits from table view should update feature display on the map
 - Allow layer owners to add new attributes to a layer after it has been created or uploaded (Right now users can't change attributes of a layer once its been imported or created)
+- Allow user to "flag" individual features to encourage editing
 - Better leverage and display the core features of GeoGig regarding version history and editing.
   - add exact time-of-day an edit is made, rather than only the day; 
   - explain more clearly that red means delete, yellow means modify and green means add.
