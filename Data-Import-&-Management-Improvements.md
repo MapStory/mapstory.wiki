@@ -1,5 +1,13 @@
 We will build upon the basic CSV and SHP import support we currently have in the following ways:
 
+### Other Importer Improvements
+
+- Configure the Importer as "Initiative Driven". This means that data imported could be "cross-walked" to an Initiative schema that has rules for how data included in the Initiative must be organized. (This is a pre-req to the Gazetteer work discussed below) 
+- Connect importer to remote data streams and allow syncing to keep them up to date.
+- Provide Common Reference Data (like states or countries) and allow uploads of styles and statistics that can join to common geometries in the importer.
+- Support all common projections or provide a method for converting to projections we support automatically.
+- Extend file types, like KML
+
 ### Layer editing rules
 
 - All layers are given a unique Geogig repo at point of import.
@@ -40,11 +48,3 @@ A gazetteer will enable linked data mappings on features across layers. Right no
   - Would these timelines be incorporated into the current timelines, or would we use a completely different timeline model that can’t be mixed with modern day time supported by the standard date time model?
   - First effort: use ASU students to develop test data with plate tectonics as a sample we can work from
   - Gazetteer questions around eras for research
-
-### Other Importer Improvements
-
-- Connect importer to remote data streams and allow syncing to keep them up to date.
-- Allow KML upload
-- Provide Common Reference Data (like states or countries)
-- Allow uploads of styles and statistics that can join to common geometries
-- Support all common projections or provide a method for converting to projections we support automatically.
