@@ -1,6 +1,6 @@
 We will build upon the basic CSV and SHP import support we currently have in the following ways:
 
-### Other Importer Improvements
+### General Importer Improvements
 
 - Configure the Importer as "Initiative Driven". This means that data imported could be "cross-walked" to an Initiative schema that has rules for how data included in the Initiative must be organized. (This is a pre-req to the Gazetteer work discussed below) 
 - Connect importer to remote data streams and allow syncing to keep them up to date.
