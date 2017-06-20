@@ -1,7 +1,10 @@
 # Use Cases for update scenarios
 
 ## Motivation
-Various deployment scenarios identified as mapstory matures and becomes a potential element to extend existing Geonode deployments. These Use Cases define requirements for evolution of Geonode and Mapstory in a possible future plug-in module paradigm.
+Improve experience of Geonode and Mapstory from a developer's perspective, and establish story for clients seeing to evolve deployments over time with minimal risk:
+
+* supporting someone updating GeoNode to include storyscapes type functionality.
+* development of Geonode extensions - potentially to extend MapStory - e.g. gazetteer and linked data suppport.
 
 ## Deployed GeoNode version update
 
