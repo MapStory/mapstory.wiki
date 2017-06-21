@@ -6,7 +6,6 @@ We will build upon the basic CSV and SHP import support we currently have in the
   - data imported could be "cross-walked" to an Initiative schema that has rules for how data included in the Initiative must be organized. (This is a pre-req to the Gazetteer work discussed below) 
   - An Initiative Lead can be set who determines the Initiative schema rules
   - Importer Common Reference Data (like states or countries) and allow uploads of styles and statistics that can join to common geometries in the importer.
-- Extend file types, like KML
 
 ### Gazetteer
 
@@ -35,18 +34,10 @@ A gazetteer is an extension of an Initiative-Driven Importer. Right now layers a
 - Rasters cannot be version edited
 - Rasters are more like another form of basement. When added to composer, there should be an option to "view for duration of chapter" or "view for a specific length of time (start to end).
 
-
-
 ### Managing Time Information
 
-- Allow users to upload layers without time information to start with
-  - For Vector layers, automatically give all features the same date (i.e. date uploaded)
-  - For Raster layers, the time information should be provided in the metadata for the layer.
-- Make sure time is displayed without added levels of granularity on playback. I.E. don't add days, hours, minutes if the data doesn't have that information.
+- All users should have a time field in their vector upload, even if they don't yet have time info for their features.
+- For Raster layers, the time information should be provided in the metadata for the layer.
+  - Make sure time is displayed without added levels of granularity on playback. I.E. don't add days, hours, minutes if the data doesn't have that information.
 - Support data imports with time information extending to 4.5 billion years BCE 
-  - 4.5 billion years exceeds carbon dating technology, but as an iterative step we could create themes for dealing with time, for example: volcanic events, elevation change models, paleomagnetic change, carbon dating data
-  - This might help us know better what kind of data we want to support. For example: US geological society data structure for fossil data that might give us a way to show those date formats on a timeline without having to create a computer science model from scratch (we’d have to invent our own time structure because these aren’t epochs)
-  - The Holocene Era is attainable, the most recent era prior to human history. It's not 4.5 billion years of support, but with an iterative approach we could add new eras one at a time, starting with most recent first. Starting with the Holocene Era would handles all of carbon dating time.
-  - Would these timelines be incorporated into the current timelines, or would we use a completely different timeline model that can’t be mixed with modern day time supported by the standard date time model?
-  - First effort: use ASU students to develop test data with plate tectonics as a sample we can work from
-  - Gazetteer questions around eras for research
+- Gazetteer questions around eras for research
