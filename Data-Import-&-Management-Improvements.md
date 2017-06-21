@@ -1,12 +1,21 @@
 We will build upon the basic CSV and SHP import support we currently have in the following ways:
 
-### General Importer Improvements
+### Initiative Driven Importer
 
-- Configure the Importer as "Initiative Driven". This means that data imported could be "cross-walked" to an Initiative schema that has rules for how data included in the Initiative must be organized. (This is a pre-req to the Gazetteer work discussed below) 
-- Connect importer to remote data streams and allow syncing to keep them up to date.
-- Provide Common Reference Data (like states or countries) and allow uploads of styles and statistics that can join to common geometries in the importer.
-- Support all common projections or provide a method for converting to projections we support automatically.
+- Configure the Importer as "Initiative Driven". This means that:
+  - data imported could be "cross-walked" to an Initiative schema that has rules for how data included in the Initiative must be organized. (This is a pre-req to the Gazetteer work discussed below) 
+  - An Initiative Lead can be set who determines the Initiative schema rules
+  - Importer Common Reference Data (like states or countries) and allow uploads of styles and statistics that can join to common geometries in the importer.
 - Extend file types, like KML
+
+### Gazetteer
+
+A gazetteer is an extension of an Initiative-Driven Importer. Right now layers are "islands" with no linking of features across one another. Features that a gazetteer implementation will make possible include:
+ - Add "Did you know?" hooks to FeatureBoxes that appear on StoryLayers and MapStories (in edit, composer and viewer modes) 
+  - Add Open Linked Data API information to search indexes so that a search for a “place” generates results showing, for example, all the StoryLayers and StoryScapes that reference that “place”
+  - Enable "zoom to place" search in mapstories (that aren't in Museum Mode)
+  - Add pre-set schema support to importer, so that if a user has a "place name" in their import, they are coached to present that place name in accordance with a format supported in the gazetteer
+  - Add "eras" support for time
 
 ### Layer editing rules
 
@@ -26,14 +35,7 @@ We will build upon the basic CSV and SHP import support we currently have in the
 - Rasters cannot be version edited
 - Rasters are more like another form of basement. When added to composer, there should be an option to "view for duration of chapter" or "view for a specific length of time (start to end).
 
-### Gazetteer
 
-A gazetteer will enable linked data mappings on features across layers. Right now layers are "islands" with no linking of features across one another. Features that a gazetteer implementation will make possible include:
-- Add "Did you know?" hooks to FeatureBoxes that appear on StoryLayers and MapStories (in edit, composer and viewer modes) 
-- Add Open Linked Data API information to search indexes so that a search for a “place” generates results showing, for example, all the StoryLayers and StoryScapes that reference that “place”
-- Enable "zoom to place" search in mapstories (that aren't in Museum Mode)
-- Add pre-set schema support to importer, so that if a user has a "place name" in their import, they are coached to present that place name in accordance with a format supported in the gazetteer
-- Add "eras" support for time
 
 ### Managing Time Information
 
