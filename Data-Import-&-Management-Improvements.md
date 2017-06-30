@@ -33,7 +33,7 @@ A gazetteer is an extension of an Initiative-Driven Importer. Right now layers a
 - Establish seamless sync between warper.mapstory.org and MapStory Importer so that georeferenced images don't have to be downloaded from warper and re-uploaded to mapstory but instead can be added to mapstory in a single process.
 - Integrate logins across mapstory.org, warper, and other tools
 - Rasters cannot be version edited
-- Rasters are more like another form of basement. When added to composer, there should be an option to "view for duration of chapter" or "view for a specific length of time (start to end).
+- Rasters are more like another form of base map. When added to composer, there should be an option to "view for duration of chapter" or "view for a specific length of time (start to end).
 
 ### Managing Time Information
 
