@@ -35,6 +35,14 @@ A gazetteer is an extension of an Initiative-Driven Importer. Right now layers a
 - Rasters cannot be version edited
 - Rasters are more like another form of base map. When added to composer, there should be an option to "view for duration of chapter" or "view for a specific length of time (start to end).
 
+### Remote Data Feeds
+
+The MapStory importer should support users in accessing streaming data, as well as data manually uploaded via the MapStory importer. Remote data feed priorities include:
+
+- GeoRSS
+- KML network feeds
+- GeoSMS
+
 ### Managing Time Information
 
 - All users should have a time field in their vector upload, even if they don't yet have time info for their features.
