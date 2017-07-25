@@ -56,13 +56,11 @@ Organization Page requirements:
 The community blog is designed as a place for all registered users to author posts that can be shared with the community. 
 
  - Add WYSIWYG editor (bold, italics, underline, headers, ordered and unordered bulleted lists, blockquotes, hyperlinks)
- - Add basic filters for finding posts like “most recent” vs. “most read”
  - Let author upload images as part of their post.
  - Let any author add tags to their post. Have auto-complete for tags to promote common spellings
  - Let administrator add tags to any post
  - Let administrator set select posts as "featured", which keeps them at the top despite publishing date
  - Let reader target posts by clicking on tags and filtering content
- - Let reader target posts by toggling between "most recent" or "most read"
 
 ### Notifications
 - Let user control whether they are notified by email, or via my personal profile, about certain actions that occur on MapStory.org
