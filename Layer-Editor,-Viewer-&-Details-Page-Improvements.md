@@ -14,6 +14,7 @@ The current layer editor uses the MapLoom interface and lets a user do simple ad
   - add exact time-of-day an edit is made, rather than only the day; 
   - explain more clearly that red means delete, yellow means modify and green means add.
 - Provide more tooltips and guidance for user when editing (i.e. a welcome 'training model' at start of session).
+- Allow users to add data sources to individual features, rather than only at a metadata level
 - Users should be able to toggle the basemap that is used in an edit session
 - Users should be able to search/find features while in a edit session by entering keywords
 - Stretch Goal: Users should be able to pick and choose a style (i.e. lens) they want to view data in during an editing session. This will require creating some kind of style creator in the editor as well. So an editor could generate a style, save it and share it for others to apply to the layer when they are viewing or editing a layer.
