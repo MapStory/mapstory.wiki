@@ -5,7 +5,6 @@ We will build upon the basic CSV and SHP import support we currently have in the
 - Configure the Importer as "Initiative Driven". This means that:
   - data imported could be "cross-walked" to an Initiative schema that has rules for how data included in the Initiative must be organized. (This is a pre-req to the Gazetteer work discussed below) 
   - An Initiative Lead can be set who determines the Initiative schema rules
-  - Importer Common Reference Data (like states or countries) and allow uploads of styles and statistics that can join to common geometries in the importer.
   - Add "append" option into the importer workflow to encourage users to add features to existing layers that are very similar, rather than create new. Ideally, add machine learning over time: "your layer looks very similar to this one. Rather than create a new layer, would you like to append your features to this existing one?"
 
 ### Gazetteer
