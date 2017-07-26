@@ -36,8 +36,8 @@ This road map presents the full scope of work for releases after the 0.1.0 relea
  - [Developers Tab on Details Pages](https://github.com/MapStory/mapstory/wiki/Next-Plateau#developers-tab-on-details-pages)
  - [Collaborative Story Composing](https://github.com/MapStory/mapstory/wiki/Next-Plateau#collaborative-story-composing)
 1. [[Developer Community]]
- - [Re-usable Modules](https://github.com/MapStory/mapstory/wiki/Open Source Community#reusable-modules)
- - [Geonode upgrade path](https://github.com/MapStory/mapstory/wiki/Open Source Community#geonode-path)
- - [Extension Module Template](https://github.com/MapStory/mapstory/wiki/Open Source Community#module-template)
- - [Deployment Guide](https://github.com/MapStory/mapstory/wiki/Open Source Community#deployment-guide)
+ - [Re-usable Modules](https://github.com/MapStory/mapstory/wiki/Developer-Community#reusable-modules)
+ - [Geonode upgrade path](https://github.com/MapStory/mapstory/wiki/Developer-Community#geonode-upgrade-path)
+ - [Extension Module Template](https://github.com/MapStory/mapstory/wiki/Developer-Community#extension-module-template)
+ - [Deployment Guide](https://github.com/MapStory/mapstory/wiki/Developer-Community#deployment-guide)
 
