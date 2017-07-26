@@ -1,3 +1,13 @@
+**Warning - This page needs updating**
+
+Developer setup is described in the code repository README files - you should always check there for up to date instructions. This wiki will be updated to provide additional clues, examples and procedural advice.
+
+Todo: how does mapstory and geonode development environments differ - and in particular how do you integrate and test additional modules for mapstory that are developed against geonode core?
+
+***
+
+## Deprecated content
+
 ### Requirements
 
 This guide assumes you are running a Linux/OSX terminal and have the following commands available:
