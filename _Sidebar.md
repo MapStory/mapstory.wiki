@@ -33,5 +33,6 @@
 * [[Explore & Content Discovery Improvements]]
 * [[Profiles & Social Features]]
 * [[Next Plateau]]
+* [[Developer Community]]
 
 **[[MapStory.org Beta Baseline]]**
