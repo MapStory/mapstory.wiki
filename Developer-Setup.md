@@ -8,6 +8,8 @@ Todo: how does mapstory and geonode development environments differ - and in par
 
 ## Deprecated content
 
+The testing and update sections may still be relevant however.
+
 ### Requirements
 
 This guide assumes you are running a Linux/OSX terminal and have the following commands available:
