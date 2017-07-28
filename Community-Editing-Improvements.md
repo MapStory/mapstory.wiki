@@ -2,7 +2,7 @@ The current layer editor uses the MapLoom interface and lets a user do simple ad
 
 ### Layers as repositories
 
-The key conceptual shift to make is that a single StoryLayer in MapStory is, in effect, a repository of its own. This enables workflows for _layer creators_ and _layer editors_ as follows"
+The key conceptual shift to make is that a single StoryLayer in MapStory is, in effect, a repository of its own. This enables workflows for _layer creators_ and _layer editors_ as follows:
 
 _Layer creators_:
 
