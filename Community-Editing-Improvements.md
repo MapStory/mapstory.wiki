@@ -53,5 +53,6 @@ Users have expressed a desire to build on the existing editing experience in the
 
 ### Administrative powers
 
-- Administrators can change editing powers on a layer
+- Administrators can change editing powers on a layer (i.e. change edit-by-all to edit-by-owner only)
 - Administrators can roll back layers to previous versions
+- Editors can unpublish layers and have a notification sent out to owners of stories that use the layer.
