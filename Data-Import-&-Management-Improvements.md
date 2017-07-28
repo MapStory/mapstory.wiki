@@ -16,15 +16,6 @@ A gazetteer is an extension of an Initiative-Driven Importer. Right now layers a
   - Add pre-set schema support to importer, so that if a user has a "place name" in their import, they are coached to present that place name in accordance with a format supported in the gazetteer
   - Add "eras" support for time
 
-### Layer editing rules
-
-- All layers are given a unique Geogig repo at point of import.
-- Enable Layer owner to set layer to "edit-by-invite" or "edit-by-all" at point of import.
-  - If layer is set to edit-by-invite, the user should be able to select users that will receive a notification that they are invited to edit the layer. If a person is not yet a mapstory user, an email address can be entered to give them an invite both to the layer, and to create an account.
-  - Any user can request editing permissions on an edit-by-invite layer. Layer owners will get a notification and can "add" a user as an editor
-  - An edit-by-invite layer can be transitioned to an edit-by-all layer at any time. But an edit-by-all layer cannot be transitioned to an edit-by-invite layer.
-  - Once a layer has been used in a story _and has more than one user that has edited_, it cannot be returned to draft by a user. Only an admin can return the layer to draft or delete it. If a layer is used in a story but only has been edited by one user, that user can still send to draft or delete.
-
 ### Raster Support
 
 - Test and document support for geotiff individual files and zipped sequences.
