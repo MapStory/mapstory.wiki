@@ -28,7 +28,7 @@
 **[[MapStory.org Road Map]]**
 * [[Quality Assurance]]
 * [[Story Composing & Publishing Improvements]]
-* [[Layer Editor, Viewer & Details Page Improvements]]
+* [[Community Editing Improvements]]
 * [[Data Import & Management Improvements]]
 * [[Explore & Content Discovery Improvements]]
 * [[Profiles & Social Features]]
