@@ -49,7 +49,7 @@ Users have expressed a desire to build on the existing editing experience in the
 
 - In the area on MapStory detail page where we list the layers used, the "story owner" view of the page should have information on the latest edit updates to the layer and an option to "use the latest version of the layer". 
 - A story owner could also opt to get notifications whenever a layer they use in their story is edited/updated
-- A story owner could also select to "automatically update my story when layers I used are updated". The default would be for the story to use the version of the layer as it was when the story was published.
+- A story owner could also select to "automatically update my story when layers I used are updated". The default would be for the story to use the version of the layer as it was when the story was published and only be changed if the storyteller manually decides to update. Updating layer versions could very well disrupt alignment with StoryPins, StoryFrames and other elements of the story that that storyteller will need to be address to make sure their story looks correct.
 
 ### Administrative powers
 
