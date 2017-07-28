@@ -31,6 +31,7 @@ If a nonprofit/educational or small business org page were to exceed a certain t
 We want to encourage Organization Pages that are long-standing, rather than lots of quick pop-up and take-down pages created for time-bounded projects. Again, for this users could just create a Tag to group content. Thus, the payment model would encourage long-term commitment. For example we could:
  
 Organization Page requirements:
+  - A pre-req is that multiple authors be able to be assigned as authors of a story. This will enable an organization to represent a story as being by a storyteller, and by the Organization. This will also be helpful in situations where an agency or organization funds someone to produce stories. They will be able to be credited as an organization owner/author of the story.
   - Org Profiles would display all of an organization's layers, all their researchers’ stories, and would serve as a good outreach mechanism to disseminate their research and show their progress and effort
   - The organization profile should be at a simple URL, like www.mapstory.org/OrgName
   - Organization Page can be created by using a subscription/payment page directly on MapStory
