@@ -33,7 +33,7 @@ This road map presents the full scope of work for releases after the 0.1.0 relea
  - [3D MapStories](https://github.com/MapStory/mapstory/wiki/Next-Plateau#3d-mapstories)
  - [Crowdsourced Translation](https://github.com/MapStory/mapstory/wiki/Next-Plateau#crowdsourced-translation)
  - [Developers Tab on Details Pages](https://github.com/MapStory/mapstory/wiki/Next-Plateau#developers-tab-on-details-pages)
- - [Collaborative Story Composing](https://github.com/MapStory/mapstory/wiki/Next-Plateau#collaborative-story-composing)
+ - [tools.mapstory.org](https://github.com/MapStory/mapstory/wiki/Next-Plateau#toolsmapstoryorg)
 1. [[Developer Community]]
  - [Re-usable Modules](https://github.com/MapStory/mapstory/wiki/Developer-Community#reusable-modules)
  - [Geonode upgrade path](https://github.com/MapStory/mapstory/wiki/Developer-Community#geonode-upgrade-path)
