@@ -39,6 +39,7 @@ The MapStory importer should support users in accessing streaming data, as well 
 - Make sure time is displayed without added levels of granularity on playback. I.E. don't add days, hours, minutes if the data doesn't have that information.
 - Support data imports with time information extending to 4.5 billion years BCE 
 - Gazetteer questions around eras for research
+- StoryPins timepicker needs to support the same temporal extents as layers so that you can tell stories with all layers in MapStory
 
 ### Additional file types
 
