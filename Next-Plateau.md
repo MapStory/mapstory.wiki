@@ -25,6 +25,6 @@
 - May need to do some GeoServer WPS calls and possibly make some processes to get sample values.
 
 ### Tools.mapstory.org
-- Organize a suite of tools that will help MapStorytellers get their data "mapstory ready". The first of these tools is already in development - warpper.mapstory.org. This tool helps users with raster maps geo-reference them so they can be imported into MapStory as raster layers.
+- Organize a suite of tools that will help MapStorytellers get their data "mapstory ready". The first of these tools is already in development - warper.mapstory.org. This tool helps users with raster maps geo-reference them so they can be imported into MapStory as raster layers.
 - Future tools could include: 
   - a geocoding service so that tabular data with addresses can easily become geocoded
