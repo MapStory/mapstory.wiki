@@ -1,11 +1,10 @@
-We will build upon the basic CSV and SHP import support we currently have in the following ways:
-
+Currently users an import data into MapStory either by creating an empty layer with a schema, or by uploading CSV or Shapefiles. We need to build on this basic workflow in the following ways:
 ### Initiative Driven Importer
 
 - Configure the Importer as "Initiative Driven". This means that:
   - data imported could be "cross-walked" to an Initiative schema that has rules for how data included in the Initiative must be organized. (This is a pre-req to the Gazetteer work discussed below) 
   - An Initiative Lead can be set who determines the Initiative schema rules
-  - Add "append" option into the importer workflow to encourage users to add features to existing layers that are very similar, rather than create new. Ideally, add machine learning over time: "your layer looks very similar to this one. Rather than create a new layer, would you like to append your features to this existing one?"
+  - The "append" option is integrated into the importer workflow to encourage users to add features to existing layers that are very similar, rather than create new. Ideally, add machine learning over time: "your layer looks very similar to this one. Rather than create a new layer, would you like to append your features to this existing one?"
 
 ### Gazetteer
 
@@ -40,3 +39,9 @@ The MapStory importer should support users in accessing streaming data, as well 
   - Make sure time is displayed without added levels of granularity on playback. I.E. don't add days, hours, minutes if the data doesn't have that information.
 - Support data imports with time information extending to 4.5 billion years BCE 
 - Gazetteer questions around eras for research
+
+### Additional file types
+
+- Add KML support and document workflow for users
+- Add geojson support and document workfklow for users
+- Research other potential data types and consider integrating based on user demand
