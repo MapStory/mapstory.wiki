@@ -17,7 +17,6 @@ This road map presents the full scope of work for releases after the 0.1.0 relea
 1. [[Data Import & Management Improvements]]
  - [Initiative Driven Importer](https://github.com/MapStory/mapstory/wiki/Data-Import-&-Management-Improvements#initiative-driven-importer)
  - [Gazetteer](https://github.com/MapStory/mapstory/wiki/Data-Import-%26-Management-Improvements#gazetteer)
- - [Layer Editing Rules](https://github.com/MapStory/mapstory/wiki/Data-Import-&-Management-Improvements#layer-editing-rules)
  - [Raster Support](https://github.com/MapStory/mapstory/wiki/Data-Import-%26-Management-Improvements#raster-support)
  - [Remote Data Feeds](https://github.com/MapStory/mapstory/wiki/Data-Import-&-Management-Improvements#remote-data-feeds)
  - [Managing Time Information](https://github.com/MapStory/mapstory/wiki/Data-Import-%26-Management-Improvements#managing-time-information)
