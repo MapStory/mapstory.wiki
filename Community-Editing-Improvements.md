@@ -1,22 +1,39 @@
-The current layer editor uses the MapLoom interface and lets a user do simple add, edit and delete of features. We need to build on this foundation to make editing fast, intuitive and accurate so that the largest community of people possible feels comfortable editing in MapStory. Priorities include:
+The current layer editor uses the MapLoom interface and lets a user do simple add, edit and delete of features. With the advent of a stable Geogig 1.1.1 release we can now introduce community editing into MapStory as we've always imagined. Below is the overall vision/spec for full community editing in MapStory. This needs to be translated into wireframes, designs and ultimately a development plan.
 
-### Layer Editor Improvements
-- Enable Layer owner to set layer to "edit-by-invite" or "edit-by-all" at point of import (See Data Import & Management)
-  - If layer is set to edit-by-invite, the user should be able to select users that will receive a notification that they are invited to edit the layer. If a person is not yet a mapstory user, an email address can be entered to give them an invite both to the layer, and to create an account.
-  - An edit-by-invite layer can be transitioned to an edit-by-all layer at any time. But an edit-by-all layer cannot be transitioned to an edit-by-invite layer.
-  - Once a layer has been used in a story, it cannot be returned to draft by a user. Only an admin can return the layer to draft or delete it.
-- Enable feature editing from a table rather than just on a map. 
-  - Edits from table view should be captured in version history
-  - Edits from table view should update feature display on the map
+### Layers as repositories
+
+The key conceptual shift to make is that a single StoryLayer in MapStory is, in effect, a repository of its own. This enables workflows for _layer creators_ and _layer editors_ as follows"
+
+_Layer creators_:
+
+1. User can create a new layer by uploading data or creating an empty layer with the "create layer" option
+2. Once created, user becomes the "owner" of this layer/repository
+3. User has option to define rules for the layer. These options include:
+  - Will the layer be editable by the whole community? By no one besides owner? Or by select invited users? If by select invited users, these users should receive a notification when they've been invited. On the public layer detail page, all users with edit privileges should be shown for transparency.
+  - Will edits require review by the layer owner, or be automatically merged into the layer?
+
+_Layer editors_:
+
+1. If a user seeks to edit a layer, they can go to the layer's page
+2. When a user begins editing, they essentially create a "branch" off the layer master. This is sort of a "sandbox" for layer editing.
+3. The user can either make individual edits in the browser or upload (append) many features into the sandbox. 
+4. When the user is ready, they can "submit" their edits (similar to a pull request). Depending on the permissions that have been set by the Layer Owner, these edits could be automatically added to the layer, or added after review. If automatic, the user should see their edits immediately after submission without having to refresh. If review, user should receive a notification when their edits have been approved.
+5. The user could also save the edits in that sandbox session and return later to submit them.
+
+### The editing experience 
+
+Users have expressed a desire to build on the existing editing experience in the following ways:
+
+ - Make edits from a table rather than just on the map. This would make it easier to edit text attributes, for example.
+ - Allow searching and sorting in the table, so I can find all the features that have a particular place name that I want to edit
 - Allow layer owners to add new attributes to a layer after it has been created or uploaded (Right now users can't change attributes of a layer once its been imported or created)
-- Allow user to "flag" individual features to encourage editing
-- Better leverage and display the core features of GeoGig regarding version history and editing.
-  - add exact time-of-day an edit is made, rather than only the day; 
-  - explain more clearly that red means delete, yellow means modify and green means add.
+- Allow user to "flag" individual features to encourage editing. Users could filter for all "flagged" features.
+- Add exact time-of-day an edit is made, rather than only the day as is currently done. 
+- Explain more clearly that red means delete, yellow means modify and green means add.
 - Provide more tooltips and guidance for user when editing (i.e. a welcome 'training model' at start of session).
 - Allow users to add data sources to individual features, rather than only at a metadata level
 - Users should be able to toggle the basemap that is used in an edit session
-- Users should be able to search/find features while in a edit session by entering keywords
+- Allow users to add notes about their edits. For example, an editor may want to note that evidence they have to support an edit, or uncertainty that they have despite making an edit.
 - Stretch Goal: Users should be able to pick and choose a style (i.e. lens) they want to view data in during an editing session. This will require creating some kind of style creator in the editor as well. So an editor could generate a style, save it and share it for others to apply to the layer when they are viewing or editing a layer.
 
 ### Layer Viewer & Detail Page Improvements
@@ -28,9 +45,13 @@ The current layer editor uses the MapLoom interface and lets a user do simple ad
 - Let a viewer toggle the basemap they are viewing the layer in
 - Stretch Goal: Let a viewer select the style or "lens" they want to view the layer data in.
 
-### Improvements that require new GeoGig features
+### Implications for stories
 
-- Visually differentiate between features that have had many edits, and those that only one user has added (communicating "confidence")
-- Allow users to add notes about their edits. For example, an editor may want to note that evidence they have to support an edit, or uncertainty that they have despite making an edit.
-- Make sure administrators can turn on and off community editing powers on a StoryLayer
-- make sure users that have edited a layer get notifications whenever that layer is edited/modified in the future.
+- In the area on MapStory detail page where we list the layers used, the "story owner" view of the page should have information on the latest edit updates to the layer and an option to "use the latest version of the layer". 
+- A story owner could also opt to get notifications whenever a layer they use in their story is edited/updated
+- A story owner could also select to "automatically update my story when layers I used are updated". The default would be for the story to use the version of the layer as it was when the story was published.
+
+### Administrative powers
+
+- Administrators can change editing powers on a layer
+- Administrators can roll back layers to previous versions
