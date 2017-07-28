@@ -36,7 +36,7 @@ The MapStory importer should support users in accessing streaming data, as well 
 
 - All users should have a time field in their vector upload, even if they don't yet have time info for their features.
 - For Raster layers, the time information should be provided in the metadata for the layer.
-  - Make sure time is displayed without added levels of granularity on playback. I.E. don't add days, hours, minutes if the data doesn't have that information.
+- Make sure time is displayed without added levels of granularity on playback. I.E. don't add days, hours, minutes if the data doesn't have that information.
 - Support data imports with time information extending to 4.5 billion years BCE 
 - Gazetteer questions around eras for research
 
