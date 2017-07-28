@@ -5,18 +5,17 @@
 - A big leap forward for MapStory search would also be the ability to search at a feature level, rather than just layers and stories. The advent of [the Gazetteer](https://github.com/MapStory/mapstory/wiki/Data-Model-Improvements#gazetteer) will generate linkages between individual features, also opening up possibilities for feature-level search.
 
 ### Add UX to search to show editing status of StoryLayers
-- Let user filter for layers that are editable versus non-editable 
+- Let user filter for layers that are community editable versus only owner-editable
 - Provide visual treatments on layer cards to indicate editing permissions (editable or non editable)
-- Provide sorting treatments so users can sort by layers with most edits
+- Provide sorting treatments so users can sort by layers with the most edits
 
 ### Add "related" hooks to MapStory and StoryLayer detail pages
 - On the StoryLayer detail page, show MapStories that use this StoryLayer
 - On the StoryLayer detail page, show StoryLayers that have the same tags 
-- On the MApStory detail page, show other MapStories by this Storyteller
+- On the aApStory detail page, show other MapStories by this Storyteller
 - On the MapStory detail page, show MapStories that have the same tag
 
 ### Leaderboard filter for search
 - A filter within storyteller search that lets me see things like:
-  - user with most edits
+  - user that have made the most edits
   - user with stories with most views
-  - perhaps those bits within each _tag_
