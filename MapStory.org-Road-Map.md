@@ -12,7 +12,7 @@ This road map presents the full scope of work for releases after the 0.1.0 relea
  - [Improvements for the MapStory Viewer & Story Details Page](https://github.com/MapStory/mapstory/wiki/Story-Composer%2C-Viewer-%26-Details-Page-Improvements#improvements-for-the-mapstory-viewer--story-details-page)
 1. [[Community Editing Improvements]]
  - [Layers as repositories](https://github.com/MapStory/mapstory/wiki/Community-Editing-Improvements#layers-as-repositories)
- - [Layer Viewer & Layer Details Page Improvements](https://github.com/MapStory/mapstory/wiki/Layer-Editor%2C-Viewer-%26-Details-Page-Improvements#layer-viewer--detail-page-improvements)
+ - [The editing experience](https://github.com/MapStory/mapstory/wiki/Community-Editing-Improvements#the-editing-experience)
  - [Improvements That Require New GeoGig Features](https://github.com/MapStory/mapstory/wiki/Layer-Editor%2C-Viewer-%26-Details-Page-Improvements#improvements-that-require-new-geogig-features)
 1. [[Data Import & Management Improvements]]
  - [Initiative Driven Importer](https://github.com/MapStory/mapstory/wiki/Data-Import-&-Management-Improvements#initiative-driven-importer)
