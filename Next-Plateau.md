@@ -24,6 +24,7 @@
 - Tile access, just some sample tile requests, to TMS or XYZ tiles
 - May need to do some GeoServer WPS calls and possibly make some processes to get sample values.
 
-### Collaborative Story Composing
-- Enable multiple users to work on the same MapStory at the same time. This might require GeoGig support, even for MapStories (not just Layers)
-- Represent the same MapStory associated with multiple users’ accounts and display multiple authors of a single MapStory
+### Tools.mapstory.org
+- Organize a suite of tools that will help MapStorytellers get their data "mapstory ready". The first of these tools is already in development - warpper.mapstory.org. This tool helps users with raster maps geo-reference them so they can be imported into MapStory as raster layers.
+- Future tools could include: 
+  - a geocoding service so that tabular data with addresses can easily become geocoded
