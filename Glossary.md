@@ -6,7 +6,7 @@ This Glossary is intended to define various terms used in the MapStory project. 
 
 **Community Initiative**: A Community Initiative is a data collection effort that the MapStory Foundation places special priority on. For example, Political Redistricting is a Community Initiative. Community Initiatives are given a Community Initiative Page that is run by an Initiative Organizer(s).
 
-**Community Initiative Page**: A Community Initiative Page is a page that uses the same base code as an Organization Page but rather than be used to highlight the work of an Organization, it is used to highlight the efforts around an Organization. Initiative Pages are set up by MapStory Administrators only and Initiative Organizers are assigned by Administrators. Initiatives an be found in Explore just as Organizations can be.
+**Community Initiative Page**: A Community Initiative Page is a page that uses the same base code as an Organization Page but rather than be used to highlight the work of an Organization, it is used to highlight the efforts around an Initiative. Initiative Pages are set up by MapStory Administrators only and Initiative Organizers are assigned by Administrators. Initiatives can be found in Explore just as Organizations can be.
 
 **Community Manager**: A Community Manager is a Storyteller that has been given "staff" status in the django-admin and thus has certain additional administrative power
 
