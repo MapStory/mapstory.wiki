@@ -2,11 +2,17 @@ This Glossary is intended to define various terms used in the MapStory project. 
 
 **Administrator**: An Administrator is a Storyteller that has been given "superuser" status in the django-admin and thus has all additional administrative powers
 
+**Community Initiative**: A Community Initiative is a data collection effort that the MapStory Foundation places special priority on. For example, Political Redistricting is a Community Initiative. Community Initiatives are given a Community Initiative Page that is run by an Initiative Organizer(s).
+
+**Community Initiative Page**: A Community Initiative Page is a page that uses the same base code as an Organization Page but rather than be used to highlight the work of an Organization, it is used to highlight the efforts around an Organization. Initiative Pages are set up by MapStory Administrators only and Initiative Organizers are assigned by Administrators. Initiatives an be found in Explore just as Organizations can be.
+
 **Community Manager**: A Community Manager is a Storyteller that has been given "staff" status in the django-admin and thus has certain additional administrative power
 
 **MapStory**: A MapStory is a geospatial narrative that uses one more more StoryLayers as well as styles, annotations (StoryPins), zoom settings (StoryFrames) and other customizations.
 
 **Organizer**: An Organizer is a Storyteller who has control over an Organization or Initiative page
+
+**Organization Page**: An Organization Page is a specific profile type that groups StoryLayers and MapStories completed by multiple users (or members of the Organization Page). An Organization Page is discoverable in Explore separately from individual profiles and is controlled by an Organizer
 
 **StoryLayer**: A StoryLayer is a dataset that has at least attributes for location and time and is successfully uploaded and imported into MapStory by a Storyteller
 
