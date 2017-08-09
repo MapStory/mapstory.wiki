@@ -16,7 +16,7 @@ This Glossary is intended to define various terms used in the MapStory project. 
 
 **Organizer**: An Organizer is a Storyteller who has control over an Organization or Initiative page
 
-**Organization Page**: An Organization Page is a specific profile type that groups StoryLayers and MapStories completed by multiple users (or members of the Organization Page). An Organization Page is discoverable in Explore separately from individual profiles and is controlled by an Organizer
+**Organization Page**: An Organization Page is a specific profile type that groups StoryLayers and MapStories completed by multiple storytellers (or members of the Organization Page). An Organization Page is discoverable in Explore separately from individual profiles and is controlled by an Organizer
 
 **StoryLayer**: A StoryLayer is a dataset that has at least attributes for location and time and is successfully uploaded and imported into MapStory by a Storyteller
 
