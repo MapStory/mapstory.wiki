@@ -2,6 +2,8 @@ This Glossary is intended to define various terms used in the MapStory project. 
 
 **Administrator**: An Administrator is a Storyteller that has been given "superuser" status in the django-admin and thus has all additional administrative powers
 
+**Community Editing**: Community Editing refers to the permissions set on a StoryLayer such that all Storytellers can edit the StoryLayer. A StoryLayer can also only be editable by the owner, or by a defined set of Storytellers rather than be totally "community editable"./
+
 **Community Initiative**: A Community Initiative is a data collection effort that the MapStory Foundation places special priority on. For example, Political Redistricting is a Community Initiative. Community Initiatives are given a Community Initiative Page that is run by an Initiative Organizer(s).
 
 **Community Initiative Page**: A Community Initiative Page is a page that uses the same base code as an Organization Page but rather than be used to highlight the work of an Organization, it is used to highlight the efforts around an Organization. Initiative Pages are set up by MapStory Administrators only and Initiative Organizers are assigned by Administrators. Initiatives an be found in Explore just as Organizations can be.
