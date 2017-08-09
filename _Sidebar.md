@@ -22,6 +22,7 @@
 
 **[[Site Map]]**
 * [[Site Map]]
+* [[Glossary]]
 * [[Template Locations]]
 * [[Permissions Table]]
 
