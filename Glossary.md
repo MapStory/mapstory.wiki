@@ -1,6 +1,6 @@
 This Glossary is intended to define various terms used in the MapStory project. If you think of a new term that needs defining, add it here! Try to keep them in alphabetical order to keep searching simple.
 
-*Administrator**: An Administrator is a Storyteller that has been given "superuser" status in the django-admin and thus has all additional administrative powers
+**Administrator**: An Administrator is a Storyteller that has been given "superuser" status in the django-admin and thus has all additional administrative powers
 
 **Community Manager**: A Community Manager is a Storyteller that has been given "staff" status in the django-admin and thus has certain additional administrative power
 
