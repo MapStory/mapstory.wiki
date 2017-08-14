@@ -15,6 +15,8 @@ A gazetteer is an extension of an Initiative-Driven Importer. Right now layers a
   - Add pre-set schema support to importer, so that if a user has a "place name" in their import, they are coached to present that place name in accordance with a format supported in the gazetteer
   - Add "eras" support for time
 
+Notes for the gazetteer effort are available [here](https://github.com/MapStory/mapstory/milestone/26).
+
 ### Raster Support
 
 - Test and document support for geotiff individual files and zipped sequences.
