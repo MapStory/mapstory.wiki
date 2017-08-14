@@ -22,7 +22,7 @@ _Layer editors_:
 
 ### The editing experience 
 
-Users have expressed a desire to build on the existing editing experience in the following ways:
+Users have expressed a desire to build on the existing editing experience in the following ways. Please see [this doc](https://docs.google.com/document/d/1dpz921eR3Sxb9duHVbY0MsqA3LxjNinfOyjzqGjhhn4/edit?usp=sharing) for a complete set of Layer Editing userstories: 
 
  - Make edits from a table rather than just on the map. This would make it easier to edit text attributes, for example.
  - Allow searching and sorting in the table, so I can find all the features that have a particular place name that I want to edit
