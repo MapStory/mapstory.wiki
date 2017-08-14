@@ -18,7 +18,7 @@ I love maps, and I usually have to recruit a member of my digital team to help m
 
 5. 	I’m a librarian/archivist
 
-I work at a community library. We have lots of old maps in our archivies that I’d love to more easily share with the public...without having to host my own new website or server. I’d also love to engage the patrons that walk into our doors by showing them animated maps of their community...and even having them edit and crowdsource data for us!
+I work at a community library. We have lots of old maps in our archives that I’d love to more easily share with the public...without having to host my own new website or server. I’d also love to engage the patrons that walk into our doors by showing them animated maps of their community...and even having them edit and crowdsource data for us!
 
 6. 	I’m a citizen scientist and digital humanist…
  
