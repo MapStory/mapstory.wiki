@@ -32,10 +32,10 @@ I’m a professor of history. Every year I teach the History of New York City to
  
 My organization has an interest in engaging train enthusiasts around the world in preserving the history of American railroad. I’ll use MapStory as a way to engage my members, by launching an Initiative to version edit railroad StoryLayers. I will get industry and individual partners to participate and help Sponsor MapStory as a way of saying thanks for providing this service.
 
-9. 	I’m a young student
+9. I’m a young student
  
 I’m a middle school student seeking to use MapStory for a National History Day project. I want to make a mapstory about the spread of chocolate throughout time. My MapStory will use two StoryLayers for: 1) the spread of cocoa farming and 2) the spread of commercial chocolate companies. I have a google spreadsheet where I’ve been collecting points for my StoryLayers but need some guidance on how my spreadsheet needs to be structured in order to work in MapStory. I have a few storypins I’d like to add about key events in the history of chocolate and would like to break my story up into a few chapters to emphasize different periods of history. Also, my research showed me that cocoa farming began before 0 AD so I need to be able to add dates from BCE.
  
-10. 	I’m a college student
+10. I’m a college student
  
 I’m a GIS Master’s student. I want to make a MapStory as part of my master’s thesis project on SIDS (Sudden Infant Death Sydrome). My MapStory will show SIDS deaths in the US from 1995-2013, as well as a cholorepleth StoryLayer showing deaths in states. My MapStory will just be 1 chapter, and will use a few StoryBoxes to zoom in on key cases I want to highlight. I’ll use StoryPins to show this additional information. Thankfully, someone has already uploaded a SIDS StoryLayer, so I will start by using their layer. Since its editable I will improve it however I can before using it as part of my MapStory.
