@@ -1,6 +1,6 @@
 **[[Project History]]**
 
-**[[User Stories]]**
+**[[User Personas]]**
 
 **[[Beta Tester Guide]]**
 
