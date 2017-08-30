@@ -13,6 +13,11 @@ There are 10 current ‘core components’ that encompass the Beta 0.1.0 release
 9. **Peer Review & Peer Support** – allows users to provide feedback on StoryLayers and MapStories created by other users and to provide help and documentation that helps other users succeed on the platform
 10. **Profile Management** – allows users to manage the content (StoryLayers and narratives) they produce and to represent themselves to the rest of the user community.
 
+KEY: 
+- Y: Functionality works
+- N: Functionality not working
+- NT: Not Tested
+- \-R: Needs Review 
 
 Component | Feature |  Live on MapStory.org | Live on Beta  
 ------------ | -------------------- | ------------ | ------------
