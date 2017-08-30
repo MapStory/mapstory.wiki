@@ -49,5 +49,5 @@ Peer Review & Support | Enable users to send direct private messages to one anot
 Peer Review & Support | Enable users to author journal articles for all users to read | | X
 Peer Review & Support | Provide introductory trainings for users | | X
 Peer Review & Support | Provide a way for users to join a Volunteer Technical Community | | X
-Profile | Enable users to manage a profile that presents all of the StoryLayers, MapStories journal entries, and icons and activities a user taken the platform | X
+Profile | Enable users to manage a profile that presents all of the StoryLayers, MapStories journal entries, and icons and activities a user taken the platform | | X
 Profile | Enable a group or organization to manage a profile that presents the users involved in their group, and their respective StorLayers, Geospatial narratives, journal entries, icons and activities taken on the platform | X
