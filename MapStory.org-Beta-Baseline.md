@@ -14,8 +14,8 @@ There are 10 current ‘core components’ that encompass the Beta 0.1.0 release
 10. **Profile Management** – allows users to manage the content (StoryLayers and narratives) they produce and to represent themselves to the rest of the user community.
 
 
-Component | Feature | In Progress | Live on Beta Production Site
------------- | -------------------- | ------------ | ------------
+Component | Feature | In Progress | Works on Production | Works on Beta
+------------ | -------------------- | ------------ | ------------ | ----------
 Data Importer | Import SHP files | | X 
 Data Importer | Import CSV files | | X
 Data Importer | Importer Raster files | X
