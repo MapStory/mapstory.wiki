@@ -31,8 +31,8 @@ Icons Commons | Upload icons as svg | NT | Y
 Icons Commons | Upload collections of icons as svg | NT | NT
 Icons Commons | Use icons to style a story | NT | N
 Create Layer tool | Let new user create layers | Y | Y-R
-Create Layer tool | Let created layers be version editable | Y | Y
-Collaborative Version Edit tool | Enable users to make layers version editable by other users | Y-R | N-R (Y for Polygons)
+Create Layer tool | Let created layers be version editable by owner | Y | Y
+Collaborative Version Edit tool | Let layers be version editable by other users | Y-R | N-R (Y for Polygons)
 Collaborative Version Edit tool | Enable all edits to be tracked by user accounts (versioned editing) | Y | Y
 Collaborative Version Edit tool | Enable administrator to activate and deactivate community editing on a layer | N | F
 Append Tool | Enable user to upload large numbers of edits to a StoryLayer tracked in version history | N-R | NT
