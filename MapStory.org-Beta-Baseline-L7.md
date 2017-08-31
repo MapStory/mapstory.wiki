@@ -28,7 +28,7 @@ Data Importer | Importer Raster files | NT | F
 Data Importer | Enable users to download datasets | Y | Y
 Data Importer | Provide good documentation to user on importing | Y | Y-R
 Icons Commons | Upload icons as svg | NT | Y
-Icons Commons | Upload collections of icons as svg | NT | NT
+Icons Commons | Upload collections of icons as svg | NT | N
 Icons Commons | Use icons to style a story | NT | N
 Create Layer tool | Let new user create layers | Y | Y-R
 Create Layer tool | Let created layers be version editable by owner | Y | Y
