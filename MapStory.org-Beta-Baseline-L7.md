@@ -27,7 +27,7 @@ Data Importer | Import CSV files | Y | Y
 Data Importer | Importer Raster files | NT | F
 Data Importer | Enable users to download datasets | Y | Y
 Data Importer | Provide good documentation to user on importing | Y | Y-R
-Icons Commons | Upload icons as svg | NT | NT
+Icons Commons | Upload icons as svg | NT | Y
 Icons Commons | Upload collections of icons as svg | NT | NT
 Icons Commons | Make icons available in composer | NT | NT
 Create Layer tool | Let new user create layers | Y | Y-R
