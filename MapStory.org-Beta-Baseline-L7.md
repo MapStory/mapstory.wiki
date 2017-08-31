@@ -35,6 +35,7 @@ Create Layer tool | Let created layers be version editable by owner | Y | Y
 Create Layer tool | Let created layers be version editable by other Users | Y | N
 Collaborative Version Edit tool | Let layers be version editable by other users | Y-R | N-R (Y for Polygons)
 Collaborative Version Edit tool | Enable all edits to be tracked by user accounts (versioned editing) | Y | Y
+Collaborative Version Edit tool | Enable user to manage editing permissions for their layer | N | F
 Collaborative Version Edit tool | Enable administrator to activate and deactivate community editing on a layer | N | F
 Append Tool | Enable user to upload large numbers of edits to a StoryLayer tracked in version history | N-R | NT
 Composer | Enable user to compose geospatial narrative with styled StoryLayers, chapters, boxes and pins | Y | N-R (Y for points, not polygons)
