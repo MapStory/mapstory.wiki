@@ -57,6 +57,6 @@ Peer Review & Support | Enable users to rate content on a 5-star scale | NT | N 
 Peer Review & Support | Enable users to send direct private messages to one another | NT | Y
 Peer Review & Support | Enable users to author journal articles for all users to read | NT | N
 Peer Review & Support | Provide introductory trainings for users | NT | F
-Peer Review & Support | Provide a way for users to join a Volunteer Technical Community | NT | NT
+Peer Review & Support | Provide a way for users to join a Volunteer Technical Community | NT | Y
 Profile | Enable users to manage a profile that presents all of the StoryLayers, MapStories journal entries, and icons and activities a user taken the platform | NT | NT
 Profile | Enable a group or organization to manage a profile that presents the users involved in their group, and their respective StorLayers, Geospatial narratives, journal entries, icons and activities taken on the platform | NT | F
