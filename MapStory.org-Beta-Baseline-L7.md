@@ -29,7 +29,7 @@ Data Importer | Enable users to download datasets | Y | Y
 Data Importer | Provide good documentation to user on importing | Y | Y-R
 Icons Commons | Upload icons as svg | NT | Y
 Icons Commons | Upload collections of icons as svg | NT | NT
-Icons Commons | Make icons available in composer | NT | NT
+Icons Commons | Use icons to style a story | NT | N
 Create Layer tool | Let new user create layers | Y | Y-R
 Create Layer tool | Let created layers be version editable | Y | Y
 Collaborative Version Edit tool | Enable users to make layers version editable by other users | Y-R | N-R (Y for Polygons)
