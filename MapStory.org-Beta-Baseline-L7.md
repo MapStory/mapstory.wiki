@@ -51,7 +51,7 @@ Publisher | Enable geospatial narrative or StoryLayer to be viewed on a desktop 
 Search | Enable published StoryLayers or geospatial narratives to be filtered by categories | NT | Y
 Search | Enable published StoryLayers or geospatial narratives to be filtered by tags | NT | N
 Search | Enable published StoryLayers or geospatial narratives to be filter by spatial and temporal filters | NT | F
-Peer Review & Support | Enable users to flag content | NT | NT
+Peer Review & Support | Enable users to flag layers and stories | NT | N
 Peer Review & Support | Enable users to provide threaded comments on content | NT | NT
 Peer Review & Support | Enable users to rate content on a 5-star scale | NT | NT
 Peer Review & Support | Enable users to send direct private messages to one another | NT | NT
