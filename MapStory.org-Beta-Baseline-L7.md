@@ -27,24 +27,24 @@ Data Importer | Import CSV files | Y | Y
 Data Importer | Importer Raster files | NT | F
 Data Importer | Enable users to download datasets | Y | Y
 Data Importer | Provide good documentation to user on importing | Y | Y-R
-Icons Commons | Upload icons as svg | NT | NT
+Icons Commons | Upload icons as svg | NT | Y
 Icons Commons | Upload collections of icons as svg | NT | NT
-Icons Commons | Make icons available in composer | NT | NT
+Icons Commons | Use icons to style a story | NT | N
 Create Layer tool | Let new user create layers | Y | Y-R
-Create Layer tool | Let created layers be version editable | Y | Y
-Collaborative Version Edit tool | Enable users to make layers version editable by other users | Y-R | N
+Create Layer tool | Let created layers be version editable by owner | Y | Y
+Collaborative Version Edit tool | Let layers be version editable by other users | Y-R | N-R (Y for Polygons)
 Collaborative Version Edit tool | Enable all edits to be tracked by user accounts (versioned editing) | Y | Y
 Collaborative Version Edit tool | Enable administrator to activate and deactivate community editing on a layer | N | F
 Append Tool | Enable user to upload large numbers of edits to a StoryLayer tracked in version history | N-R | NT
-Composer | Enable user to compose geospatial narrative with styled StoryLayers, chapters, boxes and pins | Y | Y
+Composer | Enable user to compose geospatial narrative with styled StoryLayers, chapters, boxes and pins | Y | N-R (Y for points, not polygons)
 Composer | Enable user to customize the title of the StoryLayers as they appear in their narrative, as well as determine which attributes in a StoryLayer will appear as part of the legend | Y-R | N
 Composer | Enable user to define the default playback settings of their geospatial narrative | N | N or F
 Composer | Enable user to create StoryPins that extend to the same time extents as StoryLayers | N | F
-Composer | Enable user to upload many StoryPins at once | NT | NT
+Composer | Enable user to upload many StoryPins at once | NT | Y
 Publisher | Enable user to publish a geospatial narrative to the public | Y | Y
-Publisher | Enable user to publish a StoryLayer to the public | Y | Y
+Publisher | Enable user to publish a StoryLayer to the public | Y | Y-R
 Publisher | Enable published geospatial narratives to persist styles and settings defined by user in Composer | Y | Y
-Publisher | Enable published StoryLayers to persist the zoom extent, timeline and feature types as set by user who uploaded or created the StoryLayer | Y | Y
+Publisher | Enable published StoryLayers to persist the zoom extent, timeline and feature types as set by user who uploaded or created the StoryLayer | Y | N (with Polygons)
 Publisher | Enable geospatial narrative or StoryLayer to be viewed on a desktop of tablet | Y | Y
 Search | Enable published StoryLayers or geospatial narratives to be filtered by categories and tags | NT | NT
 Search | Enable published StoryLayers or geospatial narratives to be filter by spatial and temporal filters | NT | NT
