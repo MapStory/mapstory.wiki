@@ -37,7 +37,7 @@ Collaborative Version Edit tool | Let layers be version editable by other users 
 Collaborative Version Edit tool | Enable all edits to be tracked by user accounts (versioned editing) | Y | Y
 Collaborative Version Edit tool | Enable user to manage editing permissions for their layer | N | F
 Collaborative Version Edit tool | Enable administrator to activate and deactivate community editing on a layer | N | F
-Append Tool | Enable user to upload large numbers of edits to a StoryLayer tracked in version history | N-R | NT
+Append Tool | Enable user to upload large numbers of edits to a StoryLayer tracked in version history | N-R | N
 Composer | Enable user to compose geospatial narrative with styled StoryLayers, chapters, boxes and pins | Y | N-R (Y for points, not polygons)
 Composer | Enable user to customize the title of the StoryLayers as they appear in their narrative, as well as determine which attributes in a StoryLayer will appear as part of the legend | Y-R | N
 Composer | Enable user to define the default playback settings of their geospatial narrative | N | N or F
@@ -58,5 +58,5 @@ Peer Review & Support | Enable users to send direct private messages to one anot
 Peer Review & Support | Enable users to author journal articles for all users to read | NT | N
 Peer Review & Support | Provide introductory trainings for users | NT | F
 Peer Review & Support | Provide a way for users to join a Volunteer Technical Community | NT | Y
-Profile | Enable users to manage a profile that presents all of the StoryLayers, MapStories journal entries, and icons and activities a user taken the platform | NT | NT
+Profile | Enable users to manage a profile that presents all of the StoryLayers, MapStories journal entries, and icons and activities a user taken the platform | NT | Y
 Profile | Enable a group or organization to manage a profile that presents the users involved in their group, and their respective StorLayers, Geospatial narratives, journal entries, icons and activities taken on the platform | NT | F
