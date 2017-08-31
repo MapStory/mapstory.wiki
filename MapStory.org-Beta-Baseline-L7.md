@@ -13,46 +13,47 @@ There are 10 current ‘core components’ that encompass the Beta 0.1.0 release
 9. **Peer Review & Peer Support** – allows users to provide feedback on StoryLayers and MapStories created by other users and to provide help and documentation that helps other users succeed on the platform
 10. **Profile Management** – allows users to manage the content (StoryLayers and narratives) they produce and to represent themselves to the rest of the user community.
 
-KEY: 
+KEY:
 - Y: Functionality works
 - N: Functionality not working
 - NT: Not Tested
-- \-R: Needs Review 
+- \-R: Needs Review
+- F: Future release
 
 Component | Feature |  Live on MapStory.org | Live on Beta  
 ------------ | -------------------- | ------------ | ------------
 Data Importer | Import SHP files | Y | Y
-Data Importer | Import CSV files | Y | X
-Data Importer | Importer Raster files | NT |
-Data Importer | Enable users to download datasets | Y | X
-Data Importer | Provide good documentation to user on importing | Y | X
-Icons Commons | Upload icons as svg | NT | X
-Icons Commons | Upload collections of icons as svg | NT | X
-Icons Commons | Make icons available in composer | NT | X
-Create Layer tool | Let new user create layers | Y | X
-Create Layer tool | Let created layers be version editable | Y | X
-Collaborative Version Edit tool | Enable users to make layers version editable by other users | Y-R | X
-Collaborative Version Edit tool | Enable all edits to be tracked by user accounts (versioned editing) | Y | X
-Collaborative Version Edit tool | Enable administrator to activate and deactivate community editing on a layer | N |
-Append Tool | Enable user to upload large numbers of edits to a StoryLayer tracked in version history | N-R | X
-Composer | Enable user to compose geospatial narrative with styled StoryLayers, chapters, boxes and pins | Y | X
-Composer | Enable user to customize the title of the StoryLayers as they appear in their narrative, as well as determine which attributes in a StoryLayer will appear as part of the legend | Y-R | X
-Composer | Enable user to define the default playback settings of their geospatial narrative | N | X
-Composer | Enable user to create StoryPins that extend to the same time extents as StoryLayers | N |X
-Composer | Enable user to upload many StoryPins at once | NT | X
-Publisher | Enable user to publish a geospatial narrative to the public | Y | X
-Publisher | Enable user to publish a StoryLayer to the public | Y | X
-Publisher | Enable published geospatial narratives to persist styles and settings defined by user in Composer | Y | X
-Publisher | Enable published StoryLayers to persist the zoom extent, timeline and feature types as set by user who uploaded or created the StoryLayer | Y | X
-Publisher | Enable geospatial narrative or StoryLayer to be viewed on a desktop of tablet | Y | X
-Search | Enable published StoryLayers or geospatial narratives to be filtered by categories and tags | NT | X
-Search | Enable published StoryLayers or geospatial narratives to be filter by spatial and temporal filters | NT |
-Peer Review & Support | Enable users to flag content | NT | X
-Peer Review & Support | Enable users to provide threaded comments on content | NT | X
-Peer Review & Support | Enable users to rate content on a 5-star scale | NT | X
-Peer Review & Support | Enable users to send direct private messages to one another | NT | X
-Peer Review & Support | Enable users to author journal articles for all users to read | NT | X
-Peer Review & Support | Provide introductory trainings for users | NT | X
-Peer Review & Support | Provide a way for users to join a Volunteer Technical Community | NT | X
-Profile | Enable users to manage a profile that presents all of the StoryLayers, MapStories journal entries, and icons and activities a user taken the platform | NT | X
-Profile | Enable a group or organization to manage a profile that presents the users involved in their group, and their respective StorLayers, Geospatial narratives, journal entries, icons and activities taken on the platform | NT | X
+Data Importer | Import CSV files | Y | Y
+Data Importer | Importer Raster files | NT | F
+Data Importer | Enable users to download datasets | Y | Y
+Data Importer | Provide good documentation to user on importing | Y | Y-R
+Icons Commons | Upload icons as svg | NT | NT
+Icons Commons | Upload collections of icons as svg | NT | NT
+Icons Commons | Make icons available in composer | NT | NT
+Create Layer tool | Let new user create layers | Y | Y-R
+Create Layer tool | Let created layers be version editable | Y | Y
+Collaborative Version Edit tool | Enable users to make layers version editable by other users | Y-R | N
+Collaborative Version Edit tool | Enable all edits to be tracked by user accounts (versioned editing) | Y | Y
+Collaborative Version Edit tool | Enable administrator to activate and deactivate community editing on a layer | N | F
+Append Tool | Enable user to upload large numbers of edits to a StoryLayer tracked in version history | N-R | NT
+Composer | Enable user to compose geospatial narrative with styled StoryLayers, chapters, boxes and pins | Y | Y
+Composer | Enable user to customize the title of the StoryLayers as they appear in their narrative, as well as determine which attributes in a StoryLayer will appear as part of the legend | Y-R | N
+Composer | Enable user to define the default playback settings of their geospatial narrative | N | N or F
+Composer | Enable user to create StoryPins that extend to the same time extents as StoryLayers | N | F
+Composer | Enable user to upload many StoryPins at once | NT | NT
+Publisher | Enable user to publish a geospatial narrative to the public | Y | Y
+Publisher | Enable user to publish a StoryLayer to the public | Y | Y
+Publisher | Enable published geospatial narratives to persist styles and settings defined by user in Composer | Y | Y
+Publisher | Enable published StoryLayers to persist the zoom extent, timeline and feature types as set by user who uploaded or created the StoryLayer | Y | Y
+Publisher | Enable geospatial narrative or StoryLayer to be viewed on a desktop of tablet | Y | Y
+Search | Enable published StoryLayers or geospatial narratives to be filtered by categories and tags | NT | NT
+Search | Enable published StoryLayers or geospatial narratives to be filter by spatial and temporal filters | NT | NT
+Peer Review & Support | Enable users to flag content | NT | NT
+Peer Review & Support | Enable users to provide threaded comments on content | NT | NT
+Peer Review & Support | Enable users to rate content on a 5-star scale | NT | NT
+Peer Review & Support | Enable users to send direct private messages to one another | NT | NT
+Peer Review & Support | Enable users to author journal articles for all users to read | NT | NT
+Peer Review & Support | Provide introductory trainings for users | NT | NT
+Peer Review & Support | Provide a way for users to join a Volunteer Technical Community | NT | NT
+Profile | Enable users to manage a profile that presents all of the StoryLayers, MapStories journal entries, and icons and activities a user taken the platform | NT | NT
+Profile | Enable a group or organization to manage a profile that presents the users involved in their group, and their respective StorLayers, Geospatial narratives, journal entries, icons and activities taken on the platform | NT | F
