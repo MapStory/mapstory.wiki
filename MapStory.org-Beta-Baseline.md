@@ -38,7 +38,7 @@ Collaborative Version Edit tool | Enable user to manage editing permissions for 
 Collaborative Version Edit tool | Enable administrator to activate and deactivate community editing on a layer | N | F
 Append Tool | Enable user to upload large numbers of edits to a StoryLayer tracked in version history | N | N | 2
 Composer | Enable user to compose MapStory with styled StoryLayers, chapters, boxes and pins | Y | N (Y for points, not polygons) | 1
-Composer | Enable user to customize the title of the StoryLayers as they appear in their MapStory, as well as determine which attributes in a StoryLayer will appear as part of the legend | Y | N
+Composer | Enable user to customize the title of the StoryLayers as they appear in their MapStory, as well as determine which attributes in a StoryLayer will appear as part of the legend | Y | N | 1
 Composer | Enable user to create StoryPins that extend to the same time extents as StoryLayers | N | F
 Composer | Enable user to upload many StoryPins at once | Y | Y
 Publisher | Enable user to publish a MapStory to the public | Y | Y
