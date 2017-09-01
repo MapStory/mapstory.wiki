@@ -21,7 +21,7 @@ KEY:
 - F: Future release
 - 1 (high priority), 2 (lower priority), 3 (lowest priority)
 
-Component | Feature |  Live on MapStory.org | Live on Beta  
+Component | Feature |  Live on MapStory.org | Live on Beta | Priority  
 ------------ | -------------------- | ------------ | ------------ | -------------
 Data Importer | Import SHP files | Y | Y
 Data Importer | Import CSV files | Y | Y
