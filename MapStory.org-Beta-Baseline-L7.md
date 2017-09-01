@@ -25,7 +25,7 @@ Component | Feature |  Live on MapStory.org | Live on Beta | Priority
 ------------ | -------------------- | ------------ | ------------ | -------------
 Data Importer | Import SHP files | Y | Y
 Data Importer | Import CSV files | Y | Y
-Data Importer | Importer Raster files | NT | F
+Data Importer | Importer Raster files | N | F
 Data Importer | Enable users to download datasets | Y | Y
 Data Importer | Provide good documentation to user on importing | Y | Y
 Icons Commons | Upload icons as svg | NT | Y
