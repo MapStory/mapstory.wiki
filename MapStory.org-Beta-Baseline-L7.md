@@ -48,7 +48,7 @@ Publisher | Enable user to publish a StoryLayer to the public | Y | Y
 Publisher | Enable published geospatial narratives to persist styles and settings defined by user in Composer | Y | Y
 Publisher | Enable published StoryLayers to persist the zoom extent, timeline, legend and feature types as set by user who uploaded or created the StoryLayer | N | N (with Polygons) | 1
 Publisher | Enable geospatial narrative or StoryLayer to be viewed on a desktop of tablet | Y | Y
-Search | Enable published StoryLayers or geospatial narratives to be filtered by categories | NT | Y
+Search | Enable published StoryLayers or geospatial narratives to be filtered by categories | Y | Y
 Search | Enable published StoryLayers or geospatial narratives to be filtered by tags | NT | N | 2
 Search | Enable published StoryLayers or geospatial narratives to be filter by spatial and temporal filters | NT | F
 Peer Review & Support | Enable users to flag layers and stories | NT | N (Narratives) | 2
