@@ -34,7 +34,7 @@ Icons Commons | Use icons to style a story | Y | N | 2
 Create Layer tool | Let new user create layers | N | N | 1
 Create Layer tool | Let created layers be version editable by owner | N | Y
 Create Layer tool | Let created layers be version editable by other Users | N | N | 1
-Collaborative Version Edit tool | Let layers be version editable by other users | Y-R | N (Y for Polygons) | 1
+Collaborative Version Edit tool | Let layers be version editable by other users | Y | N (Y for Polygons) | 1
 Collaborative Version Edit tool | Enable all edits to be tracked by user accounts (versioned editing) | Y | Y
 Collaborative Version Edit tool | Enable user to manage editing permissions for their layer | N | F
 Collaborative Version Edit tool | Enable administrator to activate and deactivate community editing on a layer | N | F
