@@ -40,14 +40,13 @@ Collaborative Version Edit tool | Enable user to manage editing permissions for 
 Collaborative Version Edit tool | Enable administrator to activate and deactivate community editing on a layer | N | F
 Append Tool | Enable user to upload large numbers of edits to a StoryLayer tracked in version history | N | N | 2
 Composer | Enable user to compose geospatial narrative with styled StoryLayers, chapters, boxes and pins | Y | N (Y for points, not polygons) | 1
-Composer | Enable user to customize the title of the StoryLayers as they appear in their narrative, as well as determine which attributes in a StoryLayer will appear as part of the legend | Y-R | N
-Composer | Enable user to define the default playback settings of their geospatial narrative | N | N or F
+Composer | Enable user to customize the title of the StoryLayers as they appear in their narrative, as well as determine which attributes in a StoryLayer will appear as part of the legend | Y | N
 Composer | Enable user to create StoryPins that extend to the same time extents as StoryLayers | N | F
 Composer | Enable user to upload many StoryPins at once | NT | Y
 Publisher | Enable user to publish a geospatial narrative to the public | Y | Y
 Publisher | Enable user to publish a StoryLayer to the public | Y | Y
 Publisher | Enable published geospatial narratives to persist styles and settings defined by user in Composer | Y | Y
-Publisher | Enable published StoryLayers to persist the zoom extent, timeline and feature types as set by user who uploaded or created the StoryLayer | Y | N (with Polygons) | 1
+Publisher | Enable published StoryLayers to persist the zoom extent, timeline, legend and feature types as set by user who uploaded or created the StoryLayer | N | N (with Polygons) | 1
 Publisher | Enable geospatial narrative or StoryLayer to be viewed on a desktop of tablet | Y | Y
 Search | Enable published StoryLayers or geospatial narratives to be filtered by categories | NT | Y
 Search | Enable published StoryLayers or geospatial narratives to be filtered by tags | NT | N | 2
