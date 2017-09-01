@@ -19,26 +19,27 @@ KEY:
 - NT: Not Tested
 - \-R: Needs Review
 - F: Future release
+- 1 (high priority), 2 (lower priority), 3 (lowest priority)
 
 Component | Feature |  Live on MapStory.org | Live on Beta  
------------- | -------------------- | ------------ | ------------
+------------ | -------------------- | ------------ | ------------ | -------------
 Data Importer | Import SHP files | Y | Y
 Data Importer | Import CSV files | Y | Y
 Data Importer | Importer Raster files | NT | F
 Data Importer | Enable users to download datasets | Y | Y
 Data Importer | Provide good documentation to user on importing | Y | Y
 Icons Commons | Upload icons as svg | NT | Y
-Icons Commons | Upload collections of icons as svg | NT | N
-Icons Commons | Use icons to style a story | NT | N
-Create Layer tool | Let new user create layers | Y | N
+Icons Commons | Upload collections of icons as svg | NT | N | 3
+Icons Commons | Use icons to style a story | NT | N | 2
+Create Layer tool | Let new user create layers | Y | N | 1
 Create Layer tool | Let created layers be version editable by owner | Y | Y
-Create Layer tool | Let created layers be version editable by other Users | Y | N
-Collaborative Version Edit tool | Let layers be version editable by other users | Y-R | N (Y for Polygons)
+Create Layer tool | Let created layers be version editable by other Users | Y | N | 1
+Collaborative Version Edit tool | Let layers be version editable by other users | Y-R | N (Y for Polygons) | 1
 Collaborative Version Edit tool | Enable all edits to be tracked by user accounts (versioned editing) | Y | Y
 Collaborative Version Edit tool | Enable user to manage editing permissions for their layer | N | F
 Collaborative Version Edit tool | Enable administrator to activate and deactivate community editing on a layer | N | F
-Append Tool | Enable user to upload large numbers of edits to a StoryLayer tracked in version history | N-R | N
-Composer | Enable user to compose geospatial narrative with styled StoryLayers, chapters, boxes and pins | Y | N (Y for points, not polygons)
+Append Tool | Enable user to upload large numbers of edits to a StoryLayer tracked in version history | N-R | N | 2
+Composer | Enable user to compose geospatial narrative with styled StoryLayers, chapters, boxes and pins | Y | N (Y for points, not polygons) | 1
 Composer | Enable user to customize the title of the StoryLayers as they appear in their narrative, as well as determine which attributes in a StoryLayer will appear as part of the legend | Y-R | N
 Composer | Enable user to define the default playback settings of their geospatial narrative | N | N or F
 Composer | Enable user to create StoryPins that extend to the same time extents as StoryLayers | N | F
@@ -46,16 +47,16 @@ Composer | Enable user to upload many StoryPins at once | NT | Y
 Publisher | Enable user to publish a geospatial narrative to the public | Y | Y
 Publisher | Enable user to publish a StoryLayer to the public | Y | Y
 Publisher | Enable published geospatial narratives to persist styles and settings defined by user in Composer | Y | Y
-Publisher | Enable published StoryLayers to persist the zoom extent, timeline and feature types as set by user who uploaded or created the StoryLayer | Y | N (with Polygons)
+Publisher | Enable published StoryLayers to persist the zoom extent, timeline and feature types as set by user who uploaded or created the StoryLayer | Y | N (with Polygons) | 1
 Publisher | Enable geospatial narrative or StoryLayer to be viewed on a desktop of tablet | Y | Y
 Search | Enable published StoryLayers or geospatial narratives to be filtered by categories | NT | Y
-Search | Enable published StoryLayers or geospatial narratives to be filtered by tags | NT | N
+Search | Enable published StoryLayers or geospatial narratives to be filtered by tags | NT | N | 2
 Search | Enable published StoryLayers or geospatial narratives to be filter by spatial and temporal filters | NT | F
-Peer Review & Support | Enable users to flag layers and stories | NT | N (Narratives)
-Peer Review & Support | Enable users to provide threaded comments on content | NT | N (Narratives)
-Peer Review & Support | Enable users to rate content on a 5-star scale | NT | N (Narratives)
+Peer Review & Support | Enable users to flag layers and stories | NT | N (Narratives) | 2
+Peer Review & Support | Enable users to provide threaded comments on content | NT | N (Narratives) | 2
+Peer Review & Support | Enable users to rate content on a 5-star scale | NT | N (Narratives) | 2
 Peer Review & Support | Enable users to send direct private messages to one another | NT | Y
-Peer Review & Support | Enable users to author journal articles for all users to read | NT | N
+Peer Review & Support | Enable users to author journal articles for all users to read | NT | N | 2
 Peer Review & Support | Provide introductory trainings for users | NT | F
 Peer Review & Support | Provide a way for users to join a Volunteer Technical Community | NT | Y
 Profile | Enable users to manage a profile that presents all of the StoryLayers, MapStories journal entries, and icons and activities a user taken the platform | NT | Y
