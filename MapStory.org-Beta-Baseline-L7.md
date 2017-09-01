@@ -42,7 +42,7 @@ Append Tool | Enable user to upload large numbers of edits to a StoryLayer track
 Composer | Enable user to compose geospatial narrative with styled StoryLayers, chapters, boxes and pins | Y | N (Y for points, not polygons) | 1
 Composer | Enable user to customize the title of the StoryLayers as they appear in their narrative, as well as determine which attributes in a StoryLayer will appear as part of the legend | Y | N
 Composer | Enable user to create StoryPins that extend to the same time extents as StoryLayers | N | F
-Composer | Enable user to upload many StoryPins at once | NT | Y
+Composer | Enable user to upload many StoryPins at once | Y | Y
 Publisher | Enable user to publish a geospatial narrative to the public | Y | Y
 Publisher | Enable user to publish a StoryLayer to the public | Y | Y
 Publisher | Enable published geospatial narratives to persist styles and settings defined by user in Composer | Y | Y
