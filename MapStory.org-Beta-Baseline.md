@@ -1,4 +1,4 @@
-In 2015 we began a re-engineering of the MapStory prototype site which had previously soft launched in April 2012 and opened up for public registration in January 2013. This table represents the features checklist that informed the "MapStory Beta" re-engineering effort, which we aim to stamp as a 0.1.0 release in April, 2017. The [Roadmap] (https://github.com/MapStory/mapstory/wiki/MapStory.org-Road-Map) represents the development agenda for further releases beyond the 0.1.0 baseline in 2017.
+In 2015 we began a re-engineering of the MapStory prototype site which had previously soft launched in April 2012 and opened up for public registration in January 2013. This table represents the features checklist that informed the "MapStory Beta" re-engineering effort, which we aim to stamp as a 0.1.0 release in April, 2017. The ([Roadmap](https://github.com/MapStory/mapstory/wiki/MapStory.org-Road-Map)) represents the development agenda for further releases beyond the 0.1.0 baseline in 2017.
 
 There are 10 current ‘core components’ that encompass the Beta 0.1.0 release:
 
