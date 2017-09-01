@@ -16,7 +16,6 @@ There are 10 current ‘core components’ that encompass the Beta 0.1.0 release
 KEY:
 - Y: Functionality works
 - N: Functionality not working
-- NT: Not Tested
 - \-R: Needs Review
 - F: Future release
 - 1 (high priority), 2 (lower priority), 3 (lowest priority)
@@ -39,24 +38,24 @@ Collaborative Version Edit tool | Enable all edits to be tracked by user account
 Collaborative Version Edit tool | Enable user to manage editing permissions for their layer | N | F
 Collaborative Version Edit tool | Enable administrator to activate and deactivate community editing on a layer | N | F
 Append Tool | Enable user to upload large numbers of edits to a StoryLayer tracked in version history | N | N | 2
-Composer | Enable user to compose geospatial narrative with styled StoryLayers, chapters, boxes and pins | Y | N (Y for points, not polygons) | 1
-Composer | Enable user to customize the title of the StoryLayers as they appear in their narrative, as well as determine which attributes in a StoryLayer will appear as part of the legend | Y | N
+Composer | Enable user to compose MapStory with styled StoryLayers, chapters, boxes and pins | Y | N (Y for points, not polygons) | 1
+Composer | Enable user to customize the title of the StoryLayers as they appear in their MapStory, as well as determine which attributes in a StoryLayer will appear as part of the legend | Y | N
 Composer | Enable user to create StoryPins that extend to the same time extents as StoryLayers | N | F
 Composer | Enable user to upload many StoryPins at once | Y | Y
-Publisher | Enable user to publish a geospatial narrative to the public | Y | Y
+Publisher | Enable user to publish a MapStory to the public | Y | Y
 Publisher | Enable user to publish a StoryLayer to the public | Y | Y
-Publisher | Enable published geospatial narratives to persist styles and settings defined by user in Composer | Y | Y
+Publisher | Enable published MapStories to persist styles and settings defined by user in Composer | Y | Y
 Publisher | Enable published StoryLayers to persist the zoom extent, timeline, legend and feature types as set by user who uploaded or created the StoryLayer | N | N (with Polygons) | 1
-Publisher | Enable geospatial narrative or StoryLayer to be viewed on a desktop of tablet | Y | Y
-Search | Enable published StoryLayers or geospatial narratives to be filtered by categories | Y | Y
-Search | Enable published StoryLayers or geospatial narratives to be filtered by tags | Y | N | 2
-Search | Enable published StoryLayers or geospatial narratives to be filter by spatial and temporal filters | N | F
-Peer Review & Support | Enable users to flag layers and stories | N (Narratives) | N (Narratives) | 2
-Peer Review & Support | Enable users to provide threaded comments on content | N (Narratives) | N (Narratives) | 2
-Peer Review & Support | Enable users to rate content on a 5-star scale | N (Narratives) | N (Narratives) | 2
+Publisher | Enable MapStory or StoryLayer to be viewed on a desktop of tablet | Y | Y
+Search | Enable published StoryLayers or MapStories to be filtered by categories | Y | Y
+Search | Enable published StoryLayers or MapStories to be filtered by tags | Y | N | 2
+Search | Enable published StoryLayers or MapStories to be filter by spatial and temporal filters | N | F
+Peer Review & Support | Enable users to flag layers and stories | N (MapStories) | N (MapStories) | 2
+Peer Review & Support | Enable users to provide threaded comments on content | N (MapStories) | N (MapStories) | 2
+Peer Review & Support | Enable users to rate content on a 5-star scale | N (MapStories | N (MapStories) | 2
 Peer Review & Support | Enable users to send direct private messages to one another | N | Y
 Peer Review & Support | Enable users to author journal articles for all users to read | Y | N | 2
 Peer Review & Support | Provide introductory trainings for users | Y | Y
 Peer Review & Support | Provide a way for users to join a Volunteer Technical Community | Y | Y
-Profile | Enable users to manage a profile that presents all of the StoryLayers, MapStories journal entries, and icons and activities a user taken the platform | N (Activities) | Y
-Profile | Enable a group or organization to manage a profile that presents the users involved in their group, and their respective StorLayers, Geospatial narratives, journal entries, icons and activities taken on the platform | N | F
+Profile | Enable users to manage a profile that presents all of the StoryLayers, MapStories, journal entries, and icons and activities a user taken the platform | N (Activities) | Y
+Profile | Enable a group or organization to manage a profile that presents the users involved in their group, and their respective StorLayers, MapStories, journal entries, icons and activities taken on the platform | N | F
