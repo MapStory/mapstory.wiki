@@ -16,7 +16,6 @@ There are 10 current ‘core components’ that encompass the Beta 0.1.0 release
 KEY:
 - Y: Functionality works
 - N: Functionality not working
-- \-R: Needs Review
 - F: Future release
 - 1 (high priority), 2 (lower priority), 3 (lowest priority)
 
