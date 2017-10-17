@@ -4,4 +4,4 @@ Contact [@glynnis](http://github.com/glynnis) if you see specific areas that nee
 
 [<img src="https://cloud.githubusercontent.com/assets/1529366/21276373/ba0812d4-c396-11e6-9b29-1f00d47b1ef6.png">](https://cloud.githubusercontent.com/assets/1529366/21276373/ba0812d4-c396-11e6-9b29-1f00d47b1ef6.png)
 
-Click [here] (https://github.com/MapStory/mapstory/wiki/Template-Locations) to find Template Locations and [here] (https://github.com/MapStory/mapstory/wiki/Permissions-Table) to see the Permissions Table .
+Click [here](https://github.com/MapStory/mapstory/wiki/Template-Locations) to find Template Locations and [here](https://github.com/MapStory/mapstory/wiki/Permissions-Table) to see the Permissions Table .
