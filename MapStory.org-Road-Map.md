@@ -5,7 +5,7 @@ This road map presents the full scope of work for releases after the 0.1.0 relea
  - [Infrastructure Improvements](https://github.com/MapStory/mapstory/wiki/Quality-Assurance#Infrastructure-Improvements)
  - [Data Migration Completion](https://github.com/MapStory/mapstory/wiki/Quality-Assurance#Data-Migration-Completion)
  - [Github Management](https://github.com/MapStory/mapstory/wiki/Quality-Assurance#Github-Management)
-1. [[Story Composer, Viewer & Details Page Improvements]]
+1. [Story Composing & Publishing Improvements](https://github.com/MapStory/mapstory/wiki/Story-Composing-&-Publishing-Improvements)
  - [Storytelling Templates](https://github.com/MapStory/mapstory/wiki/Story-Composer%2C-Viewer-%26-Details-Page-Improvements#storytelling-templates)
  - [Composer UX enhancements separate from the Templates](https://github.com/MapStory/mapstory/wiki/Story-Composer%2C-Viewer-%26-Details-Page-Improvements#composer-ux-enhancements-separate-from-the-templates)
  - [Museum Mode + Playlists](https://github.com/MapStory/mapstory/wiki/Story-Composer%2C-Viewer-%26-Details-Page-Improvements#composer-ux-enhancements-separate-from-the-templates)
