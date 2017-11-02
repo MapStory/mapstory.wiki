@@ -23,7 +23,7 @@ This road map presents the full scope of work for releases after the 0.1.0 relea
 1. [Explore & Content Discovery Improvements](https://github.com/MapStory/mapstory/wiki/Explore-&-Content-Discovery-Improvements)
  - [Add Geospatial and Temporal Search to Aid in Discovery](https://github.com/MapStory/mapstory/wiki/Explore-%26-Content-Discovery-Improvements#add-geospatial-and-temporal-search-to-aid-in-discovery)
  - [Add "related" hooks to MapStory and StoryLayer detail pages](https://github.com/MapStory/mapstory/wiki/Explore-%26-Content-Discovery-Improvements#Add-"related"-hooks-to-MapStory-and-StoryLayer-detail-pages)
-1. [[Profiles & Social Features]]
+1. [Profiles & Social Features](https://github.com/MapStory/mapstory/wiki/Profiles-&-Social-Features)
  - [Individual Profiles](https://github.com/MapStory/mapstory/wiki/Profiles-%26-Social-Features#individual-profiles)
  - [Organization Profiles](https://github.com/MapStory/mapstory/wiki/Profiles-%26-Social-Features#organization-profiles)
  - [Community Blog](https://github.com/MapStory/mapstory/wiki/Profiles-&-Social-Features#community-blog)
