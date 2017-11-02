@@ -28,7 +28,7 @@
 
 **[[MapStory.org Road Map]]**
 * [[Quality Assurance]]
-* [[Story Composing & Publishing Improvements]]
+* [Story Composing & Publishing Improvements](https://github.com/MapStory/mapstory/wiki/Story-Composing-&-Publishing-Improvements)
 * [[Community Editing Improvements]]
 * [Data Import & Management Improvements](https://github.com/MapStory/mapstory/wiki/Data-Import-&-Management-Improvements)
 * [Explore & Content Discovery Improvements](https://github.com/MapStory/mapstory/wiki/Explore-&-Content-Discovery-Improvements)
