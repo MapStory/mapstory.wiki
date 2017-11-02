@@ -31,7 +31,7 @@
 * [[Story Composing & Publishing Improvements]]
 * [[Community Editing Improvements]]
 * [[Data Import & Management Improvements]]
-* [[Explore & Content Discovery Improvements]]
+* [Explore & Content Discovery Improvements](https://github.com/MapStory/mapstory/wiki/Explore-&-Content-Discovery-Improvements)
 * [Profiles & Social Features](https://github.com/MapStory/mapstory/wiki/Profiles-&-Social-Features)
 * [[Next Plateau]]
 * [[Developer Community]]
