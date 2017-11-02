@@ -5,7 +5,7 @@ Storytelling templates will make it easier for a storyteller to compose and publ
 
 _What kind of MapStory do you want to tell?:_ The following statements describe the most common different types of scenarios we imagine storytellers being in.
 
-- As a user I want complete control over my story. Just show me everything of what’s possible! (Current composer design)
+- _Base:_ As a user I want complete control over my story. Just show me everything of what’s possible! (Current composer design)
 - _StoryPin-Centered:_ My story aims to show just a handful of key events. I have media and text for each of these events. Therefore, I need template options that makes it easy to create StoryPins, and let me pick nice base layers(s) as background for the StoryPins displayed (Rey’s “A” Templates).
 - _Feature-centered and static:_ My story aims to present lots of features at a single point in time. I get that MapStory is about change-over-time, but really I just need a static map that represents a single point in time. (Rey’s “B-1”)
 - _Feature-Centered and Dynamic:_ My story aims to present layer features as they change over time. All that other stuff - frames, pins - is less important (Rey’s “B-2”).
