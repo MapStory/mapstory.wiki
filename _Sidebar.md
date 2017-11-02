@@ -32,7 +32,7 @@
 * [[Community Editing Improvements]]
 * [[Data Import & Management Improvements]]
 * [[Explore & Content Discovery Improvements]]
-* [[Profiles & Social Features]]
+* [Profiles & Social Features]
 * [[Next Plateau]]
 * [[Developer Community]]
 
