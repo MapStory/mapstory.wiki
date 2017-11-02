@@ -11,7 +11,7 @@ _What kind of MapStory do you want to tell?:_ The following statements describe 
 - _Feature-Centered and Dynamic:_ "My story aims to present layer features as they change over time. All that other stuff - frames, pins - is less important" (Rey’s “B-2”).
 - _Feature-Centered and Mixed:_ "My storm aims to present layer features as they change over time on top of another layer that doesn’t change. For example, I want to show an explorer’s journey animate over a historic print map" (Rey’s “B-3”).
 - _Timeline-Centered_ "My story is really about showing lots of features on a timeline. The map is important too, but I’m more interested in the timeline showing my events" (Rey’s “B-4” templates).
-- _Aspirational!_: "For my story, on want the features on-the-map to interact with charts or graphs (statistical data) off the map" (Rey's C templates).
+- _Aspirational!_: "For my story, I want the features on-the-map to interact with charts or graphs (statistical data) off the map" (Rey's C templates).
 
 **Template Concepts that Achieve the User Statements**
 - See Rey designs.
