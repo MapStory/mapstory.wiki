@@ -8,7 +8,7 @@ This road map presents the full scope of work for releases after the 0.1.0 relea
 1. [Story Composing & Publishing Improvements](https://github.com/MapStory/mapstory/wiki/Story-Composing-&-Publishing-Improvements)
  - [Storytelling Templates](https://github.com/MapStory/mapstory/wiki/Story-Composing-&-Publishing-Improvements#storytelling-templates)
  - [Museum Mode + Playlists](https://github.com/MapStory/mapstory/wiki/Story-Composing-&-Publishing-Improvements#museum-mode--playlists)
- - [Improvements for the MapStory Viewer & Story Details Page](https://github.com/MapStory/mapstory/wiki/Story-Composer%2C-Viewer-%26-Details-Page-Improvements#improvements-for-the-mapstory-viewer--story-details-page)
+ - [Improvements for the MapStory Viewer & Story Details Page](https://github.com/MapStory/mapstory/wiki/Story-Composing-&-Publishing-Improvements#improvements-for-the-mapstory-viewer--story-details-page)
 1. [[Layer Editor, Viewer & Details Page Improvements]]
  - [Layer Editor Improvements](https://github.com/MapStory/mapstory/wiki/Layer-Editor%2C-Viewer-%26-Details-Page-Improvements#layer-editor-improvements)
  - [Layer Viewer & Layer Details Page Improvements](https://github.com/MapStory/mapstory/wiki/Layer-Editor%2C-Viewer-%26-Details-Page-Improvements#layer-viewer--detail-page-improvements)
