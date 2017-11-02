@@ -30,7 +30,7 @@
 * [[Quality Assurance]]
 * [[Story Composing & Publishing Improvements]]
 * [[Community Editing Improvements]]
-* [[Data Import & Management Improvements]]
+* [Data Import & Management Improvements](https://github.com/MapStory/mapstory/wiki/Data-Import-&-Management-Improvements)
 * [Explore & Content Discovery Improvements](https://github.com/MapStory/mapstory/wiki/Explore-&-Content-Discovery-Improvements)
 * [Profiles & Social Features](https://github.com/MapStory/mapstory/wiki/Profiles-&-Social-Features)
 * [[Next Plateau]]
