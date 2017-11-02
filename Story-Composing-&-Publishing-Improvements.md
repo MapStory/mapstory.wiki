@@ -3,7 +3,7 @@ Storytelling templates will make it easier for a storyteller to compose and publ
 
 **Template User Story Statements**
 
-_What kind of MapStory do you want to tell?:_
+_What kind of MapStory do you want to tell?:_The following statements describe the most common different types of scenarios we imagine storytellers being in.
 
 - As a user I want complete control over my story. Just show me everything of what’s possible! (Current composer design)
 - _StoryPin-Centered:_ My story aims to show just a handful of key events. I have media and text for each of these events. Therefore, I need template options that makes it easy to create StoryPins, and let me pick nice base layers(s) as background for the StoryPins displayed (Rey’s “A” Templates).
