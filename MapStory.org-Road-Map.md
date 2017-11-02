@@ -13,7 +13,7 @@ This road map presents the full scope of work for releases after the 0.1.0 relea
  - [Layer Repositories](https://github.com/MapStory/mapstory/wiki/Community-Editing-Improvements#layers-as-repositories)
  - [The editing experience](https://github.com/MapStory/mapstory/wiki/Community-Editing-Improvements#the-editing-experience)
  - [Layer viewer and detail pages](https://github.com/MapStory/mapstory/wiki/Community-Editing-Improvements#layer-viewer--detail-page-improvements)
-1. [[Data Import & Management Improvements]]
+1. [Data Import & Management Improvements](https://github.com/MapStory/mapstory/wiki/Data-Import-&-Management-Improvements)
  - [Initiative Driven Importer](https://github.com/MapStory/mapstory/wiki/Data-Import-&-Management-Improvements#initiative-driven-importer)
  - [Gazetteer](https://github.com/MapStory/mapstory/wiki/Data-Import-%26-Management-Improvements#gazetteer)
  - [Layer Editing Rules](https://github.com/MapStory/mapstory/wiki/Data-Import-&-Management-Improvements#layer-editing-rules)
