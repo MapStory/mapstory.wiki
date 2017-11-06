@@ -4,7 +4,7 @@
 - Let users control the order and display of their StoryLayers and MapStories on their profile
 - Let me see my notifications in a profile section, as well as just by email.
 
-### Organization Profiles
+### Organization / Initiative Profiles
 
 For Organization Pages, the goal is to promote participation by organizations who are thinking in terms of curating an organization page over the long term, not as a short term project management tool. Users that simply want to pool content under an Organization heading can use Tags for that.
  
@@ -62,6 +62,8 @@ The community blog is designed as a place for all registered users to author pos
  - Let administrator add tags to any post
  - Let administrator set select posts as "featured", which keeps them at the top despite publishing date
  - Let reader target posts by clicking on tags and filtering content
+
+Once an Organization Page baseline exists, the code can be used to create a similar baseline for an Initiative Page. Initiative Pages will be similar to Organization Pages, but rather than represent the identity of an organization or company, they will represent the identity of a priority content "area" that the MapStory Foundation is promoting. Initiative Pages will be run by "leads" set by the MapStory Foundation. In future, Initiative Pages will likely emerge features distinct from Organization Pages that are appropriate for building community and promoting 'crowdsourcing' (i.e. leaderboards, activity stats, etc). Also, Initiative Pages will tie into the "Initiative Driven Importer" work that will increasingly make Initiative "content" more rule based and automatic, rather than arbitrary and manually defined as it currently is.
 
 ### Notifications
 - Let user control whether they are notified by email, or via my personal profile, about certain actions that occur on MapStory.org
