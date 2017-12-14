@@ -4,15 +4,15 @@ The first goal is to provide the minimum baseline of community editing in MapSto
 
 - upload a layer and have it be "community editable" by any logged in user
 - Generate a unique geogig repo for each layer
-- Click "edit features" from a layer detail page and be taken into the maploom-based editing interface
+- Click "edit features" from a layer detail page and be taken into the maploom-based editing interface (_use of current maploom editor until a story-tools based redesign is built upon user feedback_)
 - Click on a feature to see its attribute information
 - Click on a table view to see all attribute information at once in a table
 - Add or delete a feature
 - Modify the geometry or attribute information for a feature
 - See all additions/deletions/modifications in an Edit History log
 - Zoom to a feature from the edit history log
-- See the before/after div for a feature that has been edited
-- Have layer edits appear in the updated playback for the layer
+- See the before/after diff for a feature that has been edited
+- Have layer edits persist to the updated playback for the layer in the layer viewer
 - Have an edit history on the layer detail page that shows how often the layer has been edited and by what users.
 
 ## Layers as repositories
