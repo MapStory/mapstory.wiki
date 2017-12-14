@@ -15,7 +15,7 @@ The first goal is to provide the minimum baseline of community editing in MapSto
 - Have layer edits appear in the updated playback for the layer
 - Have an edit history on the layer detail page that shows how often the layer has been edited and by what users.
 
-### Layers as repositories
+## Layers as repositories
 
 The key conceptual shift for the next generation editing implementation is that a single StoryLayer in MapStory is, in effect, a repository of its own. This enables workflows for _layer creators_ and _layer editors_ as follows:
 
@@ -35,7 +35,7 @@ _Layer editors_:
 4. When the user is ready, they can "submit" their edits (similar to a pull request). Depending on the permissions that have been set by the Layer Owner, these edits could be automatically added to the layer, or added after review. If automatic, the user should see their edits immediately after submission without having to refresh. If review, user should receive a notification when their edits have been approved.
 5. The user could also save the edits in that sandbox session and return later to submit them.
 
-### The editing experience 
+## The editing experience 
 
 Users have expressed a desire to build on the existing editing experience in the following ways. Please see [this doc](https://docs.google.com/document/d/1dpz921eR3Sxb9duHVbY0MsqA3LxjNinfOyjzqGjhhn4/edit?usp=sharing) for a complete set of Layer Editing userstories: 
 
@@ -51,7 +51,7 @@ Users have expressed a desire to build on the existing editing experience in the
 - Allow users to add notes about their edits. For example, an editor may want to note that evidence they have to support an edit, or uncertainty that they have despite making an edit.
 - Stretch Goal: Users should be able to pick and choose a style (i.e. lens) they want to view data in during an editing session. This will require creating some kind of style creator in the editor as well. So an editor could generate a style, save it and share it for others to apply to the layer when they are viewing or editing a layer.
 
-### Layer Viewer & Detail Page Improvements
+## Layer Viewer & Detail Page Improvements
 
 - When gazetteer work is done, FeatureBoxes should also include “did you know” info
 - Show the frequency and density of edits on a layer (like the Github heatmap and sparklines on repos and user profiles) on the viewer page, and provide similar summary information on the Layer card.
@@ -60,13 +60,13 @@ Users have expressed a desire to build on the existing editing experience in the
 - Let a viewer toggle the basemap they are viewing the layer in
 - Stretch Goal: Let a viewer select the style or "lens" they want to view the layer data in.
 
-### Implications for stories
+## Implications for stories
 
 - In the area on MapStory detail page where we list the layers used, the "story owner" view of the page should have information on the latest edit updates to the layer and an option to "use the latest version of the layer". 
 - A story owner could also opt to get notifications whenever a layer they use in their story is edited/updated
 - A story owner could also select to "automatically update my story when layers I used are updated". The default would be for the story to use the version of the layer as it was when the story was published and only be changed if the storyteller manually decides to update. Updating layer versions could very well disrupt alignment with StoryPins, StoryFrames and other elements of the story that that storyteller will need to be address to make sure their story looks correct.
 
-### Administrative powers
+## Administrative powers
 
 - Administrators can change editing powers on a layer (i.e. change edit-by-all to edit-by-owner only)
 - Administrators can roll back layers to previous versions
