@@ -1,4 +1,18 @@
-The current layer editor uses the MapLoom interface and lets a user do simple add, edit and delete of features. With the advent of a stable Geogig 1.1.1 release we can now introduce community editing into MapStory as we've always imagined. Below is the overall vision/spec for full community editing in MapStory. This needs to be translated into wireframes, designs and ultimately a development plan.
+## MVP Spec for Layer Editing
+
+The first goal is to provide the minimum baseline of community editing in MapStory so that users can begin to edit layers and provide evidence to inform future redesign and improvement. Therefore, a user should be able to:
+
+- upload a layer and have it be "community editable" by any logged in user
+- Click "edit features" from a layer detail page and be taken into the maploom-based editing interface
+- Click on a feature to see its attribute information
+- Click on a table view to see all attribute information at once in a table
+- Add or delete a feature
+- Modify the geometry or attribute information for a feature
+- See all additions/deletions/modifications in an Edit History log
+- Zoom to a feature from the edit history log
+- See the before/after div for a feature that has been edited
+- Have layer edits appear in the updated playback for the layer
+- Have an edit history on the layer detail page that shows how often the layer has been edited and by what users.
 
 ### Layers as repositories
 
