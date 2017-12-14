@@ -3,6 +3,7 @@
 The first goal is to provide the minimum baseline of community editing in MapStory so that users can begin to edit layers and provide evidence to inform future redesign and improvement. Therefore, a user should be able to:
 
 - upload a layer and have it be "community editable" by any logged in user
+- Generate a unique geogig repo for each layer
 - Click "edit features" from a layer detail page and be taken into the maploom-based editing interface
 - Click on a feature to see its attribute information
 - Click on a table view to see all attribute information at once in a table
@@ -16,7 +17,7 @@ The first goal is to provide the minimum baseline of community editing in MapSto
 
 ### Layers as repositories
 
-The key conceptual shift to make is that a single StoryLayer in MapStory is, in effect, a repository of its own. This enables workflows for _layer creators_ and _layer editors_ as follows:
+The key conceptual shift for the next generation editing implementation is that a single StoryLayer in MapStory is, in effect, a repository of its own. This enables workflows for _layer creators_ and _layer editors_ as follows:
 
 _Layer creators_:
 
