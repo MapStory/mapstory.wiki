@@ -5,8 +5,8 @@
 - Audit current error messages and improve to ease user frustration and confusion.
 
 ### Infrastructure Improvements
-- Get back up to core GeoNode
-- Get back up to latest on OS-Geo Importer
+- ~~Get back up to core GeoNode~~
+- ~~Get back up to latest on OS-Geo Importer~~
 - Fix build process to work better with OS-Geo Importer
 - Get up to latest Geogig release (1.1)
 - Get up to appropriate Geoserver version
