@@ -32,21 +32,21 @@ We want to encourage Organization Pages that are long-standing, rather than lots
  
 Organization Page requirements:
   - A pre-req is that multiple authors be able to be assigned as authors of a story. This will enable an organization to represent a story as being by a storyteller, and by the Organization. This will also be helpful in situations where an agency or organization funds someone to produce stories. They will be able to be credited as an organization owner/author of the story.
-  - Org Profiles would display all of an organization's layers, all their researchers’ stories, and would serve as a good outreach mechanism to disseminate their research and show their progress and effort
-  - The organization profile should be at a simple URL, like www.mapstory.org/OrgName
+  - ~~Org Profiles would display all of an organization's layers, all their researchers’ stories, and would serve as a good outreach mechanism to disseminate their research and show their progress and effort~~
+  - ~~The organization profile should be at a simple URL, like www.mapstory.org/OrgName~~
   - Organization Page can be created by using a subscription/payment page directly on MapStory
-  - A user should be able to be given "admin rights" over an Organization Profile. This empowers them to edit the Organization Page profile and add storytellers to the profile. Similar function to a Facebook organization page.
-  - The Org profile design should feel like a "home page for an organization". We should consider a nice carousel for layers and stories the Org wants to feature.
-  - Admins can add storytellers to the profile
-  - Admin should be able to:
-    - Add content to the "Featured Content" area (other users' StoryLayers and MapStories)
-    - Removing or deleting/undoing any of the above
-  - Organization Page should have an avatar that Admin can customize
-  - Organization Page should have a place to put "about" information about the Organization
-  - Organization Page should provide a place to link to social media accounts and other "links"
-  - Organization Page should have an activity feed
-  - Organization Page should show icons uploaded and tied to the organization account.
-  - Org Pages should be discoverable in general Search
+  - ~~A user should be able to be given "admin rights" over an Organization Profile. This empowers them to edit the Organization Page profile and add storytellers to the profile. Similar function to a Facebook organization page.~~
+  - ~~The Org profile design should feel like a "home page for an organization". We should consider a nice carousel for layers and stories the Org wants to feature.~~
+  - ~~Admins can add storytellers to the profile~~
+  - ~~Admin should be able to:~~
+    - ~~Add content to the "Featured Content" area (other users' StoryLayers and MapStories)
+    - Removing or deleting/undoing any of the above~~
+  - ~~Organization Page should have an avatar that Admin can customize~~
+  - ~~Organization Page should have a place to put "about" information about the Organization~~
+  - ~~Organization Page should provide a place to link to social media accounts and other "links"~~
+  - ~~Organization Page should have an activity feed~~
+  - ~~Organization Page should show icons uploaded and tied to the organization account.~~
+  - ~~Org Pages should be discoverable in general Search~~
   - Stretch goal: Provide organization profile owners with an "analytics digest" that can be shared with Org Page administrators. The analytics would provide intel on use of layers by users across the site, edit history, stories published, data downloads, and other items of interest to Org Page administrators as we learn needs over time. This is an "Org Page" specific set of notifications.
 
 Once an Organization Page baseline exists, the code can be used to create a similar baseline for an Initiative Page. Initiative Pages will be similar to Organization Pages, but rather than represent the identity of an organization or company, they will represent the identity of a priority content "area" that the MapStory Foundation is promoting. Initiative Pages will be run by "leads" set by the MapStory Foundation. In future, Initiative Pages will likely emerge features distinct from Organization Pages that are appropriate for building community and promoting 'crowdsourcing' (i.e. leaderboards, activity stats, etc). Also, Initiative Pages will tie into the "[Initiative Driven Importer](https://github.com/MapStory/mapstory/wiki/Data-Import-&-Management-Improvements#initiative-driven-importer)" work that will increasingly make Initiative "content" more rule-based and automatic, rather than arbitrary and manually defined as it currently is.
