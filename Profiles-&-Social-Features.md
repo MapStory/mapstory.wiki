@@ -39,8 +39,8 @@ Organization Page requirements:
   - ~~The Org profile design should feel like a "home page for an organization". We should consider a nice carousel for layers and stories the Org wants to feature.~~
   - ~~Admins can add storytellers to the profile~~
   - ~~Admin should be able to:~~
-    - ~~Add content to the "Featured Content" area (other users' StoryLayers and MapStories)
-    - Removing or deleting/undoing any of the above~~
+    - ~~Add content to the "Featured Content" area (other users' StoryLayers and MapStories)~~
+    - ~~Removing or deleting/undoing any of the above~~
   - ~~Organization Page should have an avatar that Admin can customize~~
   - ~~Organization Page should have a place to put "about" information about the Organization~~
   - ~~Organization Page should provide a place to link to social media accounts and other "links"~~
