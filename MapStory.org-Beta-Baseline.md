@@ -29,7 +29,7 @@ Data Importer | Provide good documentation to user on importing | Y | Y
 Icons Commons | Upload icons as svg | Y | Y
 Icons Commons | Upload collections of icons as svg | N | N | 3
 Icons Commons | Use icons to style a story | Y | N | 2
-Create Layer tool | Let new user create layers | N | N | 1
+Create Layer tool | Let new user create layers | Y | Y | 1
 Create Layer tool | Let created layers be version editable by owner | N | Y
 Create Layer tool | Let created layers be version editable by other Users | N | N | 1
 Collaborative Version Edit tool | Let layers be version editable by other users | Y | Y | 1
