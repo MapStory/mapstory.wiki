@@ -31,7 +31,7 @@ Icons Commons | Upload collections of icons as svg | N | N | 3
 Icons Commons | Use icons to style a story | Y | N | 2
 Create Layer tool | Let new user create layers | Y | Y | 1
 Create Layer tool | Let created layers be version editable by owner | Y | Y
-Create Layer tool | Let created layers be version editable by other Users | Y | Y | 1
+Create Layer tool | Let created layers be version editable by other Users | N | N | 1
 Collaborative Version Edit tool | Let layers be version editable by other users | Y | Y | 1
 Collaborative Version Edit tool | Enable all edits to be tracked by user accounts (versioned editing) | Y | Y
 Collaborative Version Edit tool | Enable user to manage editing permissions for their layer | N | F
