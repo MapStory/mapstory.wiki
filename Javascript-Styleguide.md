@@ -34,8 +34,10 @@ for ( i = 0; i < length; i++ ) {
   // statements
 }
 ```
-    - Exceptions
-      ```
+
+- Exceptions
+
+```
 // Functions with callbacks
 foo(function() {
   // Note there is no extra space between the first paren
@@ -60,7 +62,7 @@ if ( !("foo" in obj) ) {
 }
 ```
   - Use only one `var` per scope (function) or one `var` for each variable. Don't mix the two.
-  ```
+```
 // Bad
 var foo = "",
   bar = "";
@@ -81,9 +83,9 @@ var // Comment on these
 foo = "",
 bar = "",
 quux;
-  ```
-  - `var` statements should always be in the beginning of their respective scope (function).
-  ```
+```
+- `var` statements should always be in the beginning of their respective scope (function).
+```
 // Bad
 function foo() {
 
@@ -100,9 +102,9 @@ function foo() {
 
   // all statements after the variables declarations.
 }
-  ```
-  - Use UpperCamelCase for constructor declaration
-  ```
+```
+- Use UpperCamelCase for constructor declaration
+```
 function FooBar( options ) {
   this.options = options;
 }
@@ -117,7 +119,7 @@ function FooBar( options ) {
       - Object: `typeof variable === "object"`
       - Array: `Array.isArray( arrayLikeObject )`
   - Naming conventions:
-    ```
+```
 // Naming strings
 
 `dog` is a string
@@ -144,4 +146,4 @@ ConstructorNamesLikeThis;
 EnumNamesLikeThis;
 methodNamesLikeThis;
 SYMBOLIC_CONSTANTS_LIKE_THIS;
-    ```
+```
