@@ -10,7 +10,7 @@ To enable scaling and long-term sustainability, the existing composer needs to b
      - StoryFrames define the zoom radius on the map during given time intervals throughout the chapter. A storyteller can choose to have multiple StoryFrames in a chapter, or to have one 1 StoryFrame (meaning, the story won't change zoom radius at all during the chapter)
      - StoryPins are pop-ups separate from the data in the layers that a storyteller adds. The goal of a StoryPin is to add additional nuance and context to their story. StoryPins can have text, image or video content and have a beginning and end date. A storyteller can determine if their story should pause when a StoryPin pops up, or if it should keep playing.
      - Infoboxes are the pop-ups on a feature from a layer showing the feature attribute information.
-     - Legend shows the layers that are used in the chapter and the meaning of any color styles
+     - Legend shows the layers that are used in the chapter and the meaning of any color styles. Storyteller should be able to customize how the layer name and attribute name appear in their legend.
      - Timeline shows the date as data from the layers plays through time.
   - Enable user to customize the title of the StoryLayers as they appear in their MapStory, as well as the attributes and attribute names from the StoryLayer that will appear as part of the legend
   - Enable user to upload many StoryPins at once
