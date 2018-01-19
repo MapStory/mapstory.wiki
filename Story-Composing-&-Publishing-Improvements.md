@@ -1,3 +1,10 @@
+## Rewrite existing Composer in StoryTools w/ new UI
+
+
+
+
+## Next Gen Composer Requirements
+
 ### Storytelling Templates
 Storytelling templates will make it easier for a storyteller to compose and publish a mapstory that communicates what the storyteller intends to communicate.
 
