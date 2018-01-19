@@ -14,7 +14,7 @@ To enable scaling and long-term sustainability, the existing composer needs to b
      - Timeline shows the date as data from the layers plays through time.
   - Enable user to upload many StoryPins at once
   - Enable user to control how StoryLayers behave on "playback", i.e. as cumulative, interval or instant
-  - Enable user to publish a MapStory to the public and be played on mapstory.org or as an embed
+  - Enable user to publish a MapStory to the public and be played on mapstory.org in small or full screen, or as an embed on a third party site
   - Enable published MapStories to be played on a continuous loop
   - Enable user to save a story as "draft" before publishing
   - Enable a user to return a published story to "draft" to make changes, and to republish their story
