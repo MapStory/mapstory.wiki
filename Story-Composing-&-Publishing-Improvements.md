@@ -60,9 +60,7 @@ These UX enhancements to composer respond to user pain points with the existing 
 - Provide advice to users on styles that work well with particular types of layers
 edit story in CSS which is directly editable, for users that are comfortable with CSS
 
-### Museum Mode + Playlists
-Museum Mode means that a mapstory can be played from start to finish - across multiple chapters if the story has multiple chapters - without any user interaction. Its ideal for a museum display setting where viewers won’t be using a mouse.
-
+### Playlists
 A playlist is several mapstories strung together. So, in a museum display setting you could have several mapstories be playing on a continuous loop without user interaction. 
 
 Ideally, a user could “create” a playlist from their Profile or Organization Page. Creating a playlist would involve giving the playlist itself a name, and selecting the mapstories that will be part of the playlist, and saving. The playlist would then appear on the Profile or Organization Page where visitors of the Profile or Organization Page could play it themselves.
