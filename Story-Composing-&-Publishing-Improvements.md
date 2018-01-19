@@ -13,11 +13,11 @@ To enable scaling and long-term sustainability, the existing composer needs to b
      - Legend shows the layers that are used in the chapter and the meaning of any color styles
      - Timeline shows the date as data from the layers plays through time.
   - Enable user to customize the title of the StoryLayers as they appear in their MapStory, as well as the attributes and attribute names from the StoryLayer that will appear as part of the legend
-  - Enable user to create StoryPins that extend to the same time extents as StoryLayers	
   - Enable user to upload many StoryPins at once
   - Enable user to publish a MapStory to the public and be played on mapstory.org or as an embed
-  - Enable published MapStories to persist styles and settings defined by user in Composer
   - Enable published MapStories to be played on a continuous loop
+  - Enable user to save a story as "draft" before publishing
+  - Enable a user to return a published story to "draft" to make changes, and to republish their story
 
 ## Next Gen Composer Requirements
 
