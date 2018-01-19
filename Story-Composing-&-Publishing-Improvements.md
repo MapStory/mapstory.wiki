@@ -5,7 +5,7 @@ To enable scaling and long-term sustainability, the existing composer needs to b
   - Enable user to compose MapStory with metadata, Chapter Info, styled StoryLayers, multiple chapters, StoryFrames, StoryPins, Infoboxes, Legend and Timeline
      - Metadata includes Story Summary, Category and Tags
      - Chapter Info includes text for each chapter. Stretch goal would be to include imagery or videos in Chapter Info
-     - Styled StoryLayers means a custom style can be applied to each layer used in the story
+     - Styled StoryLayers means a custom style can be applied to each layer used in the story. This includes Icons pulled from the existing Icons Commons
      - Multiple Chapters means a story can have multiple "buckets" filled with unique layers, chapter info, StoryFrames StoryPins, Legend and Timeline
      - StoryFrames define the zoom radius on the map during given time intervals throughout the chapter. A storyteller can choose to have multiple StoryFrames in a chapter, or to have one 1 StoryFrame (meaning, the story won't change zoom radius at all during the chapter)
      - StoryPins are pop-ups separate from the data in the layers that a storyteller adds. The goal of a StoryPin is to add additional nuance and context to their story. StoryPins can have text, image or video content and have a beginning and end date. A storyteller can determine if their story should pause when a StoryPin pops up, or if it should keep playing.
