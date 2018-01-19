@@ -45,6 +45,7 @@ Publisher | Enable user to publish a MapStory to the public | Y | Y
 Publisher | Enable user to publish a StoryLayer to the public | Y | Y
 Publisher | Enable published MapStories to persist styles and settings defined by user in Composer | Y | Y
 Publisher | Enable published StoryLayers to persist the zoom extent, timeline, legend and feature types as set by user who uploaded or created the StoryLayer | Y | Y (with Polygons) | 1
+Publisher | Enable MapStory to be played on a continuous loop | Y | Y (for single chapter stories | 1
 Publisher | Enable MapStory or StoryLayer to be viewed on a desktop of tablet | Y | Y
 Search | Enable published StoryLayers or MapStories to be filtered by categories | Y | Y
 Search | Enable published StoryLayers or MapStories to be filtered by tags | Y | Y | 2
