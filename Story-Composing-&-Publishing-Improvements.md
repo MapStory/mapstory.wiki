@@ -2,7 +2,7 @@
 
 To enable scaling and long-term sustainability, the existing composer needs to be re-written in StoryTools instead of existing MapLoom. The composer re-write should support all the workflows in the current composer, including:
 
-  - Enable user to compose MapStory with styled StoryLayers, chapters, boxes and pins
+  - Enable user to compose MapStory with styled StoryLayers, multiple chapters, StoryFrames and StoryPins
   - Enable user to customize the title of the StoryLayers as they appear in their MapStory, as well as the attributes and attribute names from the StoryLayer that will appear as part of the legend
   - Enable user to create StoryPins that extend to the same time extents as StoryLayers	
   - Enable user to upload many StoryPins at once
