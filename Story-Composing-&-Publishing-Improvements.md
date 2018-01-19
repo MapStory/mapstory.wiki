@@ -13,6 +13,7 @@ To enable scaling and long-term sustainability, the existing composer needs to b
      - Legend shows the layers that are used in the chapter and the meaning of any color styles. Storyteller should be able to customize how the layer name and attribute name appear in their legend.
      - Timeline shows the date as data from the layers plays through time.
   - Enable user to upload many StoryPins at once
+  - Enable user to control how StoryLayers behave on "playback", i.e. as cumulative, interval or instant
   - Enable user to publish a MapStory to the public and be played on mapstory.org or as an embed
   - Enable published MapStories to be played on a continuous loop
   - Enable user to save a story as "draft" before publishing
