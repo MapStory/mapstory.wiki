@@ -2,7 +2,16 @@
 
 To enable scaling and long-term sustainability, the existing composer needs to be re-written in StoryTools instead of existing MapLoom. The composer re-write should support all the workflows in the current composer, including:
 
-  - Enable user to compose MapStory with metadata, Chapter Info, styled StoryLayers, multiple chapters, StoryFrames, StoryPins, Legend and Timeline
+  - Enable user to compose MapStory with metadata, Chapter Info, styled StoryLayers, multiple chapters, StoryFrames, StoryPins, Infoboxes, Legend and Timeline
+     - Metadata includes Story Summary, Category and Tags
+     - Chapter Info includes text for each chapter. Stretch goal would be to include imagery or videos in Chapter Info
+     - Styled StoryLayers means a custom style can be applied to each layer used in the story
+     - Multiple Chapters means a story can have multiple "buckets" filled with unique layers, chapter info, StoryFrames StoryPins, Legend and Timeline
+     - StoryFrames define the zoom radius on the map during given time intervals throughout the chapter. A storyteller can choose to have multiple StoryFrames in a chapter, or to have one 1 StoryFrame (meaning, the story won't change zoom radius at all during the chapter)
+     - StoryPins are pop-ups separate from the data in the layers that a storyteller adds. The goal of a StoryPin is to add additional nuance and context to their story. StoryPins can have text, image or video content and have a beginning and end date. A storyteller can determine if their story should pause when a StoryPin pops up, or if it should keep playing.
+     - Infoboxes are the pop-ups on a feature from a layer showing the feature attribute information.
+     - Legend shows the layers that are used in the chapter and the meaning of any color styles
+     - Timeline shows the date as data from the layers plays through time.
   - Enable user to customize the title of the StoryLayers as they appear in their MapStory, as well as the attributes and attribute names from the StoryLayer that will appear as part of the legend
   - Enable user to create StoryPins that extend to the same time extents as StoryLayers	
   - Enable user to upload many StoryPins at once
