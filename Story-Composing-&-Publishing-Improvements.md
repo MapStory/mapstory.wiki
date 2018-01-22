@@ -1,23 +1,10 @@
 ## Rewrite existing Composer in StoryTools w/ new UI
 
-To enable scaling and long-term sustainability, the existing composer needs to be re-written in StoryTools instead of existing MapLoom. The composer re-write should support all the workflows in the current composer, including:
+To enable scaling and long-term sustainability, the existing composer needs to be re-written in StoryTools instead of existing MapLoom. The composer re-write should support all the workflows in the current composer unless changes have been decided upon by Product Owners and designers during the user testing, design and development phase.
 
-  - Enable user to compose MapStory with metadata, Chapter Info, styled StoryLayers, multiple chapters, StoryFrames, StoryPins, Infoboxes, Legend and Timeline
-     - Metadata includes Story Summary, Category and Tags
-     - Chapter Info includes text for each chapter. Stretch goal would be to include imagery or videos in Chapter Info
-     - Styled StoryLayers means a custom style can be applied to each layer used in the story. This includes Icons pulled from the existing Icons Commons
-     - Multiple Chapters means a story can have multiple "buckets" filled with unique layers, chapter info, StoryFrames StoryPins, Legend and Timeline
-     - StoryFrames define the zoom radius on the map during given time intervals throughout the chapter. A storyteller can choose to have multiple StoryFrames in a chapter, or to have one 1 StoryFrame (meaning, the story won't change zoom radius at all during the chapter)
-     - StoryPins are pop-ups separate from the data in the layers that a storyteller adds. The goal of a StoryPin is to add additional nuance and context to their story. StoryPins can have text, image or video content and have a beginning and end date. A storyteller can determine if their story should pause when a StoryPin pops up, or if it should keep playing.
-     - Infoboxes are the pop-ups on a feature from a layer showing the feature attribute information.
-     - Legend shows the layers that are used in the chapter and the meaning of any color styles. Storyteller should be able to customize how the layer name and attribute name appear in their legend.
-     - Timeline shows the date as data from the layers plays through time.
-  - Enable user to upload many StoryPins at once
-  - Enable user to control how StoryLayers behave on "playback", i.e. as cumulative, interval or instant
-  - Enable user to publish a MapStory to the public and be played on mapstory.org in small or full screen, or as an embed on a third party site
-  - Enable published MapStories to be played on a continuous loop
-  - Enable user to save a story as "draft" before publishing
-  - Enable a user to return a published story to "draft" to make changes, and to republish their story
+  - For a summary-view of requirements for the existing composer, review the "Beta Baseline" list [here](https://github.com/MapStory/mapstory/wiki/MapStory.org-Beta-Baseline).
+  - For a detailed list of user requirements for the existing composer, review the User Survey on Story Composition in the Beta Tester Guide [here](https://github.com/MapStory/mapstory/wiki/Beta-Tester-Guide).
+  - For design mockups driving the composer rewrite, reach out to @darinacosta for access to Invision
 
 ## Next Gen Composer Requirements
 
