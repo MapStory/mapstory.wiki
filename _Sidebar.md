@@ -2,7 +2,10 @@
 
 **[[User Personas]]**
 
-**[[Beta Tester Guide]]**
+**Beta Baseline and Testing**
+
+* [[Beta Baseline]]
+* [[Beta Tester Guide]]
 
 **[[Creating Issues]]**
 * [[How to request a feature]]
@@ -20,20 +23,18 @@
 * [[Python Styleguide]]
 * [[Testing Guide]]
 
-**[[Site Map]]**
+**Project Architecture**
 * [[Site Map]]
 * [[Glossary]]
 * [[Template Locations]]
 * [[Permissions Table]]
 
-**[[MapStory.org Road Map]]**
-* [[Quality Assurance]]
-* [Story Composing & Publishing Improvements](https://github.com/MapStory/mapstory/wiki/Story-Composing-&-Publishing-Improvements)
-* [[Community Editing Improvements]]
-* [Data Import & Management Improvements](https://github.com/MapStory/mapstory/wiki/Data-Import-&-Management-Improvements)
-* [Explore & Content Discovery Improvements](https://github.com/MapStory/mapstory/wiki/Explore-&-Content-Discovery-Improvements)
-* [Profiles & Social Features](https://github.com/MapStory/mapstory/wiki/Profiles-&-Social-Features)
-* [[Next Plateau]]
-* [[Developer Community]]
-
-**[[MapStory.org Beta Baseline]]**
+**[[MapStory Road Map]]**
+* [[Repository-Management-and-Practices]]
+* [[Data-Model-Definition]]
+* [[Temporal-Data-Model-Enhancements]]
+* [[Importer-Enhancements]]
+* [[Spatial-Narration-and-Story-Composer]]
+* [[Editor-and-Curation-Workflow]]
+* [[Profiles-and-Social-Features]]
+* [[Module-Development-Guidelines]]
