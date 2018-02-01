@@ -1,6 +1,6 @@
 
-As the site gets more traffic and real-world use, importer  enhancements.
-Currently users an import data into MapStory either by creating an empty layer with a schema, or by uploading CSV or Shapefiles. We need to build on this basic workflow in the following ways:
+As the site gets more traffic and real-world use, will will need to keep enhancing our importer.
+Currently users import data into MapStory either by creating an empty layer with a schema, or by uploading CSV or Shapefiles. We need to build on this basic workflow in the following ways:
 
 ## Additional Vector Data Formats
 
