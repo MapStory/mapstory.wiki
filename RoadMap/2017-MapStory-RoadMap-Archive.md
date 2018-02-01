@@ -1,49 +1,64 @@
-# 2017 MapStory RoadMap (Archive)
 
-## MapStory.org Roadmap
+
+## 2017 MapStory.org Roadmap
 Interested in what the team will be up to in the future? Check out our [[MapStory.org Road Map]] for details. The the list starts with items we hope to tackle in the near-term, and is roughly in order of priority with farther-future pursuits we are still working to define near the bottom. Note that priorities (especially those closer to the bottom) may naturally shift and change order as the team completes work.
 
 This road map presents the full scope of work for releases after the 0.1.0 release that occured in April 2017. Once this roadmap is approved by key stakeholders, highest priority items from this roadmap will be pulled and placed into Milestones by the development team, with story point estimates, so that length of work can be predicted. Note that priorities may naturally shift and change order as the team completes work, or as new resources and team members become available. MapStory is an agile open-source project that relies on constant communication and collaboration across the designers, developers, users and key stakeholders involved.
 
-1. [[Quality Assurance]]
-   - [Tests](https://github.com/MapStory/mapstory/wiki/Quality-Assurance#tests)
-   - [Infrastructure Improvements](https://github.com/MapStory/mapstory/wiki/Quality-Assurance#Infrastructure-Improvements)
-   - [Data Migration Completion](https://github.com/MapStory/mapstory/wiki/Quality-Assurance#Data-Migration-Completion)
-   - [Github Management](https://github.com/MapStory/mapstory/wiki/Quality-Assurance#Github-Management)
-1. [Story Composing & Publishing Improvements](https://github.com/MapStory/mapstory/wiki/Story-Composing-&-Publishing-Improvements)
-   - [Storytelling Templates](https://github.com/MapStory/mapstory/wiki/Story-Composing-&-Publishing-Improvements#storytelling-templates)
-   - [Museum Mode + Playlists](https://github.com/MapStory/mapstory/wiki/Story-Composing-&-Publishing-Improvements#museum-mode--playlists)
-   - [Improvements for the MapStory Viewer & Story Details Page](https://github.com/MapStory/mapstory/wiki/Story-Composing-&-Publishing-Improvements#improvements-for-the-mapstory-viewer--story-details-page)
-1. [Community Editing Improvements](https://github.com/MapStory/mapstory/wiki/Community-Editing-Improvements)
-   - [Layer Repositories](https://github.com/MapStory/mapstory/wiki/Community-Editing-Improvements#layers-as-repositories)
-   - [The editing experience](https://github.com/MapStory/mapstory/wiki/Community-Editing-Improvements#the-editing-experience)
-   - [Layer viewer and detail pages](https://github.com/MapStory/mapstory/wiki/Community-Editing-Improvements#layer-viewer--detail-page-improvements)
-1. [Data Import & Management Improvements](https://github.com/MapStory/mapstory/wiki/Data-Import-&-Management-Improvements)
-   - [Initiative Driven Importer](https://github.com/MapStory/mapstory/wiki/Data-Import-&-Management-Improvements#initiative-driven-importer)
-   - [Gazetteer](https://github.com/MapStory/mapstory/wiki/Data-Import-%26-Management-Improvements#gazetteer)
-   - [Layer Editing Rules](https://github.com/MapStory/mapstory/wiki/Data-Import-&-Management-Improvements#layer-editing-rules)
-   - [Raster Support](https://github.com/MapStory/mapstory/wiki/Data-Import-%26-Management-Improvements#raster-support)
-   - [Remote Data Feeds](https://github.com/MapStory/mapstory/wiki/Data-Import-&-Management-Improvements#remote-data-feeds)
-   - [Managing Time Information](https://github.com/MapStory/mapstory/wiki/Data-Import-%26-Management-Improvements#managing-time-information)
-1. [Explore & Content Discovery Improvements](https://github.com/MapStory/mapstory/wiki/Explore-&-Content-Discovery-Improvements)
-   - [Add Geospatial and Temporal Search to Aid in Discovery](https://github.com/MapStory/mapstory/wiki/Explore-%26-Content-Discovery-Improvements#add-geospatial-and-temporal-search-to-aid-in-discovery)
-   - [Add "related" hooks to MapStory and StoryLayer detail pages](https://github.com/MapStory/mapstory/wiki/Explore-%26-Content-Discovery-Improvements#Add-"related"-hooks-to-MapStory-and-StoryLayer-detail-pages)
-1. [Profiles & Social Features](https://github.com/MapStory/mapstory/wiki/Profiles-&-Social-Features)
-   - [Individual Profiles](https://github.com/MapStory/mapstory/wiki/Profiles-%26-Social-Features#individual-profiles)
-   - [Organization Profiles](https://github.com/MapStory/mapstory/wiki/Profiles-%26-Social-Features#organization-profiles)
-   - [Community Blog](https://github.com/MapStory/mapstory/wiki/Profiles-&-Social-Features#community-blog)
-   - [Notifications](https://github.com/MapStory/mapstory/wiki/Profiles-%26-Social-Features#notifications)
-   - [Peer Review Tools](https://github.com/MapStory/mapstory/wiki/Profiles-%26-Social-Features#peer-review-tools)
-1. [[Next Plateau]]
-   - [3D MapStories](https://github.com/MapStory/mapstory/wiki/Next-Plateau#3d-mapstories)
-   - [Crowdsourced Translation](https://github.com/MapStory/mapstory/wiki/Next-Plateau#crowdsourced-translation)
-   - [Developers Tab on Details Pages](https://github.com/MapStory/mapstory/wiki/Next-Plateau#developers-tab-on-details-pages)
-   - [Collaborative Story Composing](https://github.com/MapStory/mapstory/wiki/Next-Plateau#collaborative-story-composing)
-1. [[Developer Community]]
-   - [Re-usable Modules](https://github.com/MapStory/mapstory/wiki/Developer-Community#reusable-modules)
-   - [Geonode upgrade path](https://github.com/MapStory/mapstory/wiki/Developer-Community#geonode-upgrade-path)
-   - [Extension Module Template](https://github.com/MapStory/mapstory/wiki/Developer-Community#extension-module-template)
-   - [Deployment Guide](https://github.com/MapStory/mapstory/wiki/Developer-Community#deployment-guide)
+This road map presents the full scope of work for releases after the 0.1.0 release that occured in April 2017. Once this roadmap is approved by key stakeholders, highest priority items from this roadmap will be pulled and placed into Milestones by the development team, with story point estimates, so that length of work can be predicted. Note that priorities may naturally shift and change order as the team completes work, or as new resources and team members become available. MapStory is an agile open-source project that relies on constant communication and collaboration across the designers, developers, users and key stakeholders involved.
+
+1. [Quality Assurance](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#quality-assurance)
+   - [Tests](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#tests)
+   - [Infrastructure Improvements](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#infrastructure-improvements)
+   - [Data Migration Completion](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#data-migration-completion)
+   - [Github Management](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#github-management)
+1. [Story Composing & Publishing Improvements](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#editing-story-composing-and-publishing-improvements)
+   - [Storytelling Templates](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#storytelling-templates)
+   - [Museum Mode + Playlists](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#playlists)
+   - [Improvements for the MapStory Viewer & Story Details Page](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#improvements-for-the-mapstory-viewer--story-details-page)
+1. [Community Editing Improvements](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#community-editing-improvements)
+   - [Layer Repositories](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#layers-as-repositories)
+   - [The editing experience](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#the-editing-experience)
+   - [Layer viewer and detail pages](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#layer-viewer--detail-page-improvements)
+1. [Data Import & Management Improvements](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#data-import-and-management-improvements)
+   - [Initiative Driven Importer](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#initiative-driven-importer)
+   - [Gazetteer](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#gazetteer)
+   - [Raster Support](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#raster-support)
+   - [Remote Data Feeds](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#remote-data-feeds)
+   - [Managing Time Information](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#managing-time-information)
+1. [Explore & Content Discovery Improvements](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#explore--content-discovery-improvements)
+   - [Add Geospatial and Temporal Search to Aid in Discovery](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#add-geospatial-and-temporal-search-to-aid-in-discovery)
+   - [Add "related" hooks to MapStory and StoryLayer detail pages](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#add-geospatial-and-temporal-search-to-aid-in-discovery)
+1. [Profiles & Social Features](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#profile-and-social-features)
+   - [Individual Profiles](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#individual-profiles)
+   - [Organization Profiles](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#organization--initiative-profiles)
+   - [Community Blog](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#community-blog)
+   - [Notifications](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#notifications)
+   - [Peer Review Tools](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#peer-review-tools)
+1. [Next Plateau](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#next-plateau)
+   - [3D MapStories](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#3d-mapstories)
+   - [Crowdsourced Translation](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#crowdsourced-translation)
+   - [Developers Tab on Details Pages](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#developers-tab-on-details-pages)
+1. [Developer Community](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#developer-community-and-modular-development)
+   - [Re-usable Modules](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#reusable-modules)
+   - [Geonode upgrade path](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#geonode-upgrade-path)
+   - [Extension Module Template](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#extension-module-template)
+   - [Deployment Guide](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#deployment-guide)
+1. [Community & Identity](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#deployment-guide)
+  - [Community Inititatives & Projects](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#community-initiatives--projects)
+  - [Community Journal](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#community-journal)
+  - [Improve Notifications](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#improve-notifications)
+  - [Peer Review Tools](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#peer-review-tools-1)
+1. [Data Improvement and Management Improvements]()
+  - [Gazetteer]()
+  - [Importer Improvements]()
+  - [Features to Enhance]()
+  - [Robust Support for Geologic Time]()
+  - [Warper Integration]()
+1. [Beta Baseline and Testing](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#mapstoryorg-beta-baseline-and-testing)
+  - [Beta Baseline](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#baseline-description)
+    + [Table](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#table)
+  - [Beta Tester's Guide](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#tester-guidelines-and-links)
 
 ## Quality Assurance
 
@@ -500,6 +515,46 @@ The Journal is designed as a place for all registered users to author posts that
 - Star rating and flagging layers for inaccuracy, violation of terms, or being broken currently exist
   - What other peer review tools might help users understand completeness/accuracy of a layer?
 
+## Data Improvement & management Improvements
+
+A key part of building on MapStory's initial foundation is to hone in on our fundamental data model across the platform. This includes:
+
+### Gazetteer
+
+A gazetteer will enable linked data mappings on features across layers. Right now layers are "islands" with no linking of features across one another. Features that a gazetteer implementation will make possible include:
+- Add "Did you know?" hooks to FeatureBoxes that appear on StoryLayers and MapStories (in edit, composer and viewer modes)
+- Add Open Linked Data API information to search indexes so that a search for a “place” generates results showing, for example, all the StoryLayers and StoryScapes that reference that “place”
+- Enable "zoom to place" search in mapstories (that aren't in Museum Mode)
+- Add pre-set schema support to importer, so that if a user has a "place name" in their import, they are coached to present that place name in accordance with a format supported in the gazetteer
+- Add "eras" support for time
+
+### Importer Improvements
+- Connect importer to remote data streams like WMS, GeoRSS, KML, etc. and allow syncing to keep them up to date.  -
+- Support/enable Initiatives' schemas and encourage users to support Initiatives' efforts/themes 
+- Support Raster data upload (images, old print maps, etc)
+- Allow KML upload
+- Provide Common Reference Data (like states or countries)
+- Allow uploads of styles and statistics that can join to common geometries
+- Support all common projections
+
+### Features to enhance Initiatives
+Community Initiatives help a community of users crowd-edit data around a defined schema that one or multiple layers abide by. In 2017 we need to make it easier and more common for users to strengthen existing schemas rather than creating new ones that are similar to what exists. This includes:
+- Enable Community Initiative Leads to define pre-set Schemas for data imported or appended to initiative StoryLayers
+- On import, show users which initiatives their layer could be a part of, and provide intelligent suggestions of what changes they could make to their layer's schema
+
+### Robust Support for Geologic Time
+- Support data imports with time information extending to 4.5 billion years BCE
+ - 4.5 billion years exceeds carbon dating technology, but as an iterative step we could create themes for dealing with time, for example: volcanic events, elevation change models, paleomagnetic change, carbon dating data
+ - This might help us know better what kind of data we want to support. For example: US geological society data structure for fossil data that might give us a way to show those date formats on a timeline without having to create a computer science model from scratch (we’d have to invent our own time structure because these aren’t epochs)
+ - The Holocene Era is attainable, the most recent era prior to human history. It's not 4.5 billion years of support, but with an iterative approach we could add new eras one at a time, starting with most recent first. Starting with the Holocene Era would handles all of carbon dating time.
+- Would these timelines be incorporated into the current timelines, or would we use a completely different timeline model that can’t be mixed with modern day time supported by the standard date time model?
+- First effort: use ASU students to develop test data with plate tectonics as a sample we can work from
+- Gazetteer questions around eras for research
+
+### Warper Integration
+- Relaunch and support warper.mapstory.org to allow users to upload unscanned maps and warp them to be georeferenced
+- Establish seamless sync between warper.mapstory.org and MapStory Importer so that georeferenced images don't have to be downloaded from warper and re-uploaded to mapstory but instead can be added to mapstory in a single process.
+- Integrate logins across mapstory.org, warper, and other tools
 
 # MapStory.org Beta Baseline and Testing
 
