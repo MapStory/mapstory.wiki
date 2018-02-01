@@ -3,7 +3,7 @@
 
 As a user, I expect all contributions on MapStory to be accompanied by source information.
 
-### Refernce Layers
+### Reference Layers
 
 MapStory should provide common geometries that can be extend with tabular data supplied by the user. these "Reference Layers" lower the barrier to entry for non-geospatial users. examples of Reference Layers include:
 
