@@ -25,3 +25,9 @@ As a user, I expect to be able to find content based on the time periods I am in
 - Add layer-level temporal search filter to Layer and Story Explore tab using eras definitions from gazetteer
 - Add layer-level temporal search filter to Layer and Story Explore tab using eras definitions from gazetteer
 - Add time-range text box tool to Layer and Story Explore tab that allows users to narrow to Layers and Stories with time spans within the defined range
+
+[<< Previous Section][prev] | [Road Map Home][home] | [Next Section>>][next]
+
+[prev]:[[Data-Model-Definition]]
+[home]:[[MapStory-Road-Map]]
+[next]:[[Importer-Enhancements]]

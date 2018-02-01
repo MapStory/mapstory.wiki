@@ -128,3 +128,8 @@ Add feature on Individual Profile showing user activity density, similar to Gith
 - Show the frequency and density of edits on a layer (like the Github heatmap and sparklines on repos and user profiles) on the viewer page, and provide similar summary information on the Layer card.
 - Show edits by the usernames that have the most edits, in addition to showing by most recent edits made
 - Let any user that contributes an edit to a StoryLayer also edit the metadata (all metadata edits need to be versioned and tracked by users)
+
+[<< Previous Section][prev] | [Road Map Home][home] | [Next Section>>][next]
+[prev]:[[Editor-and-Curation-Workflow]]
+[home]:[[MapStory-Road-Map]]
+[next]:[[Module-Development-Guidelines]]

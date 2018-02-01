@@ -107,3 +107,8 @@ The basic editor should display layers with a default style. A simplified style 
 these styles (with common preset lenses) should be used for classification and data management within the editor (ie. sort by type, within a specific range, matching a given value, etc)
 
 Users should be able to toggle the basemap that is used in an edit session
+
+[<< Previous Section][prev] | [Road Map Home][home] | [Next Section>>][next]
+[prev]:[[Spatial-Narration-and-Story-Composer]]
+[home]:[[MapStory-Road-Map]]
+[next]:[[Profiles-and-Social-Features]]

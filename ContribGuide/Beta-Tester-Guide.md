@@ -9,8 +9,8 @@ MapStory is a platform with four main purposes: hosting spatio-temporal data ("S
 _Before you start testing, do these 3 things:_
 
 1. Get acquainted with the MapStory vision by watching the [Get Started videos](https://mapstory.org/getstarted)
-2. Review the feature specifications that drove the [MapStory Beta development](https://github.com/MapStory/mapstory/wiki/MapStory.org-Beta-Baseline)
-3. Read the [2017 Roadmap](https://github.com/MapStory/mapstory/wiki/MapStory.org-Road-Map) to see what we’re already working on to improve the beta.
+2. Review the feature specifications that drove the [MapStory Beta development](https://github.com/MapStory/mapstory/wiki/Beta-Baseline)
+3. Read the [2017 Roadmap](https://github.com/MapStory/mapstory/wiki/MapStory-Road-Map) to see what we’re already working on to improve the beta.
 
 _Once you’re ready to test:_
 

@@ -100,3 +100,9 @@ Each MapStory also contains metadata to maintain data quality:
 ### Tags
 
 Users should be able to attach tags to MapStories.  These tags would serve as a form of searchable metadata.
+
+
+[<< Previous Section][prev] | [Road Map Home][home] | [Next Section>>][next]
+[prev]:[[Repository-Management-and-Practices]]
+[home]:[[MapStory-Road-Map]]
+[next]:[[Temporal-Data-Model-Enhancements]]
