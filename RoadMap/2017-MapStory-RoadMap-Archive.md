@@ -49,12 +49,12 @@ This road map presents the full scope of work for releases after the 0.1.0 relea
   - [Community Journal](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#community-journal)
   - [Improve Notifications](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#improve-notifications)
   - [Peer Review Tools](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#peer-review-tools-1)
-1. [Data Improvement and Management Improvements]()
-  - [Gazetteer]()
-  - [Importer Improvements]()
-  - [Features to Enhance]()
-  - [Robust Support for Geologic Time]()
-  - [Warper Integration]()
+1. [Data Improvement and Management Improvements](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#data-improvement--management-improvements)
+  - [Gazetteer](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#gazetteer-1)
+  - [Importer Improvements](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#importer-improvements)
+  - [Features to Enhance](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#features-to-enhance-initiatives)
+  - [Robust Support for Geologic Time](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#robust-support-for-geologic-time)
+  - [Warper Integration](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#warper-integration)
 1. [Beta Baseline and Testing](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#mapstoryorg-beta-baseline-and-testing)
   - [Beta Baseline](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#baseline-description)
     + [Table](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#table)
@@ -94,8 +94,8 @@ This road map presents the full scope of work for releases after the 0.1.0 relea
 
 To enable scaling and long-term sustainability, the existing composer needs to be re-written in StoryTools instead of existing MapLoom. The composer re-write should support all the workflows in the current composer unless changes have been decided upon by Product Owners, development leads and designers during the user testing, design and development phase.
 
-  - For a summary-view of requirements for the existing composer, review the "Beta Baseline" list [here](https://github.com/MapStory/mapstory/wiki/MapStory.org-Beta-Baseline).
-  - For a detailed list of user requirements for the existing composer, review the User Survey on Story Composition in the Beta Tester Guide [here](https://github.com/MapStory/mapstory/wiki/Beta-Tester-Guide).
+  - For a summary-view of requirements for the existing composer, review the "Beta Baseline" list [here](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#baseline-description).
+  - For a detailed list of user requirements for the existing composer, review the User Survey on Story Composition in the Beta Tester Guide [here](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#tester-guidelines-and-links).
   - For design mockups driving the composer rewrite, reach out to @darinacosta for access to Invision
 
 ### Next Gen Composer Requirements
@@ -145,7 +145,7 @@ A playlist is several mapstories strung together. So, in a museum display settin
 Ideally, a user could “create” a playlist from their Profile or Organization Page. Creating a playlist would involve giving the playlist itself a name, and selecting the mapstories that will be part of the playlist, and saving. The playlist would then appear on the Profile or Organization Page where visitors of the Profile or Organization Page could play it themselves.
 
 ### Improvements for the MapStory Viewer & Story Details Page
-- Promote discovery by showing “similar” stories from detail pages or in search results (see [Discovery Section](https://github.com/MapStory/mapstory/wiki/Explore-%26-Content-Discovery-Improvements) for detail).
+- Promote discovery by showing “similar” stories from detail pages or in search results (see [Discovery Section](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#explore--content-discovery-improvements) for detail).
 - Generate animated thumbnails and Twitter card outputs for MapStories to enable social sharing that communicates the motion inherent in MapStories
 - Make sure basic social features (comment, message, flag, favorite) are on MapStory detail pages
 
@@ -288,7 +288,7 @@ The MapStory importer should support users in accessing streaming data, as well 
 - Allow users to search StoryLayers by time, perhaps by constraining a timeline and showing layers with start/end dates that fall within those bounds
  - We should also consider the use of Eras in temporal search as a way to standardize time outside of conventional cartesian time
 - Allow users to search StoryLayers by geographic areas, perhaps by drawing a bounding box on a map interface and showing layers with a bounding box that falls inside those bounds.
-- A big leap forward for MapStory search would also be the ability to search at a feature level, rather than just layers and stories. The advent of [the Gazetteer](https://github.com/MapStory/mapstory/wiki/Data-Model-Improvements#gazetteer) will generate linkages between individual features, also opening up possibilities for feature-level search.
+- A big leap forward for MapStory search would also be the ability to search at a feature level, rather than just layers and stories. The advent of [the Gazetteer](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#gazetteer) will generate linkages between individual features, also opening up possibilities for feature-level search.
 
 ### Add UX to search to show editing status of StoryLayers
 - Let user filter for layers that are community editable versus only owner-editable
@@ -361,7 +361,7 @@ Organization Page requirements:
 
 ~~Once an Organization Page baseline exists, the code can be used to create a similar baseline for an Initiative Page. Initiative Pages will be similar to Organization Pages, but rather than represent the identity of an organization or company, they will represent the identity of a priority content "area" that the MapStory Foundation is promoting. Initiative Pages will be run by "leads" set by the MapStory Foundation.~~
 
-In future, Initiative Pages will likely emerge features distinct from Organization Pages that are appropriate for building community and promoting 'crowdsourcing' (i.e. leaderboards, activity stats, etc). Also, Initiative Pages will tie into the "[Initiative Driven Importer](https://github.com/MapStory/mapstory/wiki/Data-Import-&-Management-Improvements#initiative-driven-importer)" work that will increasingly make Initiative "content" more rule-based and automatic, rather than arbitrary and manually defined as it currently is.
+In future, Initiative Pages will likely emerge features distinct from Organization Pages that are appropriate for building community and promoting 'crowdsourcing' (i.e. leaderboards, activity stats, etc). Also, Initiative Pages will tie into the "[Initiative Driven Importer](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#initiative-driven-importer)" work that will increasingly make Initiative "content" more rule-based and automatic, rather than arbitrary and manually defined as it currently is.
 
 ### Community Blog
 The community blog is designed as a place for all registered users to author posts that can be shared with the community.
@@ -530,7 +530,7 @@ A gazetteer will enable linked data mappings on features across layers. Right no
 
 ### Importer Improvements
 - Connect importer to remote data streams like WMS, GeoRSS, KML, etc. and allow syncing to keep them up to date.  -
-- Support/enable Initiatives' schemas and encourage users to support Initiatives' efforts/themes 
+- Support/enable Initiatives' schemas and encourage users to support Initiatives' efforts/themes
 - Support Raster data upload (images, old print maps, etc)
 - Allow KML upload
 - Provide Common Reference Data (like states or countries)
@@ -560,7 +560,7 @@ Community Initiatives help a community of users crowd-edit data around a defined
 
 ## Baseline Description
 
-In 2015 we began a re-engineering of the MapStory prototype site which had previously soft launched in April 2012 and opened up for public registration in January 2013. This table represents the features checklist that informed the "MapStory Beta" re-engineering effort, which we aim to stamp as a 0.1.0 release in April, 2017. The [Roadmap](https://github.com/MapStory/mapstory/wiki/MapStory.org-Road-Map) represents the development agenda for further releases beyond the 0.1.0 baseline in 2017.
+In 2015 we began a re-engineering of the MapStory prototype site which had previously soft launched in April 2012 and opened up for public registration in January 2013. This table represents the features checklist that informed the "MapStory Beta" re-engineering effort, which we aim to stamp as a 0.1.0 release in April, 2017. The [Roadmap](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive) represents the development agenda for further releases beyond the 0.1.0 baseline in 2017.
 
 There are 10 current ‘core components’ that encompass the Beta 0.1.0 release:
 
@@ -639,8 +639,8 @@ MapStory is a platform with four main purposes: hosting spatio-temporal data ("S
 _Before you start testing, do these 3 things:_
 
 1. Get acquainted with the MapStory vision by watching the [Get Started videos](https://mapstory.org/getstarted)
-2. Review the feature specifications that drove the [MapStory Beta development](https://github.com/MapStory/mapstory/wiki/MapStory.org-Beta-Baseline)
-3. Read the [2017 Roadmap](https://github.com/MapStory/mapstory/wiki/MapStory.org-Road-Map) to see what we’re already working on to improve the beta.
+2. Review the feature specifications that drove the [MapStory Beta development]https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive#baseline-description)
+3. Read the [2017 Roadmap](https://github.com/MapStory/mapstory/wiki/2017-MapStory-RoadMap-Archive) to see what we’re already working on to improve the beta.
 
 _Once you’re ready to test:_
 
