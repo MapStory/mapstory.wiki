@@ -102,8 +102,8 @@ Each MapStory also contains metadata to maintain data quality:
 Users should be able to attach tags to MapStories.  These tags would serve as a form of searchable metadata.
 
 
-[<< Previous Section][prev] | [Road Map Home][home] | [Next Section>>][next]
+[<< Previous Section]:[prev] | [Road Map Home]:[home] | [Next Section>>]:[next]
 
-[prev](https://github.com/MapStory/mapstory/wiki/Repository-Management-and-Practices)
-[home](https://github.com/MapStory/mapstory/wiki/MapStory-Road-Map)
-[next](https://github.com/MapStory/mapstory/wiki/Temporal-Data-Model-Enhancements)
+[prev]:(https://github.com/MapStory/mapstory/wiki/Repository-Management-and-Practices)
+[home]:(https://github.com/MapStory/mapstory/wiki/MapStory-Road-Map)
+[next]:(https://github.com/MapStory/mapstory/wiki/Temporal-Data-Model-Enhancements)
