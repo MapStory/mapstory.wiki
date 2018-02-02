@@ -130,6 +130,7 @@ Add feature on Individual Profile showing user activity density, similar to Gith
 - Let any user that contributes an edit to a StoryLayer also edit the metadata (all metadata edits need to be versioned and tracked by users)
 
 [<< Previous Section][prev] | [Road Map Home][home] | [Next Section>>][next]
-[prev]:[[Editor-and-Curation-Workflow]]
-[home]:[[MapStory-Road-Map]]
-[next]:[[Module-Development-Guidelines]]
+
+[prev]:(https://github.com/MapStory/mapstory/wiki/Editor-and-Curation-Workflow)
+[home]:(https://github.com/MapStory/mapstory/wiki/MapStory-Road-Map)
+[next]:(https://github.com/MapStory/mapstory/wiki/Module-Development-Guidelines)

@@ -144,6 +144,7 @@ Add “Playlists” feature to Individual and Organization Profiles. With Playli
 Ideally, a user could “create” a playlist from their Profile or Organization Page. Creating a playlist would involve giving the playlist itself a name, and selecting the mapstories that will be part of the playlist, and saving. The playlist would then appear on the Profile or Organization Page where visitors of the Profile or Organization Page could play it themselves.
 
 [<< Previous Section][prev] | [Road Map Home][home] | [Next Section>>][next]
-[prev]:[[Importer-Enhancements]]
-[home]:[[MapStory-Road-Map]]
-[next]:[[Editor-and-Curation-Workflow]]
+
+[prev]:(https://github.com/MapStory/mapstory/wiki/Importer-Enhancements)
+[home]:(https://github.com/MapStory/mapstory/wiki/MapStory-Road-Map)
+[next]:(https://github.com/MapStory/mapstory/wiki/Editor-and-Curation-Workflow)

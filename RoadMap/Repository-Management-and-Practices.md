@@ -17,5 +17,5 @@
 
 [Road Map Home][home] | [Next Section>>][next]
 
-[home]:[[MapStory-Road-Map]]
-[next]:[[Data-Model-Definition]]
+[home]:(https://github.com/MapStory/mapstory/wiki/MapStory-Road-Map)
+[next]:(https://github.com/MapStory/mapstory/wiki/Data-Model-Definition)

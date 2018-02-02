@@ -6,5 +6,5 @@ MapStory should have a clearly defined API for the Layer Data Model, Story Compo
 
 [<< Previous Section][prev] | [Road Map Home][home]
 
-[prev]:[[Profiles-and-Social-Features]]
-[home]:[[MapStory-Road-Map]]
+[prev]:(https://github.com/MapStory/mapstory/wiki/Profiles-and-Social-Features)
+[home]:(https://github.com/MapStory/mapstory/wiki/MapStory-Road-Map)

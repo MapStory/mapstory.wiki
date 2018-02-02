@@ -28,6 +28,6 @@ As a user, I expect to be able to find content based on the time periods I am in
 
 [<< Previous Section][prev] | [Road Map Home][home] | [Next Section>>][next]
 
-[prev]:[[Data-Model-Definition]]
-[home]:[[MapStory-Road-Map]]
-[next]:[[Importer-Enhancements]]
+[prev]:(https://github.com/MapStory/mapstory/wiki/Data-Model-Definition)
+[home]:(https://github.com/MapStory/mapstory/wiki/MapStory-Road-Map)
+[next]:(https://github.com/MapStory/mapstory/wiki/Importer-Enhancements)

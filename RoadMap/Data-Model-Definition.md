@@ -103,6 +103,7 @@ Users should be able to attach tags to MapStories.  These tags would serve as a 
 
 
 [<< Previous Section][prev] | [Road Map Home][home] | [Next Section>>][next]
-[prev]:[[Repository-Management-and-Practices]]
-[home]:[[MapStory-Road-Map]]
-[next]:[[Temporal-Data-Model-Enhancements]]
+
+[prev]:(https://github.com/MapStory/mapstory/wiki/Repository-Management-and-Practices)
+[home]:(https://github.com/MapStory/mapstory/wiki/MapStory-Road-Map)
+[next]:(https://github.com/MapStory/mapstory/wiki/Temporal-Data-Model-Enhancements)

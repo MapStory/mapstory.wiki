@@ -109,6 +109,7 @@ these styles (with common preset lenses) should be used for classification and d
 Users should be able to toggle the basemap that is used in an edit session
 
 [<< Previous Section][prev] | [Road Map Home][home] | [Next Section>>][next]
-[prev]:[[Spatial-Narration-and-Story-Composer]]
-[home]:[[MapStory-Road-Map]]
-[next]:[[Profiles-and-Social-Features]]
+
+[prev]:(https://github.com/MapStory/mapstory/wiki/Spatial-Narration-and-Story-Composer)
+[home]:(https://github.com/MapStory/mapstory/wiki/MapStory-Road-Map)
+[next]:(https://github.com/MapStory/mapstory/wiki/Profiles-and-Social-Features)
