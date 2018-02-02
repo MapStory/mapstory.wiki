@@ -26,8 +26,4 @@ As a user, I expect to be able to find content based on the time periods I am in
 - Add layer-level temporal search filter to Layer and Story Explore tab using eras definitions from gazetteer
 - Add time-range text box tool to Layer and Story Explore tab that allows users to narrow to Layers and Stories with time spans within the defined range
 
-[<< Previous Section][prev] | [Road Map Home][home] | [Next Section>>][next]
-
-[prev]:(https://github.com/MapStory/mapstory/wiki/Data-Model-Definition)
-[home]:(https://github.com/MapStory/mapstory/wiki/MapStory-Road-Map)
-[next]:(https://github.com/MapStory/mapstory/wiki/Importer-Enhancements)
+[<< Previous Section](https://github.com/MapStory/mapstory/wiki/Data-Model-Definition) \| [Road Map Home](https://github.com/MapStory/mapstory/wiki/MapStory-Road-Map) \| [Next Section>>](https://github.com/MapStory/mapstory/wiki/Importer-Enhancements)

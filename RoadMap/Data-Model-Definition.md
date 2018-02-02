@@ -12,7 +12,7 @@ StoryLayers support three classes of geometry:
 - Lines
 - Polygons
 
-Furthermore these geometries must be projected in a well known EPSG projection. click [here](LINK) for a list of supported projections
+Furthermore these geometries must be projected in a well known EPSG projection. click [here](https://github.com/GeoNode/django-osgeo-importer#adding-support-for-additional-epsg-codes) for a list of supported projections
 
 Currently, we only support strongly-typed geometries. Future consideration should be given to mixed-type geometries (such as points _and_ polygons in the same file). this is of particular concern for KML and geoJSON files.
 
@@ -20,7 +20,7 @@ Each StoryLayer is assigned a unique ID and within the StoryLayer, each feature 
 
 ### Time
 
-See [Below](link to time section)
+See the [next section](https://github.com/MapStory/mapstory/wiki/Temporal-Data-Model-Enhancements)
 
 ### Attributes
 
@@ -102,8 +102,4 @@ Each MapStory also contains metadata to maintain data quality:
 Users should be able to attach tags to MapStories.  These tags would serve as a form of searchable metadata.
 
 
-[<< Previous Section]:[prev] | [Road Map Home]:[home] | [Next Section>>]:[next]
-
-[prev]:(https://github.com/MapStory/mapstory/wiki/Repository-Management-and-Practices)
-[home]:(https://github.com/MapStory/mapstory/wiki/MapStory-Road-Map)
-[next]:(https://github.com/MapStory/mapstory/wiki/Temporal-Data-Model-Enhancements)
+[<< Previous Section](https://github.com/MapStory/mapstory/wiki/Repository-Management-and-Practices) \| [Road Map Home](https://github.com/MapStory/mapstory/wiki/MapStory-Road-Map) \| [Next Section>>](https://github.com/MapStory/mapstory/wiki/Temporal-Data-Model-Enhancements)

@@ -45,8 +45,4 @@ Importer should enforce that geometries and incoming data have either well forma
 
 Null time values should also be allowed durring import.
 
-[<< Previous Section][prev] | [Road Map Home][home] | [Next Section>>][next]
-
-[prev]:(https://github.com/MapStory/mapstory/wiki/Temporal-Data-Model-Enhancements)
-[home]:(https://github.com/MapStory/mapstory/wiki/MapStory-Road-Map)
-[next]:(https://github.com/MapStory/mapstory/wiki/Spatial-Narration-and-Story-Composer)
+[<< Previous Section](https://github.com/MapStory/mapstory/wiki/Temporal-Data-Model-Enhancements) \| [Road Map Home](https://github.com/MapStory/mapstory/wiki/MapStory-Road-Map) \| [Next Section>>](https://github.com/MapStory/mapstory/wiki/Spatial-Narration-and-Story-Composer)
