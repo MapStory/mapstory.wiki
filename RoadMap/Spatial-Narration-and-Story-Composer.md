@@ -10,8 +10,6 @@ To enable scaling and long-term sustainability, the existing composer needs to b
 
 # New Composer
 
-# TODO: REVIEW
-
 ### Composer UX enhancements separate from the Templates
 These UX enhancements to composer respond to user pain points with the existing composer:
 
@@ -24,7 +22,6 @@ These UX enhancements to composer respond to user pain points with the existing 
 - Provide advice to users on styles that work well with particular types of layers
 edit story in CSS which is directly editable, for users that are comfortable with CSS
 
-# END REVIEW
 
 ## Current Story Data Model Components
 
