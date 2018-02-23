@@ -4,7 +4,7 @@ Thanks for taking time to test the MapStory.org beta release! Our development te
 
 _Quick Background_
 
-MapStory is a platform with four main purposes: hosting spatio-temporal data ("StoryLayers), version editing these StoryLayers for completeness and accuracy, telling "MapStories" that use StoryLayers and other types of information, and discovering all this content quicklty and easily. We've broken up the testing into these sections so you can target testing at the tasks you're most interested in.
+MapStory is a platform with four main purposes: 1) hosting spatio-temporal data ("StoryLayers), 2) version editing these StoryLayers for completeness and accuracy, 3) telling "MapStories" that use StoryLayers and other types of information, and 4) discovering all this content quicklty and easily. We've broken up the testing into these sections so you can target testing at the tasks you're most interested in.
 
 _Before you start testing, do these 3 things:_
 
