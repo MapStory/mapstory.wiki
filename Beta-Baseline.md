@@ -19,24 +19,24 @@ KEY:
 - F: Future release
 - 1 (high priority), 2 (lower priority), 3 (lowest priority)
 
-Component | Feature |  Live on MapStory.org | Live on Beta | Priority  
+Component | Feature |  Live on MapStory.org | Live on Staging | Needed for Beta Launch 
 ------------ | -------------------- | ------------ | ------------ | -------------
-Data Importer | Import SHP files | Y | Y
-Data Importer | Import CSV files | Y | Y
-Data Importer | Importer Raster files | N | F
-Data Importer | Enable users to download datasets | Y | Y
-Data Importer | Provide good documentation to user on importing | Y | Y
-Icons Commons | Upload icons as svg | Y | Y
-Icons Commons | Upload collections of icons as svg | N | N | 3
-Icons Commons | Use icons to style a story | Y | N | 2
-Create Layer tool | Let new user create layers | Y | Y | 1
-Create Layer tool | Let created layers be version editable by owner | Y | Y
-Create Layer tool | Let created layers be version editable by other Users | N | N | 1
-Collaborative Version Edit tool | Let layers be version editable by other users | Y | Y | 1
-Collaborative Version Edit tool | Enable all edits to be tracked by user accounts (versioned editing) | Y | Y
-Collaborative Version Edit tool | Enable user to manage editing permissions for their layer | N | F
-Collaborative Version Edit tool | Enable administrator to activate and deactivate community editing on a layer | N | F
-Append Tool | Enable user to upload large numbers of edits to a StoryLayer tracked in version history | N | N | 2
+Data Importer | Import SHP files | Y | Y | Y
+Data Importer | Import CSV files | Y | Y | Y
+Data Importer | Importer Raster files | N | N | N
+Data Importer | Enable users to download datasets | Y | Y | Y
+Data Importer | Provide good documentation to user on importing | Y | Y | Y
+Icons Commons | Upload icons as svg | Y | Y | N
+Icons Commons | Upload collections of icons as svg | Y | Y | N
+Icons Commons | Use icons to style a story | N | N | N
+Create Layer tool | Let new user create layers | N | N | Y
+Create Layer tool | Let created layers be version editable by owner | N | N | Y
+Create Layer tool | Let created layers be version editable by other Users | N | N | Y
+Collaborative Version Edit tool | Let layers be version editable by other users | N | N | Y
+Collaborative Version Edit tool | Enable all edits to be tracked by user accounts (versioned editing) | Y | Y | Y
+Collaborative Version Edit tool | Enable user to manage editing permissions for their layer | N | N | N
+Collaborative Version Edit tool | Enable administrator to activate and deactivate community editing on a layer | N | N | N
+Append Tool | Enable user to upload large numbers of edits to a StoryLayer tracked in version history | N | N | Y
 Composer | Enable user to compose MapStory with styled StoryLayers, chapters, boxes and pins | Y | Y | 1
 Composer | Enable user to customize the title of the StoryLayers as they appear in their MapStory, as well as determine which attributes in a StoryLayer will appear as part of the legend | Y | Y | 1
 Composer | Enable user to create StoryPins that extend to the same time extents as StoryLayers | N | F
