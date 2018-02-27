@@ -37,25 +37,25 @@ Collaborative Version Edit tool | Enable all edits to be tracked by user account
 Collaborative Version Edit tool | Enable user to manage editing permissions for their layer | N | N | N
 Collaborative Version Edit tool | Enable administrator to activate and deactivate community editing on a layer | N | N | N
 Append Tool | Enable user to upload large numbers of edits to a StoryLayer tracked in version history | N | N | Y
-Composer | Enable user to compose MapStory with styled StoryLayers, chapters, boxes and pins | Y | Y | 1
-Composer | Enable user to customize the title of the StoryLayers as they appear in their MapStory, as well as determine which attributes in a StoryLayer will appear as part of the legend | Y | Y | 1
-Composer | Enable user to create StoryPins that extend to the same time extents as StoryLayers | N | F
-Composer | Enable user to upload many StoryPins at once | Y | Y
-Publisher | Enable user to publish a MapStory to the public | Y | Y
-Publisher | Enable user to publish a StoryLayer to the public | Y | Y
-Publisher | Enable published MapStories to persist styles and settings defined by user in Composer | Y | Y
-Publisher | Enable published StoryLayers to persist the zoom extent, timeline, legend and feature types as set by user who uploaded or created the StoryLayer | Y | Y (with Polygons) | 1
-Publisher | Enable MapStory to be played on a continuous loop | Y | Y (for single chapter stories | 1
-Publisher | Enable MapStory or StoryLayer to be viewed on a desktop of tablet | Y | Y
-Search | Enable published StoryLayers or MapStories to be filtered by categories | Y | Y
-Search | Enable published StoryLayers or MapStories to be filtered by tags | Y | Y | 2
-Search | Enable published StoryLayers or MapStories to be filter by spatial and temporal filters | N | F
-Peer Review & Support | Enable users to flag layers | Y | Y | 2
-Peer Review & Support | Enable users to provide threaded comments on content | N (MapStories) | N (MapStories) | 2
-Peer Review & Support | Enable users to rate content on a 5-star scale | N (MapStories | N (MapStories) | 2
-Peer Review & Support | Enable users to send direct private messages to one another | Y | Y
-Peer Review & Support | Enable users to author journal articles for all users to read | Y | Y | 2
-Peer Review & Support | Provide introductory trainings for users | Y | Y
-Peer Review & Support | Provide a way for users to join a Volunteer Technical Community | Y | Y
-Profile | Enable users to manage a profile that presents all of the StoryLayers, MapStories, journal entries, and icons and activities a user taken the platform | Y | Y
-Profile | Enable a group or organization to manage a profile that presents the users involved in their group, and their respective StorLayers, MapStories, journal entries, icons and activities taken on the platform | Y | Y
+Composer | Enable user to compose MapStory with styled StoryLayers, chapters, boxes and pins | N | N | Y
+Composer | Enable user to customize the title of the StoryLayers as they appear in their MapStory, as well as determine which attributes in a StoryLayer will appear as part of the legend | N | N | Y
+Composer | Enable user to create StoryPins that extend to the same time extents as StoryLayers | N | N | Y
+Composer | Enable user to upload many StoryPins at once | Y | Y | Y
+Publisher | Enable user to publish a MapStory to the public | Y | Y | Y
+Publisher | Enable user to publish a StoryLayer to the public | Y | Y | Y
+Publisher | Enable published MapStories to persist styles and settings defined by user in Composer | N | N | Y
+Publisher | Enable published StoryLayers to persist the zoom extent, timeline, legend and feature types as set by user who uploaded or created the StoryLayer | Y | Y | Y
+Publisher | Enable MapStory to be played on a continuous loop | N | N | N
+Publisher | Enable MapStory or StoryLayer to be viewed on a desktop of tablet | Y | Y | Y
+Search | Enable published StoryLayers or MapStories to be filtered by categories | Y | Y | Y
+Search | Enable published StoryLayers or MapStories to be filtered by tags | Y | Y | Y
+Search | Enable published StoryLayers or MapStories to be filter by spatial and temporal filters | N | N | N
+Peer Review & Support | Enable users to flag layers | Y | Y | Y
+Peer Review & Support | Enable users to provide threaded comments | Y (StoryLayers) | Y (StoryLayers) | Y
+Peer Review & Support | Enable users to rate content on a 5-star scale | Y (StoryLayers) | Y (StoryLayers) | Y
+Peer Review & Support | Enable users to send direct private messages to one another | Y | Y | Y
+Peer Review & Support | Enable users to author journal articles for all users to read | Y | Y | Y
+Peer Review & Support | Provide introductory trainings for users | Y | Y | Y
+Peer Review & Support | Provide a way for users to join a Volunteer Technical Community | Y | Y | N
+Profile | Enable users to manage a profile that presents all of the StoryLayers, MapStories, journal entries, and icons and activities a user taken the platform | Y | Y | Y
+Profile | Enable a group or organization to manage a profile that presents the users involved in their group, and their respective StorLayers, MapStories, journal entries, icons and activities taken on the platform | Y | Y | N
