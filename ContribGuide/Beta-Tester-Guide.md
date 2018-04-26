@@ -23,4 +23,4 @@ _Once you’re ready to test:_
   - To test search/discovery, [use this survey](https://rey52.typeform.com/to/kJ2WrO)
 2. As you complete the survey, feel free to submit “Feedback” tickets with our UserSnap tool to explain any problems you encounter in a more visual way. Just click “feedback” button at the bottom right of any page on mapstory.org. Watch [this video](https://www.youtube.com/watch?v=L-OvbrSIjM4) for more information.
 3. If you feel comfortable, go further and report bugs or feature ideas directly into our [Github repository](https://github.com/MapStory/mapstory/issues). Remember to follow our [guidelines](https://github.com/MapStory/mapstory/wiki/Creating-Issues) for creating bug reports or feature requests in Github.
-4. Check in anytime with the progress of our development team on our [Waffle board](https://waffle.io/MapStory/mapstory).
+4. Check in anytime with the progress of our development team on our [ZenHub](https://github.com/MapStory/mapstory/wiki/Beta-Tester-Guide#boards?repos=22082722,95048190).
