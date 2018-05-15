@@ -41,8 +41,8 @@ Composer | Enable user to compose MapStory with styled StoryLayers, chapters, bo
 Composer | Enable user to customize the title of the StoryLayers as they appear in their MapStory, as well as determine which attributes in a StoryLayer will appear as part of the legend | N | N | Y
 Composer | Enable user to create StoryPins that extend to the same time extents as StoryLayers | N | N | Y
 Composer | Enable user to upload many StoryPins at once | Y | Y | Y
-Publisher | Enable user to publish a MapStory to the public | Y | Y | Y
-Publisher | Enable user to publish a StoryLayer to the public | Y | Y | Y
+Publisher | Enable user to publish a MapStory to the public and play it quickly and cleanly | Y | Y | Y
+Publisher | Enable user to publish a StoryLayer to the public and play it quickly and cleanly | Y | Y | Y
 Publisher | Enable published MapStories to persist styles and settings defined by user in Composer | N | N | Y
 Publisher | Enable published StoryLayers to persist the zoom extent, timeline, legend and feature types as set by user who uploaded or created the StoryLayer | Y | Y | Y
 Publisher | Enable MapStory to be played on a continuous loop | N | N | N
