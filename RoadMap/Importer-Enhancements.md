@@ -35,9 +35,9 @@ Additional consideration should be given to other Raster formats such as ADRG/ED
 
 ## Thumbnails
 
-- Add animated-thumbnail auto-generator for StoryLayers and MapStory thumbnails
+- ~~Add animated-thumbnail auto-generator for StoryLayers and MapStory thumbnails~~
 - Animated thumbnails should appear in social media cards as well
-- onece auto-generated animated thumbnails are in palce, the `user-upload` feature of thumbnails should be removed
+- ~~once auto-generated animated thumbnails are in palce, the `user-upload` feature of thumbnails should be removed~~
 
 ## Temporal component of Importer
 
