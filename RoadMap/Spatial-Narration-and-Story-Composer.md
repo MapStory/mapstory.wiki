@@ -13,12 +13,13 @@
 ### Composer UX enhancements separate from the Templates
 These UX enhancements to composer respond to user pain points with the existing composer:
 
-- Let me see a full preview of my MapStory before I publish
-- Let me more easily see all the elements I’ve added to my mapstory in composer (i.e. Table of Contents)
+- ~~Let me see a full preview of my MapStory before I publish~~
+- ~~Let me more easily see all the elements I’ve added to my mapstory in composer (i.e. Table of Contents)~~
 - Improve the StoryPin time picker, and make sure StoryPins can extend to the full time range that StoryLayers can (geologic time)
 - Allow me to search/find features from a layer while in a story composer session from map or table view
 - Let me copy StoryLayers to different chapters, if I want to use the same StoryLayer twice, rather than having to go back to the search modal again
 - Allow me to select styles created by other storytellers and apply them to the same StoryLayer in their story
+- Allow me to select StoryPins created by other storytellers and apply them to my MapStory
 - Provide advice to users on styles that work well with particular types of layers
 edit story in CSS which is directly editable, for users that are comfortable with CSS
 
