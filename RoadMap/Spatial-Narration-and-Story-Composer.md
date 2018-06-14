@@ -1,11 +1,11 @@
 
 ## Rewrite existing Composer in StoryTools w/ new UI
 
-~~To enable scaling and long-term sustainability, the existing composer needs to be re-written in StoryTools instead of existing MapLoom. The composer re-write should support all the workflows in the current composer unless changes have been decided upon by Product Owners, development leads and designers during the user testing, design and development phase.
+~~To enable scaling and long-term sustainability, the existing composer needs to be re-written in StoryTools instead of existing MapLoom. The composer re-write should support all the workflows in the current composer unless changes have been decided upon by Product Owners, development leads and designers during the user testing, design and development phase.~~
 
   - For a summary-view of requirements for the existing composer, review the "Beta Baseline" list [here](https://github.com/MapStory/mapstory/wiki/MapStory.org-Beta-Baseline).
   - For a detailed list of user requirements for the existing composer, review the User Survey on Story Composition in the Beta Tester Guide [here](https://github.com/MapStory/mapstory/wiki/Beta-Tester-Guide).
-  - For design mockups driving the composer rewrite, reach out to @darinacosta for access to Invision~~
+  - For design mockups driving the composer rewrite, reach out to @darinacosta for access to Invision
 
 
 # New Composer
