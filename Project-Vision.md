@@ -1,6 +1,8 @@
 # What MapStory is all About
 
+MapStory.org is the free atlas of change that everyone can edit. We are a community, not a company, working to organize humanity’s shared knowledge about how the world evolves geographically over time, and to make this knowledge easily accessible as an open educational resource.
 
+The MapStory community’s work breaks down into big tasks. We call them the “4 Cs”. First, once you’ve created a profile, you can **collect** spatio-temporal data and import it. We call each dataset imported into MapStory.org a “StoryLayer”. Second you can **compose** MapStories that provide nuanced understanding of historical change by combining StoryLayers and other narrative elements, like images, text, or video. Third, you can **curate** the accuracy and quality of content presented in MapStory.org by adding ratings, checking metadata, making comments and committing version edits to the actual StoryLayers themselves, much like you might edit a Wikipedia page. Finally you can **convey** the content (StoryLayers and MapStories) you create to a world of viewers either on MapStory.org or as embeds on other sites on the web.
 
 # Where We've Been
 
@@ -21,6 +23,8 @@ Technical tickets from the prototype platform are archived in the [MapStory-Meta
 In 2015 funding was secured to undergo a complete re-engineering of the platform, specifically focused on integrating "community editing" for layers, as was always envisioned, and on improving the storytelling and overall user experience. The Roadmap governing the rebuild is available [here](https://github.com/MapStory/mapstory/wiki/MapStory-Road-Map) and technical tickets for the rebuild are [here](https://github.com/MapStory/mapstory/issues)
 
 # Where We are Now
+
+
 
 # Where Were Going
 
