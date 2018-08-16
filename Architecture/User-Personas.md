@@ -1,6 +1,6 @@
 These 10 personas and hypothetical scenarios represent the type of activity we seek to empower with MapStory.
 
-1. 	I’m a geospatial analyst…
+1. 	I’m a geospatial analyst
  
  I want to use MapStory to complete a spatial history of sub-national political boundaries (districts) of Afghanistan in order to support our research on their political situation. I have a few print maps that I will rectify in warper.mapstory.org and upload to MapStory, so they are available. I will probably also use QGIS to trace these maps and generate a shapefile with a few timeslices to upload to MapStory, for starters. I will make that StoryLayer editable, and begin adding and editing polygons as I learn more in my research. When I’ve got the StoryLayer complete and accurate, I will use it in a MapStory, so that I can add contextual information in the Chapter Info and StoryPins in order to better explain the phenomena to my supervisor.
  
