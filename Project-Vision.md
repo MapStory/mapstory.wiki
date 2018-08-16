@@ -1,4 +1,4 @@
-# What MapStory is all About
+# What MapStory is All About
 
 MapStory.org is the free atlas of change that everyone can edit. We are a community, not a company, working to organize humanity’s shared knowledge about how the world evolves geographically over time, and to make this knowledge easily accessible as an open educational resource.
 
