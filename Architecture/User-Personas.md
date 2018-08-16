@@ -1,4 +1,4 @@
-These 10 personas represent archetypes of the users we seek to empower with MapStory.
+These 10 personas and hypothetical scenarios represent the type of activity we seek to empower with MapStory.
 
 1. 	I’m a geospatial analyst…
  
