@@ -22,9 +22,9 @@ Technical tickets from the prototype platform are archived in the [MapStory-Meta
 
 In 2015 funding was secured to undergo a complete re-engineering of the platform, specifically focused on integrating "community editing" for layers, as was always envisioned, and on improving the storytelling and overall user experience. The Roadmap governing the rebuild is available [here](https://github.com/MapStory/mapstory/wiki/MapStory-Road-Map) and technical tickets for the rebuild are [here](https://github.com/MapStory/mapstory/issues)
 
-# Where We are Now
+# Where We Are Now
 
 
 
-# Where Were Going
+# Where We Are Going
 
