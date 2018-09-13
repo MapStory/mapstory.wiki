@@ -1,6 +1,6 @@
 **MapStory Beta Testers Guide**
 
-Thanks for taking time to test the MapStory.org beta release! Our development team has worked really hard to get it ready for you to test, and stands ready to respond to feedback as quickly as possible.  This guide can be used as a reference to help you test with efficiency and productivity. Depending on the complexity of the data you’re testing with, or the mapstory you aim to tell, testing should be able to be completed in an hour or less.
+Thanks for taking time to test the MapStory.org beta release! This guide can be used as a reference to help you test with efficiency and productivity. Depending on the complexity of the data you’re testing with, or the mapstory you aim to tell, testing should be able to be completed in an hour or less.
 
 **_Quick Background_**
 
