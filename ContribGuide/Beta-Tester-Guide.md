@@ -6,7 +6,7 @@ Thanks for taking time to test the MapStory.org beta release! This guide can be 
 
 MapStory is a platform with four main purposes: 
 
-1. **Collecting** spatio-temporal data ("StoryLayers)
+1. **Collecting** spatio-temporal data ("StoryLayers")
 2. **Curating** these StoryLayers for completeness and accuracy
 3. **Composing** "MapStories" that use StoryLayers and other types of information, and
 4. **Conveying** all this content quickly and easily for a global audience. 
