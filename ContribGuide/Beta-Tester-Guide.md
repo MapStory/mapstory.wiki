@@ -17,7 +17,7 @@ We've broken up the testing into these sections so you can target testing at the
 
 1. Get acquainted with the MapStory vision by watching the [Get Started videos](https://mapstory.org/getstarted)
 2. Review the feature specifications that drove the [MapStory Beta development](https://github.com/MapStory/mapstory/wiki/Beta-Baseline)
-3. Read the [2017 Roadmap](https://github.com/MapStory/mapstory/wiki/MapStory-Road-Map) to see what we’re already working on to improve the beta.
+3. Make sure you have a dataset to use and a MapStory you want to tell for your testing. If you don't have these, we have exemplars available in a DropBox. Email marino@mapstory.org to request access to those exemplars.
 
 **_Once you’re ready to test:_**
 
