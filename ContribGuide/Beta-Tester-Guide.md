@@ -4,7 +4,14 @@ Thanks for taking time to test the MapStory.org beta release! Our development te
 
 _Quick Background_
 
-MapStory is a platform with four main purposes: 1) hosting spatio-temporal data ("StoryLayers), 2) version editing these StoryLayers for completeness and accuracy, 3) telling "MapStories" that use StoryLayers and other types of information, and 4) discovering all this content quicklty and easily. We've broken up the testing into these sections so you can target testing at the tasks you're most interested in.
+MapStory is a platform with four main purposes: 
+
+1. Collecting spatio-temporal data ("StoryLayers)
+2. Curating these StoryLayers for completeness and accuracy
+3. Composing "MapStories" that use StoryLayers and other types of information, and
+4. Conveying all this content quickly and easily for a global audience. 
+
+We've broken up the testing into these sections so you can target testing at the tasks you're most interested in.
 
 _Before you start testing, do these 3 things:_
 
@@ -14,7 +21,7 @@ _Before you start testing, do these 3 things:_
 
 _Once you’re ready to test:_
 
-1. Open one of our surveys, follow its prompts, and enter your answers. All testing will be done on the mapstory.org site.
+1. Open one of the surveys, follow its prompts, and enter your answers. All testing will be done on the mapstory.org site
 
   - If this is your first time testing, you should start with [this survey](https://rey52.typeform.com/to/qtFQob) focused on account creation. After completing this, you'll be able to move on to the other testing areas.
   - To test uploading and creating StoryLayers, [use this survey](https://rey52.typeform.com/to/v3A36d).
