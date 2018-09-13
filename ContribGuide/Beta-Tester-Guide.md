@@ -23,11 +23,11 @@ We've broken up the testing into these sections so you can target testing at the
 
 1. Open one of the surveys, follow its prompts, and enter your answers. All testing will be done on the mapstory.org site
 
-  - If this is your first time testing, you should start with [this survey](https://rey52.typeform.com/to/qtFQob) focused on account creation. After completing this, you'll be able to move on to the other testing areas.
-  - To test uploading and creating StoryLayers, [use this survey](https://rey52.typeform.com/to/v3A36d).
-  - To test the versioned editing of StoryLayers [use this survey](https://rey52.typeform.com/to/G4SSRr)
-  - To test the MapStory composer, [use this survey](https://rey52.typeform.com/to/U2GlO3)
-  - To test search/discovery, [use this survey](https://rey52.typeform.com/to/kJ2WrO)
+   - If this is your first time testing, you should start with [this survey](https://rey52.typeform.com/to/qtFQob) focused on account creation. After completing this, you'll be able to move on to the other testing areas.
+   - To test uploading and creating StoryLayers, [use this survey](https://rey52.typeform.com/to/v3A36d).
+   - To test the versioned editing of StoryLayers [use this survey](https://rey52.typeform.com/to/G4SSRr)
+   - To test the MapStory composer, [use this survey](https://rey52.typeform.com/to/U2GlO3)
+   - To test search/discovery, [use this survey](https://rey52.typeform.com/to/kJ2WrO)
 2. As you complete the survey, feel free to submit “Feedback” tickets with our UserSnap tool to explain any problems you encounter in a more visual way. Just click “feedback” button at the bottom right of any page on mapstory.org. Watch [this video](https://www.youtube.com/watch?v=L-OvbrSIjM4) for more information.
 3. If you feel comfortable, go further and report bugs or feature ideas directly into our [Github repository](https://github.com/MapStory/mapstory/issues). Remember to follow our [guidelines](https://github.com/MapStory/mapstory/wiki/Creating-Issues) for creating bug reports or feature requests in Github.
 4. Check in anytime with the progress of our development team on our [ZenHub](https://github.com/MapStory/mapstory/wiki/Beta-Tester-Guide#boards?repos=22082722,95048190).
