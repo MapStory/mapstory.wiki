@@ -2,7 +2,7 @@
 
 Thanks for taking time to test the MapStory.org beta release! Our development team has worked really hard to get it ready for you to test, and stands ready to respond to feedback as quickly as possible.  This guide can be used as a reference to help you test with efficiency and productivity. Depending on the complexity of the data you’re testing with, or the mapstory you aim to tell, testing should be able to be completed in an hour or less.
 
-_Quick Background_
+**_Quick Background_**
 
 MapStory is a platform with four main purposes: 
 
@@ -13,13 +13,13 @@ MapStory is a platform with four main purposes:
 
 We've broken up the testing into these sections so you can target testing at the tasks you're most interested in.
 
-_Before you start testing, do these 3 things:_
+**_Before you start testing, do these 3 things:_**
 
 1. Get acquainted with the MapStory vision by watching the [Get Started videos](https://mapstory.org/getstarted)
 2. Review the feature specifications that drove the [MapStory Beta development](https://github.com/MapStory/mapstory/wiki/Beta-Baseline)
 3. Read the [2017 Roadmap](https://github.com/MapStory/mapstory/wiki/MapStory-Road-Map) to see what we’re already working on to improve the beta.
 
-_Once you’re ready to test:_
+**_Once you’re ready to test:_**
 
 1. Open one of the surveys, follow its prompts, and enter your answers. All testing will be done on the mapstory.org site
 
