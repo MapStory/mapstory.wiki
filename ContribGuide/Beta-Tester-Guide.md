@@ -15,7 +15,7 @@ We've broken up the testing into these sections so you can target testing at the
 
 **_Before you start testing, do these 3 things:_**
 
-1. Get acquainted with the MapStory vision by watching the [Get Started videos](https://mapstory.org/getstarted)
+1. Get acquainted with the MapStory vision by watching the [Get Started videos](https://mapstory.org/getstarted). You'll especially want to focus on the ones for importing data, editing StoryLayers and composing MapStories.
 2. Review the feature specifications that drove the [MapStory Beta development](https://github.com/MapStory/mapstory/wiki/Beta-Baseline)
 3. Make sure you have a dataset to use and a MapStory you want to tell for your testing. If you don't have these, we have exemplars available in a DropBox. For Tester Data, click [here](https://www.dropbox.com/sh/fmbu9zi1r9xri4g/AAAjZH8J2VRpuhal4Y9r33pYa?dl=0). For recipes to make a MapStory, as well as the layer data required, click [here](https://www.dropbox.com/sh/zgnhxkc1vg71wkh/AABplN8sJK736wBIj0Vnz61Qa?dl=0).
 
