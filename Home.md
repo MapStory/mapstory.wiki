@@ -10,7 +10,7 @@ Are you a MapStory user? Part of the team? Someone from the open source communit
 * [[How to request a design story]]
 * [[How to create a milestone]]
 
-## Contributor Guides
+## Developer Guides
 Just joined the team or planning to develop on the project? Here are some styleguides and contribution guidelines that will help you get up to speed:
 
 * [[How to Contribute]]
@@ -22,7 +22,11 @@ Just joined the team or planning to develop on the project? Here are some styleg
 * [[Python Styleguide]]
 * [[Testing Guide]]
 
-## Site Map
+## Community Content Initiatives
+
+## About the MapStory Foundation
+
+## MapStory.org Site Map
 We've got a site map as well as some documentation about where to find particular templates, Javascript assets, etc., and where we're overriding or relying on other open source projects for our UI. Check out the [[Site Map]] page for the deep dive.
 
 ## MapStory.org Roadmap
