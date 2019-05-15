@@ -24,6 +24,12 @@ Have you experienced a problem while using MapStory? If so, we welcome you to cr
 * [[How to request a design story]]
 * [[How to create a milestone]]
 
+## Connect In-Person
+* Join a MapTime MeetUp
+* Host a MapStory Slam
+* Contact MapStory Foundation
+* Request MapStory Swag
+
 ## User Training Guides
 
 ## Developer Guides
