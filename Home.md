@@ -6,6 +6,8 @@ MapStory is the free atlas of change that everyone can edit. We are a community,
 
 ## Help Out with a Community Initiative!
 
+Every year the MapStory Foundation works with sponsors and mapstorytellers to spearhead Community Initiatives around priority content areas. Right now the MapStory community is working together on Initiatives that address invasive species, political gerrymandering, women’s history, beer and more. Click on an Initiative below to learn more. If you have an idea for a future Community Initiative, or you would like to financially support a Community Initiative, email info@mapstory.org.
+
 ## Creating Issues
 Have you experienced a problem while using MapStory? If so, we welcome you to create an issue that our open-source developer community can work to address!  Before you submit an issue, please search our existing issues in Github so we avoid duplicates. Also, take a look at the Guidelines below. Following these guidelines will help your issue to be prioritized and placed in our scrum pipeline. 
 
