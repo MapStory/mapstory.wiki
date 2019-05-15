@@ -30,7 +30,7 @@ Have you experienced a problem while using MapStory? If so, we welcome you to cr
 * [[How to create a milestone]]
 
 ## Connect In-Person
-* Join a MapTime MeetUp
+* Join a [MapTime Meetup](http://maptime.io/)
 * Host a MapStory Slam
 * Contact MapStory Foundation
 * Request MapStory Swag
