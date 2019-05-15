@@ -32,8 +32,7 @@ Have you experienced a problem while using MapStory? If so, we welcome you to cr
 ## Connect In-Person
 * Join a [MapTime Meetup](http://maptime.io/)
 * Host a MapStory Slam
-* Contact MapStory Foundation
-* Request MapStory Swag
+* Email the MapStory Foundation: info@mapstory.org
 
 ## User Training Guides
 
