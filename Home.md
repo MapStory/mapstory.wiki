@@ -1,7 +1,11 @@
 Welcome to the MapStory wiki! MapStory officially supports IE 9+, FF 31+, and Chrome 52.5+.
 
+## About MapStory
+
+## Help Out with a Community Initiative!
+
 ## Creating Issues
-Are you a MapStory user? Part of the team? Someone from the open source community? Whatever the answer, these guidelines will help you help the team deliver quality work efficiently! Please take a peek before you submit an issue, or follow these guidelines before re-opening an issue the team has closed for lack of detail.
+Have you experienced a problem while using MapStory? If so, we welcome you to create an issue that our open-source developer community can work to address!  Before you submit an issue, please search our existing issues in Github so we avoid duplicates. Also, take a look at the Guidelines below. Following these guidelines will help your issue to be prioritized and placed in our scrum pipeline. 
 
 * [[Creating Issues]] (overview)
 * [[How to request a feature]]
@@ -9,6 +13,8 @@ Are you a MapStory user? Part of the team? Someone from the open source communit
 * [[How to report a bug]]
 * [[How to request a design story]]
 * [[How to create a milestone]]
+
+## User Training Guides
 
 ## Developer Guides
 Just joined the team or planning to develop on the project? Here are some styleguides and contribution guidelines that will help you get up to speed:
