@@ -23,5 +23,5 @@ Email info@mapstory.org
 
 ## Financials
 
-[2017 Form 990](https://www.scribd.com/document/410494971/The-Mapstory-Foundation-2017-990)
-[2016 Form 990](https://www.scribd.com/document/410494970/The-MapStory-Foundation-2016-990)
+*[2017 Form 990](https://www.scribd.com/document/410494971/The-Mapstory-Foundation-2017-990)
+*[2016 Form 990](https://www.scribd.com/document/410494970/The-MapStory-Foundation-2016-990)
