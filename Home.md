@@ -19,6 +19,7 @@ Every year the MapStory Foundation works with sponsors and mapstorytellers to sp
 * [[Women's History]]
 * [[Invasive Species]]
 * [[Beer]]
+* [[Local]]
 
 ## Creating Issues
 Have you experienced a problem while using MapStory? If so, we welcome you to create an issue that our open-source developer community can work to address!  Before you submit an issue, please search our existing issues in Github so we avoid duplicates. Also, take a look at the Guidelines below. Following these guidelines will help your issue to be prioritized and placed in our scrum pipeline. 
