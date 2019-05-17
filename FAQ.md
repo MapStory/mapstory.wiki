@@ -59,6 +59,8 @@ We're not sure yet. Try a really big one and let us know how it went!
 ### Can I upload data or compose a MapStory that focuses on a specific, living person?
 No. MapStories can only specifically target individuals who are either deceased or who are considered public figures in the public domain (i.e. Hillary Clinton or Donald Trump).
 
+### How do I cite sources that I use to gather my data for a StoryLayer?
+Every source that you consult as part of any research should be referenced in the “Data Sources” field of a StoryLayer’s metadata. Failure to site sources could result in a StoryLayer being removed from the public mapstory.org site.
 
 ### How can I connect with the MapStory Foundation?
 If you are a developer, visit www.github.com/MapStory to learn more about the code base.
