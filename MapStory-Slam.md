@@ -1,10 +1,8 @@
-# About
-
 MapStory Slams are informal events in local communities that bring together MapStorytellers for a few hours of collaborative data development and storytelling. Slams can provide a great extra-curricular activity in schools, a strategy for brainstorming and creativity in an office, or as a way to bring community stakeholders together around an issue of common concern.
 
 ![](https://drive.google.com/drive/u/1/folders/0B0ETSwzxOdiUV3ByNGRCTG9fMDQ)
 
-# Organize Your Own MapStory Slam
+## Organize Your Own MapStory Slam
 
 Hosting your own Slam is simple. 
 
@@ -27,5 +25,5 @@ Your Slam can look and feel however you like! In general, we've seen the followi
 * **Set a Target**: Motivate engagement by setting numerical goals, such as the # of StoryLayer edits you hope to achieve as a group, or the number of MapStories you want to publish
 * **End with Lighting Talks**: Set aside time at the end of your Slam for some participants to share their work in quick lightning style talks
 
-![](https://drive.google.com/drive/u/1/folders/0B0ETSwzxOdiUV3ByNGRCTG9fMDQ)
+![](https://drive.google.com/file/d/0B0ETSwzxOdiUZkdlQmZZOFhhNTg/view?usp=sharing)
 
