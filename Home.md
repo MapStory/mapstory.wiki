@@ -36,7 +36,7 @@ Have you experienced a problem while using MapStory? If so, we welcome you to cr
 * Email the MapStory Foundation: info@mapstory.org
 
 ## User Guides
-* [Get Started](https://mapstory.org/getstarted) guides on MapStory.org
+* [Get Started Guides ](https://mapstory.org/getstarted)
 * [YouTube Channel](https://www.youtube.com/user/MapStories/)
 * [User Journal](https://mapstory.org/journal/)
 
