@@ -14,6 +14,7 @@ Email info@mapstory.org
 
 # Media, Reports and Strategy Documents
 
+* Atlantic Magazine feature: _[One Mapping Service to Rule Them All](https://www.citylab.com/life/2014/10/one-mapping-service-to-rule-them-all/382112/)_
 * [MapStory Prospectus](https://www.scribd.com/document/120812012/MapStory-Prospectus)
 * [Strategic Plan](https://www.scribd.com/document/212324794/Strategic-Plan)
 * White Paper: [MapStory and the Digital Humanities](https://www.scribd.com/document/212328402/MapStory-and-the-Digital-Humanities)
