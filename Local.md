@@ -1,17 +1,18 @@
-=== Lead: [https://mapstory.org/storyteller/nitin/ Nitin Gadia] ===
+### Lead
+[Nitin Gadia](https://mapstory.org/storyteller/nitin/)
 
-===Components===
+### Components
 *Infrastructure
 *Land use
 *Boundaries
 *People (population density)
 *Places (placenames, linked with longitudinal gazetteer)
 
-===General approach===
+### General approach
 *Depth: Start with a complete mapstory of Ames, Iowa, USA including the political hierarchies it is in.
 *Breadth: Do basic MapStory of whole world, of basic political boundaries, settlements, human fossils and their founding or dates.
 
-===Styling===
+### Styling
 
 As with other mapping websites or applications, there will be multiple styles.
 
