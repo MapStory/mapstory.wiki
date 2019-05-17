@@ -18,10 +18,10 @@ The MapStory platform came into being through the contributions of many dedicate
 * Jonathan Marino
 * Laurence Cramer
 * Kevin Copas
-_* Joe Pierson_
-_* Bernie Colyandro_
-_* Emily Loux_
-_* Alyssa Wright_
+* _Joe Pierson_
+* _Bernie Colyandro_
+* _Emily Loux_
+* _Alyssa Wright_
 
 ### Software Engineers
 
