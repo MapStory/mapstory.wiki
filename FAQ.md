@@ -1,14 +1,14 @@
-# What is MapStory.org?
+### What is MapStory.org?
 MapStory.org is the atlas of change that everyone can edit. It is a free and open source
 website where scholars and students can crowdsource spatio-temporal data, version edit
 these data, and use data and other media (i.e. text, images, videos) to create MapStories.
 
-# What is a MapStory?
+### What is a MapStory?
 A MapStory is a digital object that visualizes and explains phenomena that occur on Earth
 over time. In MapStory.org, MapStories function sort of like YouTube videos. They can be
 searched for, played, shared on social media, and embedded on third party websites.
 
-# Who operates MapStory.org?
+### Who operates MapStory.org?
 MapStory.org is sustained by the MapStory Foundation, a 501(c)3 nonprofit organization
 registered in Alexandria, Virginia in 2012. The MapStory Foundation is led by a Board of
 Trustees currently chaired by Dr. Christopher Tucker. Dr. Tucker is also the original founder
@@ -16,13 +16,13 @@ of MapStory.org. The MapStory Foundation also works with a wide range of partner
 including Boundless Spatial, Prominent Edge, Terranodo, Arizona State University Decision
 Theatre, American Geographical Society and the Washington DC Public Library.
 
-# How is MapStory.org funded?
+### How is MapStory.org funded?
 As a nonprofit organization, MapStory.org is sustained primarily through direct donations
 from its Board of Trustees and growing community of registered users and supporters. The
 MapStory Foundation has also received grants from federal government agencies and
 private foundations to advance specific features in its open source codebase.
 
-# How is MapStory.org different from other mapping tools?
+### How is MapStory.org different from other mapping tools?
 1. MapStory.org is committed to advancing the global data commons and thus keeps its
 code open source and data contributions openly licensed. This sets it apart from
 many commercial mapping software tools.
@@ -32,7 +32,7 @@ tools that don’t place such a priority on time.
 3. MapStory.org supports temporal mapping for points, lines, and polygons, setting it
 apart from other mapping tools that do support time but are limited to points only.
 
-# Where can I go for more information?
+### Where can I go for more information?
 If you are a developer, visit www.github.com/MapStory to learn more about the code base.
 Contact the MapStory Foundation team directly at info@mapstory.org to discuss ideas for
 improvement or collaboration. Or, reach out to us via social media at twitter.com/mapstory
