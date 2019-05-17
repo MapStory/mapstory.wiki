@@ -3,7 +3,6 @@ MapStory Slams are informal events in local communities that bring together MapS
 ![](https://drive.google.com/drive/u/1/folders/0B0ETSwzxOdiUV3ByNGRCTG9fMDQ)
 
 ## Organize Your Own MapStory Slam
-
 Hosting your own Slam is simple. 
 
 ### First, confirm who's in charge
