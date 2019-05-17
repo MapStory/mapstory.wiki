@@ -2,7 +2,9 @@
 
 Beer is the most popular drink in the world, after water and tea. It is also an extremely “place-based” drink. Brands like Guinness or Sam Adams define cities and even countries. This Initiative will seek to organize a global community to map the history of the founding of every beer brewery in the world. 
 
-### Lead: [Chris Tucker](https://mapstory.org/storyteller/ctucker/)
+### Lead: 
+
+[Chris Tucker](https://mapstory.org/storyteller/ctucker/)
 
 ### Components
 
