@@ -16,8 +16,6 @@ MapStory is the free atlas of change that everyone can edit. We are a community,
 Every year the MapStory Foundation works with sponsors and mapstorytellers to spearhead Community Initiatives around priority content areas. Right now the MapStory community is working together on Initiatives that address invasive species, political gerrymandering, women’s history, beer and more. Click on an Initiative below to learn more. If you have an idea for a future Community Initiative, or you would like to financially support a Community Initiative, email info@mapstory.org.
 
 * [[American Politics]]
-* [[Women's History]]
-* [[Invasive Species]]
 * [[Beer]]
 * [[Local]]
 
