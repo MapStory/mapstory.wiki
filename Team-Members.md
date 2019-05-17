@@ -25,27 +25,28 @@ _* Alyssa Wright_
 
 ### Software Engineers
 
-Daniel Berry
-Jeremiah Cooper
-Derek Sedlmeyer
-Shawn Kendrick
-_Emily Ashley_
-__Bart van den Eijnden__
-__David Bitner__
-__Tyler Battle__
-_Tyler Garner_
-_Ian Schneider_
-_James Meyer_
-Jeff Johnson
-Ariel Nunez
-John Wiliczek
-Mila Frerichs
-Rob Atkinson
-Sara Safavi
-Salmone Dalmasso
-Syrus Mesdaghi
-Travis Brundage
-Jose Llausus
+* Daniel Berry
+* Jeremiah Cooper
+* Derek Sedlmeyer
+* Shawn Kendrick
+* __Emily Ashley__
+* ___Bart van den Eijnden___
+* ___David Bitner___
+* ___Tyler Battle___
+* __Tyler Garner__
+* __Ian Schneider__
+* __James Meyer__
+* _Jeff Johnson_
+* _Ariel Nunez_
+* _John Wiliczek_
+* _Mila Frerichs_
+* _Rob Atkinson_
+* _Sara Safavi_
+* _Salmone Dalmasso_
+* _Syrus Mesdaghi_
+* _Travis Brundage_
+* _Jose Llausus_
+* _Clarence Davis_
 
 (For a full list of code contributors, go to [Github](https://github.com/orgs/MapStory/people))
 
@@ -55,13 +56,18 @@ Jose Llausus
 * Scott Nesbit
 * Jan Reiff
 
-### Summer Fellows
+### Data Fellows
 
-* Betsy Emmons
-* Daniel Dufour
-* Sean Emerson
-* Jeremiah Siochi
-* John Vincent
+Rosemary Huck
+_* Betsy Emmons_
+_* Daniel Dufour_
+_* Sean Emerson_
+_* Jeremiah Siochi_
+_* John Vincent_
+* _Jonathan Davis_
+* _Everett Lascher_
+* _John Winscott_
+* _Kathryn Pole_
 
 ### Community Initiative Leads
 
