@@ -2,9 +2,9 @@ The MapStory project is animated by three core beliefs.
 
 ### First, everything happens somewhere at sometime. To understand what is going on in the world and why, we must understand where it is happening, and when.
 
-### Second, knowledge is gained through collaboration
+### Second, knowledge is gained through collaboration.
 
-### Third, the more we all know about the story of our planet, the more likely we are to treat it, and each other well.
+### And third, the more we all know about the story of our planet, the more likely we are to treat it, and each other well.
 
 These beliefs are interconnected. They build on each other to provide our call to action. Understanding our world and our place in it requires a spatio-temporal lens. This lens is best developed through collaboration amongst caring and knowledgable people and the more we know (the better lens we have) the better positioned we are to treat our Earth and its inhabitants well.
 
