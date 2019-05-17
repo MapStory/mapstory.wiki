@@ -6,6 +6,7 @@ MapStory is the free atlas of change that everyone can edit. We are a community,
 
 * [[History of the Project]]
 * [[Project Vision]]
+* [[FAQ]]
 * [[User Personas]]
 * [[Team Members]]
 * [[MapStory Foundation]]
