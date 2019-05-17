@@ -35,15 +35,6 @@ Have you experienced a problem while using MapStory? If so, we welcome you to cr
 * Host a MapStory Slam
 * Email the MapStory Foundation: info@mapstory.org
 
-## User Training Guides
-
-* Collect & Import StoryLayers
-* Curate StoryLayers for Completeness & Accuracy
-* Compose MapStories
-* Manage a Community Initiative
-* Manage an Individual Account
-* Manage an Organization Account
-
 ## Developer Guides
 Just joined the team or planning to develop on the project? Here are some styleguides and contribution guidelines that will help you get up to speed:
 
