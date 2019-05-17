@@ -56,6 +56,10 @@ We're not sure yet. Try a really big one and let us know how it went!
 ###What is the largest file size that the MapStory uploader supports?
 We're not sure yet. Try a really big one and let us know how it went!
 
+### Can I upload data or compose a MapStory that focuses on a specific, living person?
+No. MapStories can only specifically target individuals who are either deceased or who are considered public figures in the public domain (i.e. Hillary Clinton or Donald Trump).
+
+
 ### How can I connect with the MapStory Foundation?
 If you are a developer, visit www.github.com/MapStory to learn more about the code base.
 Contact the MapStory Foundation team directly at info@mapstory.org to discuss ideas for
