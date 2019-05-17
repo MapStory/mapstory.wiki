@@ -1,3 +1,7 @@
+### About
+
+MapStory Local is an initiative to map all of human settlement over time. Think google maps or openstreetmap, but where you can type in a year, see the way any part of the world was then, and animate it backwards and forwards.
+
 ### Lead
 [Nitin Gadia](https://mapstory.org/storyteller/nitin/)
 
