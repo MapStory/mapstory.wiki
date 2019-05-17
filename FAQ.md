@@ -8,6 +8,9 @@ A MapStory is a digital object that visualizes and explains phenomena that occur
 over time. In MapStory.org, MapStories function sort of like YouTube videos. They can be
 searched for, played, shared on social media, and embedded on third party websites.
 
+### Does MapStory cost money to use?
+MapStory is free for individual use. We charge organizations an annual subscription fee for the service of setting up an Organization Page at a custom URL. If you’re an Organization that is interested in a custom page, email info@mapstory.org
+
 ### Who operates MapStory.org?
 MapStory.org is sustained by the MapStory Foundation, a 501(c)3 nonprofit organization
 registered in Alexandria, Virginia in 2012. The MapStory Foundation is led by a Board of
