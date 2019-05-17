@@ -47,6 +47,9 @@ People contribute their spatio-temporal datasets into MapStory.org for a variety
 ### What kind of data can I import into MapStory?
 Currently MapStory supports data uploads in a .csv, .shp or .geojson format. Separately, you can upload icons in an .svg format.
 
+### How does MapStory license data?
+MapStory.org is a open data. We utilize the [Creative Commons](https://creativecommons.org/licenses/by/4.0/) CC-By 4.0 license. For StoryLayers, the attribution should be to "contributors of MapStory". For MapStories, the attribution should be to the individual user that composed the MapStory.
+
 ### How can I connect with the MapStory Foundation?
 If you are a developer, visit www.github.com/MapStory to learn more about the code base.
 Contact the MapStory Foundation team directly at info@mapstory.org to discuss ideas for
