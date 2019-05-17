@@ -50,6 +50,12 @@ Currently MapStory supports data uploads in a .csv, .shp or .geojson format. Sep
 ### How does MapStory license data?
 MapStory.org is a open data. We utilize the [Creative Commons](https://creativecommons.org/licenses/by/4.0/) CC-By 4.0 license. For StoryLayers, the attribution should be to "contributors of MapStory". For MapStories, the attribution should be to the individual user that composed the MapStory.
 
+### What is the largest number of features I can have in an upload?
+We're not sure yet. Try a really big one and let us know how it went!
+
+###What is the largest file size that the MapStory uploader supports?
+We're not sure yet. Try a really big one and let us know how it went!
+
 ### How can I connect with the MapStory Foundation?
 If you are a developer, visit www.github.com/MapStory to learn more about the code base.
 Contact the MapStory Foundation team directly at info@mapstory.org to discuss ideas for
