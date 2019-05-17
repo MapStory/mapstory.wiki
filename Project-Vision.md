@@ -1,3 +1,7 @@
+The MapStory project is animated by a couple of core beliefs.
+
+### Everything happens somewhere at sometime. To understand what is going on in the world and why, we must understand where it is happening, and when.
+
 MapStory.org is the free atlas of change that everyone can edit. We are a community, not a company, working to organize humanity’s shared knowledge about how the world evolves geographically over time, and to make this knowledge easily accessible as an open educational resource.
 
 The MapStory community’s work breaks down into four big tasks. We call them the “4 Cs”. 
