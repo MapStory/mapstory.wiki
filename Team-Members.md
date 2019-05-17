@@ -29,13 +29,13 @@ The MapStory platform came into being through the contributions of many dedicate
 * Jeremiah Cooper
 * Derek Sedlmeyer
 * Shawn Kendrick
-* __Emily Ashley__
-* ___Bart van den Eijnden___
-* ___David Bitner___
-* ___Tyler Battle___
-* __Tyler Garner__
-* __Ian Schneider__
-* __James Meyer__
+* _Emily Ashley_
+* _Bart van den Eijnden_
+* _David Bitner_
+* _Tyler Battle_
+* _Tyler Garner_
+* _Ian Schneider_
+* _James Meyer_
 * _Jeff Johnson_
 * _Ariel Nunez_
 * _John Wiliczek_
