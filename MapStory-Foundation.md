@@ -20,6 +20,3 @@ Email info@mapstory.org
 * White Paper: [MapStory and the Digital Humanities](https://www.scribd.com/document/212328402/MapStory-and-the-Digital-Humanities)
 * White Paper: [MapStory as an Open Educational Resource](https://www.scribd.com/document/212327863/MapStory-as-an-Open-Educational-Resource)
 * _**Geospatial Today**_ [interview](https://www.scribd.com/document/120686701/Geospatial-Today-inteviews-MapStory-founder-Dr-Chris-Tucker) with Dr. Christopher Tucker
-
-# Financials
-
