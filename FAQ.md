@@ -43,3 +43,6 @@ If you are a developer, visit www.github.com/MapStory to learn more about the co
 Contact the MapStory Foundation team directly at info@mapstory.org to discuss ideas for
 improvement or collaboration. Or, reach out to us via social media at twitter.com/mapstory
 or facebook.com/mapstories.
+
+### Why would I want to upload data into MapStory.org?
+People contribute their spatio-temporal datasets into MapStory.org for a variety of reasons. Some see it as an alternative hosting solution. Rather than sustain a server themselves, they can upload datasets to MapStory.org and know that they will be accessible and downloadable at any time. Others see it as a way to support citizen science by crowdsourcing improvements to their data with the help of the global user community. 
