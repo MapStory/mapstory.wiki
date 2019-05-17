@@ -25,5 +25,9 @@ Your Slam can look and feel however you like! In general, we've seen the followi
 * **Set a Target**: Motivate engagement by setting numerical goals, such as the # of StoryLayer edits you hope to achieve as a group, or the number of MapStories you want to publish
 * **End with Lighting Talks**: Set aside time at the end of your Slam for some participants to share their work in quick lightning style talks
 
+### Fifth, share the results!
+
+After your Slam is complete, consider writing a Journal post on MapStory.org. Let the global MapStory community know about your efforts. You might also want to let a locally focused newspaper know about your work, and share MapStories you made on social media, such as Twitter or Facebook.
+
 ![](https://drive.google.com/file/d/0B0ETSwzxOdiUZkdlQmZZOFhhNTg/view?usp=sharing)
 
