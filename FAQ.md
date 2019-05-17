@@ -35,14 +35,20 @@ tools that don’t place such a priority on time.
 3. MapStory.org supports temporal mapping for points, lines, and polygons, setting it
 apart from other mapping tools that do support time but are limited to points only.
 
+### How can I report an issue I have?
+On the MapStory.org site, click the 'Feedback' button at the bottom-right of your sceen. Submit your issue. You can also submit an issue directly onto our Github repository, but make sure you've reviewed the guide for Creating Issues first!
+
 ### Why do you want my real name for my account?
 We think of MapStory as an academic resource. So, just as you would expect an academic journal article or book to have an author’s name associated with it, we expect StoryLayers and MapStories to be tied to people. This helps viewers of the content make judgements about the validity of the content they come across.
 
-### Where can I go for more information?
+### Why would I want to upload data into MapStory.org?
+People contribute their spatio-temporal datasets into MapStory.org for a variety of reasons. Some see it as an alternative hosting solution. Rather than sustain a server themselves, they can upload datasets to MapStory.org and know that they will be accessible and downloadable at any time. Others see it as a way to support citizen science by crowdsourcing improvements to their data with the help of the global user community. 
+
+### What kind of data can I import into MapStory?
+Currently MapStory supports data uploads in a .csv, .shp or .geojson format. Separately, you can upload icons in an .svg format.
+
+### How can I connect with the MapStory Foundation?
 If you are a developer, visit www.github.com/MapStory to learn more about the code base.
 Contact the MapStory Foundation team directly at info@mapstory.org to discuss ideas for
 improvement or collaboration. Or, reach out to us via social media at twitter.com/mapstory
 or facebook.com/mapstories.
-
-### Why would I want to upload data into MapStory.org?
-People contribute their spatio-temporal datasets into MapStory.org for a variety of reasons. Some see it as an alternative hosting solution. Rather than sustain a server themselves, they can upload datasets to MapStory.org and know that they will be accessible and downloadable at any time. Others see it as a way to support citizen science by crowdsourcing improvements to their data with the help of the global user community. 
