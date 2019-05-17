@@ -35,6 +35,9 @@ tools that don’t place such a priority on time.
 3. MapStory.org supports temporal mapping for points, lines, and polygons, setting it
 apart from other mapping tools that do support time but are limited to points only.
 
+### Why do you want my real name for my account?
+We think of MapStory as an academic resource. So, just as you would expect an academic journal article or book to have an author’s name associated with it, we expect StoryLayers and MapStories to be tied to people. This helps viewers of the content make judgements about the validity of the content they come across.
+
 ### Where can I go for more information?
 If you are a developer, visit www.github.com/MapStory to learn more about the code base.
 Contact the MapStory Foundation team directly at info@mapstory.org to discuss ideas for
