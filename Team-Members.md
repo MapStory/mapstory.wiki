@@ -59,11 +59,11 @@ The MapStory platform came into being through the contributions of many dedicate
 ### Data Fellows
 
 Rosemary Huck
-_* Betsy Emmons_
-_* Daniel Dufour_
-_* Sean Emerson_
-_* Jeremiah Siochi_
-_* John Vincent_
+* _Betsy Emmons_
+* _Daniel Dufour_
+* _Sean Emerson_
+* _Jeremiah Siochi_
+* _John Vincent_
 * _Jonathan Davis_
 * _Everett Lascher_
 * _John Winscott_
