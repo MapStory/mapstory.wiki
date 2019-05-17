@@ -28,5 +28,4 @@ Your Slam can look and feel however you like! In general, we've seen the followi
 
 After your Slam is complete, consider writing a Journal post on MapStory.org. Let the global MapStory community know about your efforts. You might also want to let a locally focused newspaper know about your work, and share MapStories you made on social media, such as Twitter or Facebook.
 
-![](https://www.dropbox.com/home/MapStory%20Meetup?preview=photo+3+(1).jpg)
 
