@@ -1,4 +1,4 @@
-The MapStory Foundation is a 501(c)3 nonprofit organization based in Alexandria, Virginia. The MapStory Foundation exists to advance the MapStory.org digital platform and support the global MapStory user community. The MapStory Foundation is currently an all-volunteer organization, led by a volunteer Board of Trustees. 
+The MapStory Foundation is a 501(c)3 nonprofit organization based in Alexandria, Virginia. The MapStory Foundation exists to advance the MapStory.org digital platform and support the global MapStory user community. The MapStory Foundation is led by a volunteer Board of Trustees.
 
 # Contact
 
