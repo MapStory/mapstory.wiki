@@ -5,7 +5,6 @@ Welcome to the MapStory wiki! MapStory officially supports IE 9+, FF 31+, and Ch
 MapStory is the free atlas of change that everyone can edit. We are a community, not a company, working to organize humanity’s shared knowledge about how the world evolves geographically over time, and to make this knowledge easily accessible as an open educational resource. Our work is sustained by the nonprofit MapStory Foundation and dedicated volunteers and sponsors.
 
 * [[History of the Project]]
-* [[Media Coverage]]
 * [[Project Vision]]
 * [[User Personas]]
 * [[Team Members]]
