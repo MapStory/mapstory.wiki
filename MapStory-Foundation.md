@@ -6,11 +6,11 @@ Email info@mapstory.org
 
 # Board of Trustees
 
-Dr. Parag Khanna
-Velu Sinha
-Dr. Christopher Tucker (Chair)
-Dr. Robert Tomes
-Dr. Jen Ziemke 
+* Dr. Parag Khanna
+* Velu Sinha
+* Dr. Christopher Tucker (Chair)
+* Dr. Robert Tomes
+* Dr. Jen Ziemke 
 
 # Media, Reports and Strategy Documents
 
